@@ -1,0 +1,18 @@
+{
+  "version": "5.4",
+  "license": "CC BY 4.0",
+  "retrieved": "2026-12-11",
+  "source": "https://glottolog.org",
+  "languages": {
+    "haus1257": "Hausa",
+    "yoru1245": "Yoruba",
+    "nucl1417": "Igbo",
+    "nige1257": "Nigerian Pidgin",
+    "stan1293": "English",
+    "swah1253": "Swahili",
+    "stan1290": "French",
+    "nucl1347": "Wolof",
+    "pula1263": "Pulaar",
+    "sere1260": "Sereer"
+  }
+}

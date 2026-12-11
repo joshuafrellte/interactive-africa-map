@@ -55,11 +55,12 @@ button {
 .app {
   display: grid;
   grid-template-columns: 1fr 320px;
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr);
   height: 100%;
   gap: 8px;
   padding: 8px;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 .hud {
@@ -71,6 +72,68 @@ button {
   margin: 0;
   padding: 8px;
   background: #fff1e8;
+  border: 4px solid #1a1c2c;
+  box-shadow: 4px 4px 0 0 #1a1c2c;
+}
+
+.year-bar {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin: 0;
+  padding: 8px;
+  background: #fff1e8;
+  border: 4px solid #1a1c2c;
+  box-shadow: 4px 4px 0 0 #1a1c2c;
+}
+
+.year-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.year-label {
+  margin: 0;
+  min-width: 72px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.year-slider {
+  flex: 1;
+  min-width: 0;
+  accent-color: #1a1c2c;
+}
+
+.year-note {
+  margin: 8px 0;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 24px;
+  height: 24px;
+  border: 4px solid #1a1c2c;
+  box-sizing: border-box;
+}
+
+.period-now {
+  padding: 8px;
   border: 4px solid #1a1c2c;
   box-shadow: 4px 4px 0 0 #1a1c2c;
 }
@@ -98,6 +161,8 @@ button {
 .panel {
   min-width: 0;
   min-height: 0;
+  height: 100%;
+  overflow: hidden;
 }
 
 .panel .panel-title {
@@ -127,6 +192,85 @@ button {
 
 .panel .po-bevel {
   background: #fff1e8;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.panel-copy {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.panel h2,
+.panel h3 {
+  font-family: 'Press Start 2P', monospace;
+  letter-spacing: 0;
+}
+
+.panel h2 {
+  margin: 16px 0 8px;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.panel h3 {
+  margin: 0 0 8px;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.fact-row {
+  margin: 0 0 16px;
+}
+
+.chip,
+.badge,
+.unpublished,
+.proxy-label {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 8px;
+  padding: 4px;
+  border: 4px solid #1a1c2c;
+  line-height: 1.35;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.chip {
+  background: #29adff;
+}
+
+.badge {
+  background: #ffec27;
+}
+
+.unpublished,
+.proxy-label {
+  background: #ff004d;
+  color: #fff1e8;
+}
+
+.bar {
+  height: 20px;
+  margin: 0 0 8px;
+  border: 4px solid #1a1c2c;
+  background: #fff1e8;
+  box-sizing: border-box;
+}
+
+.bar > span {
+  display: block;
+  height: 100%;
+  background: #00e436;
+  transition: none;
+}
+
+.bar-remainder > span {
+  background: #1a1c2c;
 }
 
 button.press-button {
@@ -152,11 +296,11 @@ button.press-button:active {
 @media (max-width: 800px) {
   .app {
     grid-template-columns: 1fr;
-    grid-template-rows: auto minmax(280px, 1fr) auto;
+    grid-template-rows: auto auto minmax(0, 1fr) minmax(120px, 40%);
   }
 
   .map-wrap {
-    min-height: 280px;
+    min-height: 0;
   }
 }
 

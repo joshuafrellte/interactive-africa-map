@@ -1,0 +1,449 @@
+{
+  "countries": [
+    {
+      "id": "NGA",
+      "name": "Nigeria",
+      "disputed": false,
+      "comparison": "English is the official language. Hausa, Yoruba, Igbo, Fulani, and Nigerian Pidgin are languages of daily life. The Factbook names English, Hausa, Yoruba, Igbo, and Fulani, and it does not publish speaker shares. It does not name Nigerian Pidgin.",
+      "peoplesNote": "Nigeria has not published an ethnic census since 1963. These bars are the CIA World Factbook's 2018 estimate, not a census. The named shares add to 75.1%. The Factbook calls the rest other, at 24.9%.",
+      "periods": [
+        {
+          "id": "nga-south",
+          "power": "Britain",
+          "colonialName": "Southern Nigeria Protectorate",
+          "startYear": 1900,
+          "endYear": 1914,
+          "capital": "Lagos",
+          "cities": ["Calabar", "Lagos", "Ibadan"],
+          "history": "Britain formed this protectorate in 1900 and joined the Colony of Lagos to it in 1906. The capital moved from Calabar to Lagos. English was the language of the colonial government."
+        },
+        {
+          "id": "nga-north",
+          "power": "Britain",
+          "colonialName": "Northern Nigeria Protectorate",
+          "startYear": 1900,
+          "endYear": 1914,
+          "capital": "Zungeru",
+          "cities": ["Zungeru", "Kano", "Sokoto"],
+          "history": "Britain declared a protectorate over the Sokoto Caliphate and neighboring emirates. Hausa was already the language of those courts and of trade across the Sahel. This period overlaps the southern protectorate."
+        },
+        {
+          "id": "nga-colony",
+          "power": "Britain",
+          "colonialName": "Colony and Protectorate of Nigeria",
+          "startYear": 1914,
+          "endYear": 1960,
+          "capital": "Lagos",
+          "cities": ["Lagos", "Kaduna", "Enugu", "Ibadan"],
+          "history": "In 1914 Britain amalgamated the northern and southern protectorates. English stayed the language of the state. Nigeria became independent in 1960, and English remained the official language."
+        }
+      ],
+      "languages": [
+        {
+          "id": "nga-english",
+          "name": "English",
+          "role": "official",
+          "share": null,
+          "provenance": null,
+          "origin": "colonial-official",
+          "periodId": "nga-colony",
+          "history": "English is the official language of the colonial state and of Nigeria after independence. It is not the language most people speak at home.",
+          "glottocode": "stan1293",
+          "factbookName": "English"
+        },
+        {
+          "id": "nga-hausa",
+          "name": "Hausa",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "lingua-franca",
+          "periodId": "nga-north",
+          "history": "Hausa is indigenous to the central Sudan and a lingua franca of the emirates and of trade, spoken in Nigeria and in Niger.",
+          "glottocode": "haus1257",
+          "factbookName": "Hausa"
+        },
+        {
+          "id": "nga-yoruba",
+          "name": "Yoruba",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "nga-south",
+          "history": "Yoruba is indigenous to the southwest, inside the Southern Nigeria Protectorate.",
+          "glottocode": "yoru1245",
+          "factbookName": "Yoruba"
+        },
+        {
+          "id": "nga-igbo",
+          "name": "Igbo",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "nga-south",
+          "history": "Igbo is indigenous to the southeast, also inside the Southern Nigeria Protectorate.",
+          "glottocode": "nucl1417",
+          "factbookName": "Igbo"
+        },
+        {
+          "id": "nga-fulani",
+          "name": "Fulani",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "nga-north",
+          "history": "Fulfulde is the language of Fulani communities across the north and the Sahel. The Factbook lists it as Fulani.",
+          "glottocode": null,
+          "factbookName": "Fulani"
+        },
+        {
+          "id": "nga-pidgin",
+          "name": "Nigerian Pidgin",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "creole",
+          "periodId": "nga-colony",
+          "history": "Nigerian Pidgin is a creole of English and Nigerian languages. It spread through colonial ports and markets. The Factbook does not name it.",
+          "glottocode": "nige1257",
+          "factbookName": null
+        }
+      ],
+      "peoples": [
+        {
+          "id": "nga-people-hausa",
+          "name": "Hausa",
+          "share": 30,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": ["nga-hausa"],
+          "unpublished": false,
+          "factbookLabel": "Hausa 30%"
+        },
+        {
+          "id": "nga-people-yoruba",
+          "name": "Yoruba",
+          "share": 15.5,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": ["nga-yoruba"],
+          "unpublished": false,
+          "factbookLabel": "Yoruba 15.5%"
+        },
+        {
+          "id": "nga-people-igbo",
+          "name": "Igbo",
+          "share": 15.2,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": ["nga-igbo"],
+          "unpublished": false,
+          "factbookLabel": "Igbo (Ibo) 15.2%"
+        },
+        {
+          "id": "nga-people-fulani",
+          "name": "Fulani",
+          "share": 6,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": ["nga-fulani"],
+          "unpublished": false,
+          "factbookLabel": "Fulani 6%"
+        },
+        {
+          "id": "nga-people-tiv",
+          "name": "Tiv",
+          "share": 2.4,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": [],
+          "unpublished": false,
+          "factbookLabel": "Tiv 2.4%"
+        },
+        {
+          "id": "nga-people-kanuri",
+          "name": "Kanuri",
+          "share": 2.4,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": [],
+          "unpublished": false,
+          "factbookLabel": "Kanuri/Beriberi 2.4%"
+        },
+        {
+          "id": "nga-people-ibibio",
+          "name": "Ibibio",
+          "share": 1.8,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": [],
+          "unpublished": false,
+          "factbookLabel": "Ibibio 1.8%"
+        },
+        {
+          "id": "nga-people-ijaw",
+          "name": "Ijaw",
+          "share": 1.8,
+          "provenance": { "basis": "estimate", "year": 2018, "source": "CIA FACTBOOK" },
+          "languageIds": [],
+          "unpublished": false,
+          "factbookLabel": "Ijaw/Izon 1.8%"
+        }
+      ]
+    },
+    {
+      "id": "TZA",
+      "name": "United Republic of Tanzania",
+      "disputed": false,
+      "comparison": "Swahili and English are both official. Swahili is the lingua franca across Tanzania and across old colonial borders. English is the colonial language of administration. The Factbook also lists Arabic. It does not publish speaker shares.",
+      "peoplesNote": "Tanzania counted ethnicity in colonial censuses and in 1967, then stopped. Later censuses do not publish a count by people. The Factbook only says the mainland is about 99% African, of which about 95% are Bantu from more than 130 peoples. That lump is not a chart of peoples.",
+      "periods": [
+        {
+          "id": "tza-german",
+          "power": "Germany",
+          "colonialName": "Deutsch-Ostafrika",
+          "startYear": 1891,
+          "endYear": 1918,
+          "capital": "Dar es Salaam",
+          "cities": ["Bagamoyo", "Dar es Salaam", "Tanga"],
+          "history": "The German East Africa Company held a charter from 1885. The imperial colony dates from 1891 and covered mainland Tanzania, Rwanda, and Burundi. Administrators used Swahili, already the coastal lingua franca. Britain occupied the territory in the First World War. Rwanda and Burundi then went to Belgium."
+        },
+        {
+          "id": "tza-tanganyika",
+          "power": "Britain",
+          "colonialName": "Tanganyika Territory",
+          "startYear": 1920,
+          "endYear": 1961,
+          "capital": "Dar es Salaam",
+          "cities": ["Dar es Salaam", "Tanga", "Mwanza", "Arusha"],
+          "history": "Britain administered Tanganyika as a League of Nations mandate, confirmed in 1922, and later as a United Nations trust territory. English became the colonial official language. Swahili remained the lingua franca. Tanganyika became independent in 1961."
+        },
+        {
+          "id": "tza-zanzibar",
+          "power": "Britain",
+          "colonialName": "Zanzibar Protectorate",
+          "startYear": 1890,
+          "endYear": 1963,
+          "capital": "Zanzibar",
+          "cities": ["Stone Town"],
+          "history": "The 1890 Heligoland-Zanzibar treaty put Zanzibar under a British protectorate while the sultanate remained. Arabic and Swahili were the languages of the coast. This administration overlaps both mainland periods. Zanzibar joined Tanganyika in 1964 to form Tanzania."
+        }
+      ],
+      "languages": [
+        {
+          "id": "tza-swahili",
+          "name": "Swahili",
+          "role": "co-official",
+          "share": null,
+          "provenance": null,
+          "origin": "lingua-franca",
+          "periodId": "tza-german",
+          "history": "Swahili grew as the lingua franca of the East African coast and the caravan trade. German East Africa used it as the language of administration. It crosses old borders into Kenya, Uganda, and eastern Congo. The Factbook also calls the Zanzibar variety Kiunguja.",
+          "glottocode": "swah1253",
+          "factbookName": "Swahili"
+        },
+        {
+          "id": "tza-english",
+          "name": "English",
+          "role": "co-official",
+          "share": null,
+          "provenance": null,
+          "origin": "colonial-official",
+          "periodId": "tza-tanganyika",
+          "history": "English is the colonial official language of the Tanganyika Territory. It remains a co-official language of commerce, administration, and higher education. It is not the language most people speak.",
+          "glottocode": "stan1293",
+          "factbookName": "English"
+        },
+        {
+          "id": "tza-arabic",
+          "name": "Arabic",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "diaspora",
+          "periodId": "tza-zanzibar",
+          "history": "Arabic came with Indian Ocean trade and the Omani presence on Zanzibar. Under the British protectorate it stayed a language of the coast.",
+          "glottocode": null,
+          "factbookName": "Arabic"
+        }
+      ],
+      "peoples": [
+        {
+          "id": "tza-unpublished",
+          "name": "Ethnic count",
+          "share": null,
+          "provenance": null,
+          "languageIds": [],
+          "unpublished": true
+        }
+      ]
+    },
+    {
+      "id": "SEN",
+      "name": "Senegal",
+      "disputed": false,
+      "comparison": "French is official. Wolof is the major spoken language, including for many people who are not Wolof. The Factbook names the languages below and does not publish speaker shares.",
+      "peoplesNote": "The Factbook marks these shares as a 2019 estimate. They are not a census table. The named shares add to 94.7%. The Factbook's other category is 5.4%, and the 0.1 point gap is rounding.",
+      "periods": [
+        {
+          "id": "sen-colony",
+          "power": "France",
+          "colonialName": "Colonie du Sénégal",
+          "startYear": 1854,
+          "endYear": 1895,
+          "capital": "Saint-Louis",
+          "cities": ["Saint-Louis", "Gorée", "Dakar", "Rufisque"],
+          "history": "France had held Saint-Louis since the seventeenth century. From 1854 the colony expanded inland from Saint-Louis and the coastal communes. French was the language of the colonial state. This period runs to 1895, when French West Africa was formed."
+        },
+        {
+          "id": "sen-aof",
+          "power": "France",
+          "colonialName": "Afrique-Occidentale française",
+          "startYear": 1895,
+          "endYear": 1960,
+          "capital": "Dakar",
+          "cities": ["Dakar", "Saint-Louis", "Rufisque"],
+          "history": "Senegal sat inside the federation of French West Africa. The federal capital moved from Saint-Louis to Dakar in 1902. French stayed the official language. Senegal became independent in 1960, and French remained official while Wolof stayed the language most people speak."
+        }
+      ],
+      "languages": [
+        {
+          "id": "sen-french",
+          "name": "French",
+          "role": "official",
+          "share": null,
+          "provenance": null,
+          "origin": "colonial-official",
+          "periodId": "sen-aof",
+          "history": "French is the official language of the colonial state and of Senegal after independence. It is not the language most people speak.",
+          "glottocode": "stan1290",
+          "factbookName": "French"
+        },
+        {
+          "id": "sen-wolof",
+          "name": "Wolof",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "lingua-franca",
+          "periodId": "sen-aof",
+          "history": "Wolof is indigenous to the Wolof states and the major spoken language in Senegal. Many people who are not Wolof speak it. It is also a lingua franca in The Gambia.",
+          "glottocode": "nucl1347",
+          "factbookName": "Wolof"
+        },
+        {
+          "id": "sen-pulaar",
+          "name": "Pulaar",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "sen-aof",
+          "history": "Pulaar is the language of Fula communities of the Senegal River valley and the Ferlo.",
+          "glottocode": "pula1263",
+          "factbookName": "Pulaar"
+        },
+        {
+          "id": "sen-jola",
+          "name": "Jola",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "sen-aof",
+          "history": "Jola is indigenous to the lower Casamance.",
+          "glottocode": null,
+          "factbookName": "Jola"
+        },
+        {
+          "id": "sen-mandinka",
+          "name": "Mandinka",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "sen-aof",
+          "history": "Mandinka is indigenous to the south and to communities tied to the old Mali empire.",
+          "glottocode": null,
+          "factbookName": "Mandinka"
+        },
+        {
+          "id": "sen-serer",
+          "name": "Serer",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "sen-colony",
+          "history": "Serer is indigenous to the center-west, including the Serer kingdoms that France brought into the colony.",
+          "glottocode": "sere1260",
+          "factbookName": "Serer"
+        },
+        {
+          "id": "sen-soninke",
+          "name": "Soninke",
+          "role": "major",
+          "share": null,
+          "provenance": null,
+          "origin": "indigenous",
+          "periodId": "sen-aof",
+          "history": "Soninke is indigenous to the upper Senegal valley.",
+          "glottocode": null,
+          "factbookName": "Soninke"
+        }
+      ],
+      "peoples": [
+        {
+          "id": "sen-people-wolof",
+          "name": "Wolof",
+          "share": 39.7,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-wolof"],
+          "unpublished": false,
+          "factbookLabel": "Wolof 39.7%"
+        },
+        {
+          "id": "sen-people-pulaar",
+          "name": "Pulaar",
+          "share": 27.5,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-pulaar"],
+          "unpublished": false,
+          "factbookLabel": "Pulaar 27.5%"
+        },
+        {
+          "id": "sen-people-sereer",
+          "name": "Sereer",
+          "share": 16,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-serer"],
+          "unpublished": false,
+          "factbookLabel": "Sereer 16%"
+        },
+        {
+          "id": "sen-people-mandinka",
+          "name": "Mandinka",
+          "share": 4.9,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-mandinka"],
+          "unpublished": false,
+          "factbookLabel": "Mandinka 4.9%"
+        },
+        {
+          "id": "sen-people-jola",
+          "name": "Jola",
+          "share": 4.2,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-jola"],
+          "unpublished": false,
+          "factbookLabel": "Jola 4.2%"
+        },
+        {
+          "id": "sen-people-soninke",
+          "name": "Soninke",
+          "share": 2.4,
+          "provenance": { "basis": "estimate", "year": 2019, "source": "CIA FACTBOOK" },
+          "languageIds": ["sen-soninke"],
+          "unpublished": false,
+          "factbookLabel": "Soninke 2.4%"
+        }
+      ]
+    }
+  ]
+}

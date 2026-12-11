@@ -20,9 +20,15 @@ The first feature list was:
 
 **Provenance is on the chart.** Every share shows an approximate value, a basis (`CENSUS`, `ESTIMATE`, or `LANGUAGE PROXY`), a year, and a source. The chip renders with the number. Bars that do not total 100 end in `OTHER / UNPUBLISHED`. A country that has not published an ethnic count shows `NOT PUBLISHED` and no bar. The map never fills a country with one ethnicity color.
 
+**Every claim names a page.** The source name on a share's chip is a link. The basis and the year stay text. A comparison, a peoples note, a language history, or a colonial period has one link under that block. Sentences that rest on the same page share the link. A Glottolog code has its own link, and that link identifies the language rather than supporting the history sentence. The year control does not cite a separate work. A citation is pinned in the compiled record. A claim with no citation does not ship. The allowed hosts are `www.cia.gov`, `www.britannica.com`, `www.loc.gov`, and `glottolog.org`. Wikipedia, Wikidata, and the worldfactbook.co mirror are not published sources. Numbers, language lists, peoples notes, and comparison lines cite the CIA World Factbook, 2024 edition. A colonial period cites that country's Encyclopaedia Britannica history article after the sentence has been checked against the page. A Library of Congress Country Study is the fallback when Britannica does not state the claim. A sentence neither page supports is rewritten or removed, and it does not get a link. Natural Earth remains the credit for shapes. It is not a colonial source.
+
 **Colonial rule is a period.** The year control is the label. Each period has a power, a colonial name, years, a capital, and other cities. Ethiopia and Liberia get their own histories. Western Sahara stays labeled disputed.
 
 **Language origin is five badges.** Indigenous, regional lingua franca, colonial official, creole, and diaspora. The badge caption names the colonial period it refers to. The panel compares official language with major spoken language.
+
+**Every national official language stays official.** If a country has two official languages, both are recorded as official. Neither is demoted to co-official so the map can pick a color. Tanzania lists Swahili and English both as official. `co-official` is only for a language that is official in part of the country. The official-language fill paints a country when it has one official language. A country with more than one stays the paper color, and the panel lists each official language.
+
+**Peoples are country-level statements.** The peoples map does not name a group in the fill. A country with no published count stays the paper color. The fill classes are settled in stage 6. Three examples are already locked: the largest reported group is under half the country, no count is published, and the official language is not the largest reported group's language.
 
 **Overlap is a set of named patterns.** About ten claims, each lighting its countries together and naming the comparison. A raw triple overlay is not the interface.
 
@@ -31,6 +37,8 @@ The first feature list was:
 **Krillion is the look.** Bright 8-bit color, tactile controls, Press Start 2P for labels, VT323 for text and chips. There is no rarity score and no mode that needs one.
 
 **Motion stays on the pixel grid.** Press and palette swaps are CSS. Sequenced feedback uses Motion with `steps()`. The camera uses MapLibre `easeTo` with `essential: false`. Reduced motion keeps the color change and drops the movement. Bars do not grow. Numbers do not count up. Colonial colors do not blend. There is no scanline flicker.
+
+**Sound is square-wave blips.** The Web Audio API generates them. There are no audio files. A button press is one low tick. Selecting a country is a higher two-note confirm. Hover and the camera ease are silent. Western Sahara does not get its own sting. Study answers reuse those blips. A header mute control stores the choice in `localStorage`. Reduced motion leaves the blips off.
 
 **Facts are compiled, not fetched.** Pin Natural Earth, Glottolog, a Factbook snapshot, and a peoples table. Hand-written overrides hold periods, histories, badges, and unpublished counts. A build script emits the file the app imports. Wikidata is a checklist while drafting, not a published source.
 
@@ -59,3 +67,45 @@ Pixelore 0.2.1 supplies the reset button and the country card. Its published `st
 MapLibre 6 has no `respectPrefersReducedMotion` map option. `easeTo` already jumps when reduced motion is requested, unless `essential` is true. Calls pass `essential: false`.
 
 The stepped mobile sheet, country search, study-mode Motion sequences, mode tabs, and the fact compiler are not in this pass. They remain in the stages above.
+
+### Sound plan
+
+Specified after the shell, not built. Shell actions get two blips: a tick for a button press, and a two-note confirm for selecting a country. The mute control is part of stage 8. Correct and wrong study sounds are part of stage 7 and call the same player. Hover, camera movement, and the disputed label stay silent.
+
+### Stage 2 — three countries
+
+Nigeria, Tanzania, and Senegal are compiled from handwritten overrides checked against a pinned Factbook 2024 excerpt and the Glottolog 5.4 codes those records cite. The full dumps are not in the repo. They arrive when the continent is filled.
+
+The country record gained `comparison` and `peoplesNote`. The panel needs one sentence for official language against major spoken language, and one sentence for why a people count is missing or is only an estimate.
+
+Tanzania’s peoples section is `NOT PUBLISHED` and has no bar. The Factbook’s “African 99% / Bantu 95%” line is not charted. Nigeria and Senegal chart Factbook estimates, and each share’s chip says `ESTIMATE`. No language row has a speaker share, because the pinned Factbook text does not publish one.
+
+Nigeria’s northern and southern protectorates overlap from 1900 to 1914. Zanzibar’s protectorate overlaps both mainland periods. Stage 3’s year control still needs a rule for a year that falls in two periods. No study facts are compiled yet.
+
+### Map fills
+
+Locked in the docs only. Not built.
+
+A second national official language stays `official`. The official-language choropleth paints a country only when one language has that role. Tanzania stays the paper color on that map, and the panel lists Swahili and English.
+
+The peoples map paints country-level statements, not group names. Unpublished countries stay the paper color. The three example classes above are named now. The exact set of fills is chosen in stage 6, with the named patterns.
+
+### Stage 3 — colonial map
+
+Every map feature now has handwritten periods. The year control runs from 1880 to 1994.
+
+A year that falls in two periods shows both in the panel. If they name the same power, the fill stays that power. Nigeria’s protectorates are both Britain, so 1900–1914 stays Britain and the panel lists both names. If they name different powers, the fill is one red “more than one administration” color. Morocco from 1912 to 1955 and Cameroon from 1916 to 1959 use that color. Tanzania is red from 1890 to 1918 because British Zanzibar overlaps German East Africa. From 1920 both active periods are British, so the fill is Britain. Colors do not blend. The fill updates only when a country’s administration changes.
+
+Ethiopia stays unpainted except for the Italian occupation of 1936–1941. Liberia’s republic stays unpainted. The American Colonization Society colony of 1822–1846 is in the panel and is outside the slider. Western Sahara stays labeled disputed, and after 1975 no power is painted.
+
+A divided territory gets two colors only when both powers administered large parts through the same years. Togo’s smaller British strip is described in the French period and is not a second color. The Anglo-Egyptian Sudan is one named administration, not Britain plus Egypt.
+
+The Natural Earth extract used for the map has no Mauritius or Seychelles polygon. Those islands are not given periods here.
+
+Language and people facts are still only compiled for Nigeria, Tanzania, and Senegal. Other panels say so.
+
+### Source links
+
+Locked in the docs only. Not built.
+
+The source name on a chip is specified to be the link for a share. A comparison, a peoples note, a language history, and each colonial period are specified to carry one link under that block. The host allowlist and the rule for which work backs which claim are in the locked decisions above. The panel still shows the chip as plain text. The sources view that lists each work once remains part of stage 8.

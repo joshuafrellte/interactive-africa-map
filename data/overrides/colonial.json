@@ -1,0 +1,1839 @@
+{
+  "countries": [
+    {
+      "id": "AGO",
+      "periods": [
+        {
+          "id": "ago-portugal",
+          "power": "Portugal",
+          "colonialName": "Angola",
+          "startYear": 1575,
+          "endYear": 1974,
+          "capital": "Luanda",
+          "cities": ["Luanda", "Benguela", "Lobito"],
+          "history": "Portugal held Luanda from 1575. This period is that colonial administration through the year before independence in 1975."
+        },
+        {
+          "id": "ago-independent",
+          "power": null,
+          "colonialName": "Angola",
+          "startYear": 1975,
+          "endYear": null,
+          "capital": "Luanda",
+          "cities": [],
+          "history": "Angola became independent in 1975. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "BEN",
+      "periods": [
+        {
+          "id": "ben-before",
+          "power": null,
+          "colonialName": "Kingdom of Dahomey",
+          "startYear": 1880,
+          "endYear": 1893,
+          "capital": "Abomey",
+          "cities": ["Ouidah"],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "ben-france",
+          "power": "France",
+          "colonialName": "Dahomey",
+          "startYear": 1894,
+          "endYear": 1959,
+          "capital": "Porto-Novo",
+          "cities": ["Cotonou", "Abomey"],
+          "history": "France colonized Dahomey in 1894. Porto-Novo was the colonial capital."
+        },
+        {
+          "id": "ben-independent",
+          "power": null,
+          "colonialName": "Dahomey",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Porto-Novo",
+          "cities": ["Cotonou"],
+          "history": "Dahomey became independent in 1960 and was later renamed Benin. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "BWA",
+      "periods": [
+        {
+          "id": "bwa-before",
+          "power": null,
+          "colonialName": "Tswana states",
+          "startYear": 1880,
+          "endYear": 1884,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the British protectorate. The map stays the paper color."
+        },
+        {
+          "id": "bwa-britain",
+          "power": "Britain",
+          "colonialName": "Bechuanaland Protectorate",
+          "startYear": 1885,
+          "endYear": 1965,
+          "capital": "Mafeking",
+          "cities": ["Gaborone"],
+          "history": "Britain declared the protectorate in 1885. The administration sat at Mafeking, outside the territory, until Gaborone."
+        },
+        {
+          "id": "bwa-independent",
+          "power": null,
+          "colonialName": "Botswana",
+          "startYear": 1966,
+          "endYear": null,
+          "capital": "Gaborone",
+          "cities": [],
+          "history": "Bechuanaland became independent as Botswana in 1966. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "BFA",
+      "periods": [
+        {
+          "id": "bfa-before",
+          "power": null,
+          "colonialName": "Mossi kingdoms",
+          "startYear": 1880,
+          "endYear": 1895,
+          "capital": "Ouagadougou",
+          "cities": [],
+          "history": "These years are before French rule. The map stays the paper color."
+        },
+        {
+          "id": "bfa-france",
+          "power": "France",
+          "colonialName": "Upper Volta",
+          "startYear": 1896,
+          "endYear": 1959,
+          "capital": "Ouagadougou",
+          "cities": ["Bobo-Dioulasso"],
+          "history": "France occupied the territory in 1896, created the colony of Upper Volta in 1919, split it among neighbors in 1932, and restored it in 1947. The administering power stayed France, so the fill does not change for the split."
+        },
+        {
+          "id": "bfa-independent",
+          "power": null,
+          "colonialName": "Upper Volta",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Ouagadougou",
+          "cities": [],
+          "history": "Upper Volta became independent in 1960 and was later renamed Burkina Faso. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "BDI",
+      "periods": [
+        {
+          "id": "bdi-before",
+          "power": null,
+          "colonialName": "Kingdom of Burundi",
+          "startYear": 1880,
+          "endYear": 1889,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before German East Africa. The map stays the paper color."
+        },
+        {
+          "id": "bdi-germany",
+          "power": "Germany",
+          "colonialName": "Deutsch-Ostafrika",
+          "startYear": 1890,
+          "endYear": 1915,
+          "capital": "Dar es Salaam",
+          "cities": ["Usumbura"],
+          "history": "Burundi was part of German East Africa. The colonial capital was Dar es Salaam."
+        },
+        {
+          "id": "bdi-belgium",
+          "power": "Belgium",
+          "colonialName": "Ruanda-Urundi",
+          "startYear": 1916,
+          "endYear": 1961,
+          "capital": "Usumbura",
+          "cities": ["Gitega"],
+          "history": "Belgium occupied the territory in 1916 and later held Ruanda-Urundi as a mandate, then a trust territory."
+        },
+        {
+          "id": "bdi-independent",
+          "power": null,
+          "colonialName": "Burundi",
+          "startYear": 1962,
+          "endYear": null,
+          "capital": "Bujumbura",
+          "cities": ["Gitega"],
+          "history": "Burundi became independent in 1962. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "CPV",
+      "periods": [
+        {
+          "id": "cpv-portugal",
+          "power": "Portugal",
+          "colonialName": "Cabo Verde",
+          "startYear": 1462,
+          "endYear": 1974,
+          "capital": "Praia",
+          "cities": ["Mindelo", "Ribeira Grande"],
+          "history": "Portugal settled the islands from the 1460s. This period runs through the year before independence in 1975."
+        },
+        {
+          "id": "cpv-independent",
+          "power": null,
+          "colonialName": "Cabo Verde",
+          "startYear": 1975,
+          "endYear": null,
+          "capital": "Praia",
+          "cities": [],
+          "history": "Cabo Verde became independent in 1975. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "CMR",
+      "periods": [
+        {
+          "id": "cmr-before",
+          "power": null,
+          "colonialName": "Before Kamerun",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the German colony. The map stays the paper color."
+        },
+        {
+          "id": "cmr-germany",
+          "power": "Germany",
+          "colonialName": "Kamerun",
+          "startYear": 1884,
+          "endYear": 1915,
+          "capital": "Buea",
+          "cities": ["Douala", "Yaoundé"],
+          "history": "Germany declared a protectorate in 1884. Buea was the colonial capital."
+        },
+        {
+          "id": "cmr-france",
+          "power": "France",
+          "colonialName": "Cameroun",
+          "startYear": 1916,
+          "endYear": 1959,
+          "capital": "Yaoundé",
+          "cities": ["Douala"],
+          "history": "France administered most of the former German colony after 1916. Those years share the map with British Cameroons, so the fill is more than one administration."
+        },
+        {
+          "id": "cmr-britain",
+          "power": "Britain",
+          "colonialName": "British Cameroons",
+          "startYear": 1916,
+          "endYear": 1959,
+          "capital": "Buea",
+          "cities": ["Bamenda"],
+          "history": "Britain administered a western strip of the former German colony. The southern part joined Cameroon in 1961, and the northern part joined Nigeria."
+        },
+        {
+          "id": "cmr-independent",
+          "power": null,
+          "colonialName": "Cameroon",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Yaoundé",
+          "cities": ["Douala"],
+          "history": "French Cameroun became independent in 1960. The map does not keep the British color for 1960, because most of the country was no longer a colony. The southern British strip joined the next year."
+        }
+      ]
+    },
+    {
+      "id": "CAF",
+      "periods": [
+        {
+          "id": "caf-before",
+          "power": null,
+          "colonialName": "Before Oubangui-Chari",
+          "startYear": 1880,
+          "endYear": 1902,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "caf-france",
+          "power": "France",
+          "colonialName": "Oubangui-Chari",
+          "startYear": 1903,
+          "endYear": 1959,
+          "capital": "Bangui",
+          "cities": ["Bangassou"],
+          "history": "France organized Oubangui-Chari as part of French Equatorial Africa. Bangui was the capital."
+        },
+        {
+          "id": "caf-independent",
+          "power": null,
+          "colonialName": "Central African Republic",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Bangui",
+          "cities": [],
+          "history": "The territory became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "TCD",
+      "periods": [
+        {
+          "id": "tcd-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1899,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before French military territory. The map stays the paper color."
+        },
+        {
+          "id": "tcd-france",
+          "power": "France",
+          "colonialName": "Tchad",
+          "startYear": 1900,
+          "endYear": 1959,
+          "capital": "Fort-Lamy",
+          "cities": ["Abéché"],
+          "history": "France set up a military territory in 1900. Fort-Lamy, now N'Djamena, was the capital."
+        },
+        {
+          "id": "tcd-independent",
+          "power": null,
+          "colonialName": "Chad",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "N'Djamena",
+          "cities": [],
+          "history": "Chad became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "COM",
+      "periods": [
+        {
+          "id": "com-before",
+          "power": null,
+          "colonialName": "Comorian sultanates",
+          "startYear": 1880,
+          "endYear": 1885,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French protectorate. The map stays the paper color."
+        },
+        {
+          "id": "com-france",
+          "power": "France",
+          "colonialName": "Comoros",
+          "startYear": 1886,
+          "endYear": 1974,
+          "capital": "Dzaoudzi",
+          "cities": ["Moroni"],
+          "history": "France declared a protectorate in 1886. The colonial capital was Dzaoudzi, on Mayotte."
+        },
+        {
+          "id": "com-independent",
+          "power": null,
+          "colonialName": "Comoros",
+          "startYear": 1975,
+          "endYear": null,
+          "capital": "Moroni",
+          "cities": [],
+          "history": "The Comoros declared independence in 1975. France kept Mayotte. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "COD",
+      "periods": [
+        {
+          "id": "cod-before",
+          "power": null,
+          "colonialName": "Before the Congo Free State",
+          "startYear": 1880,
+          "endYear": 1884,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before Leopold's claim. The map stays the paper color."
+        },
+        {
+          "id": "cod-leopold",
+          "power": "Leopold II",
+          "colonialName": "Congo Free State",
+          "startYear": 1885,
+          "endYear": 1907,
+          "capital": "Boma",
+          "cities": ["Léopoldville"],
+          "history": "The Congo Free State was the private possession of Leopold II, not a Belgian colony. Boma was the capital."
+        },
+        {
+          "id": "cod-belgium",
+          "power": "Belgium",
+          "colonialName": "Belgian Congo",
+          "startYear": 1908,
+          "endYear": 1959,
+          "capital": "Léopoldville",
+          "cities": ["Stanleyville", "Élisabethville"],
+          "history": "Belgium annexed the Free State in 1908. Léopoldville, now Kinshasa, was the capital."
+        },
+        {
+          "id": "cod-independent",
+          "power": null,
+          "colonialName": "Congo",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Kinshasa",
+          "cities": [],
+          "history": "The Belgian Congo became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "COG",
+      "periods": [
+        {
+          "id": "cog-france",
+          "power": "France",
+          "colonialName": "Moyen-Congo",
+          "startYear": 1880,
+          "endYear": 1959,
+          "capital": "Brazzaville",
+          "cities": ["Pointe-Noire"],
+          "history": "France established its claim from 1880. Brazzaville was the capital of the colony and of French Equatorial Africa."
+        },
+        {
+          "id": "cog-independent",
+          "power": null,
+          "colonialName": "Republic of the Congo",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Brazzaville",
+          "cities": [],
+          "history": "The territory became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "CIV",
+      "periods": [
+        {
+          "id": "civ-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1892,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "civ-france",
+          "power": "France",
+          "colonialName": "Côte d'Ivoire",
+          "startYear": 1893,
+          "endYear": 1959,
+          "capital": "Bingerville",
+          "cities": ["Abidjan", "Grand-Bassam"],
+          "history": "France created the colony in 1893. The capital moved from Grand-Bassam to Bingerville, and Abidjan became the main city."
+        },
+        {
+          "id": "civ-independent",
+          "power": null,
+          "colonialName": "Ivory Coast",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Abidjan",
+          "cities": ["Yamoussoukro"],
+          "history": "The colony became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "DJI",
+      "periods": [
+        {
+          "id": "dji-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "dji-france",
+          "power": "France",
+          "colonialName": "Côte française des Somalis",
+          "startYear": 1884,
+          "endYear": 1976,
+          "capital": "Djibouti",
+          "cities": ["Obock"],
+          "history": "France established a colony on this coast in the 1880s. The capital moved from Obock to Djibouti."
+        },
+        {
+          "id": "dji-independent",
+          "power": null,
+          "colonialName": "Djibouti",
+          "startYear": 1977,
+          "endYear": null,
+          "capital": "Djibouti",
+          "cities": [],
+          "history": "Djibouti became independent in 1977. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "EGY",
+      "periods": [
+        {
+          "id": "egy-khedivate",
+          "power": null,
+          "colonialName": "Khedivate of Egypt",
+          "startYear": 1880,
+          "endYear": 1881,
+          "capital": "Cairo",
+          "cities": ["Alexandria"],
+          "history": "Egypt was still formally an Ottoman khedivate. Britain occupied the country in 1882. The map stays the paper color."
+        },
+        {
+          "id": "egy-britain",
+          "power": "Britain",
+          "colonialName": "British occupation",
+          "startYear": 1882,
+          "endYear": 1921,
+          "capital": "Cairo",
+          "cities": ["Alexandria"],
+          "history": "Britain occupied Egypt in 1882 and declared a protectorate in 1914. Cairo stayed the capital."
+        },
+        {
+          "id": "egy-after",
+          "power": null,
+          "colonialName": "Egypt",
+          "startYear": 1922,
+          "endYear": null,
+          "capital": "Cairo",
+          "cities": ["Alexandria"],
+          "history": "The protectorate ended in 1922. British troops remained until 1956. That garrison is not drawn as a new colonial period, so the map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GNQ",
+      "periods": [
+        {
+          "id": "gnq-spain",
+          "power": "Spain",
+          "colonialName": "Spanish Guinea",
+          "startYear": 1778,
+          "endYear": 1967,
+          "capital": "Santa Isabel",
+          "cities": ["Bata"],
+          "history": "Spain's claim dates from 1778. Santa Isabel, now Malabo, was the colonial capital."
+        },
+        {
+          "id": "gnq-independent",
+          "power": null,
+          "colonialName": "Equatorial Guinea",
+          "startYear": 1968,
+          "endYear": null,
+          "capital": "Malabo",
+          "cities": ["Bata"],
+          "history": "Equatorial Guinea became independent in 1968. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "ERI",
+      "periods": [
+        {
+          "id": "eri-before",
+          "power": null,
+          "colonialName": "Before the Italian colony",
+          "startYear": 1880,
+          "endYear": 1889,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the Italian colony. The map stays the paper color."
+        },
+        {
+          "id": "eri-italy",
+          "power": "Italy",
+          "colonialName": "Eritrea",
+          "startYear": 1890,
+          "endYear": 1940,
+          "capital": "Asmara",
+          "cities": ["Massawa"],
+          "history": "Italy declared the colony of Eritrea in 1890. Asmara was the capital."
+        },
+        {
+          "id": "eri-britain",
+          "power": "Britain",
+          "colonialName": "British administration",
+          "startYear": 1941,
+          "endYear": 1951,
+          "capital": "Asmara",
+          "cities": ["Massawa"],
+          "history": "Britain administered Eritrea after defeating Italy, until the federation with Ethiopia."
+        },
+        {
+          "id": "eri-ethiopia",
+          "power": null,
+          "colonialName": "Federation and annexation",
+          "startYear": 1952,
+          "endYear": 1992,
+          "capital": "Asmara",
+          "cities": [],
+          "history": "Eritrea was federated with Ethiopia in 1952 and annexed in 1962. That rule is not drawn as a European colony, so the map stays the paper color."
+        },
+        {
+          "id": "eri-independent",
+          "power": null,
+          "colonialName": "Eritrea",
+          "startYear": 1993,
+          "endYear": null,
+          "capital": "Asmara",
+          "cities": [],
+          "history": "Eritrea became independent in 1993. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SWZ",
+      "periods": [
+        {
+          "id": "swz-before",
+          "power": null,
+          "colonialName": "Swazi kingdom",
+          "startYear": 1880,
+          "endYear": 1902,
+          "capital": "Lobamba",
+          "cities": [],
+          "history": "The Swazi kingdom was not yet a British protectorate. The map stays the paper color."
+        },
+        {
+          "id": "swz-britain",
+          "power": "Britain",
+          "colonialName": "Swaziland",
+          "startYear": 1903,
+          "endYear": 1967,
+          "capital": "Mbabane",
+          "cities": ["Lobamba"],
+          "history": "Britain administered Swaziland as a protectorate after the South African War. Mbabane was the administrative capital."
+        },
+        {
+          "id": "swz-independent",
+          "power": null,
+          "colonialName": "Eswatini",
+          "startYear": 1968,
+          "endYear": null,
+          "capital": "Mbabane",
+          "cities": ["Lobamba"],
+          "history": "Swaziland became independent in 1968 and was later renamed Eswatini. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "ETH",
+      "periods": [
+        {
+          "id": "eth-state",
+          "power": null,
+          "colonialName": "Ethiopia",
+          "startYear": 1880,
+          "endYear": 1935,
+          "capital": "Addis Ababa",
+          "cities": ["Gondar", "Harar"],
+          "history": "Ethiopia remained a recognized state through the partition of Africa. Italy was defeated at Adwa in 1896. This is not a European colony, so the map stays the paper color."
+        },
+        {
+          "id": "eth-italy",
+          "power": "Italy",
+          "colonialName": "Africa Orientale Italiana",
+          "startYear": 1936,
+          "endYear": 1941,
+          "capital": "Addis Ababa",
+          "cities": ["Gondar"],
+          "history": "Italy occupied Ethiopia in 1936 and joined it to Eritrea and Italian Somaliland. The occupation ended in 1941."
+        },
+        {
+          "id": "eth-restored",
+          "power": null,
+          "colonialName": "Ethiopia",
+          "startYear": 1942,
+          "endYear": null,
+          "capital": "Addis Ababa",
+          "cities": [],
+          "history": "Ethiopian rule was restored in 1941. Later changes of government are not colonial administrations, so the map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GAB",
+      "periods": [
+        {
+          "id": "gab-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1885,
+          "capital": null,
+          "cities": [],
+          "history": "France had coastal posts, and the colony dated as a full administration comes later. These years stay the paper color."
+        },
+        {
+          "id": "gab-france",
+          "power": "France",
+          "colonialName": "Gabon",
+          "startYear": 1886,
+          "endYear": 1959,
+          "capital": "Libreville",
+          "cities": ["Port-Gentil"],
+          "history": "France administered Gabon as part of French Equatorial Africa. Libreville was the capital."
+        },
+        {
+          "id": "gab-independent",
+          "power": null,
+          "colonialName": "Gabon",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Libreville",
+          "cities": [],
+          "history": "Gabon became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GMB",
+      "periods": [
+        {
+          "id": "gmb-britain",
+          "power": "Britain",
+          "colonialName": "Gambia",
+          "startYear": 1821,
+          "endYear": 1964,
+          "capital": "Bathurst",
+          "cities": ["Georgetown"],
+          "history": "Britain administered the Gambia River colony from the 1820s. Bathurst, now Banjul, was the capital."
+        },
+        {
+          "id": "gmb-independent",
+          "power": null,
+          "colonialName": "The Gambia",
+          "startYear": 1965,
+          "endYear": null,
+          "capital": "Banjul",
+          "cities": [],
+          "history": "The Gambia became independent in 1965. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GHA",
+      "periods": [
+        {
+          "id": "gha-britain",
+          "power": "Britain",
+          "colonialName": "Gold Coast",
+          "startYear": 1874,
+          "endYear": 1956,
+          "capital": "Accra",
+          "cities": ["Cape Coast", "Kumasi"],
+          "history": "Britain formed the Gold Coast colony in 1874 and later added Ashanti and the Northern Territories. The fill is Britain for the whole polygon."
+        },
+        {
+          "id": "gha-independent",
+          "power": null,
+          "colonialName": "Ghana",
+          "startYear": 1957,
+          "endYear": null,
+          "capital": "Accra",
+          "cities": ["Kumasi"],
+          "history": "The Gold Coast became independent as Ghana in 1957. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GIN",
+      "periods": [
+        {
+          "id": "gin-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1890,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "gin-france",
+          "power": "France",
+          "colonialName": "Guinée",
+          "startYear": 1891,
+          "endYear": 1957,
+          "capital": "Conakry",
+          "cities": ["Kankan"],
+          "history": "France established the colony of French Guinea in the 1890s. Conakry was the capital."
+        },
+        {
+          "id": "gin-independent",
+          "power": null,
+          "colonialName": "Guinea",
+          "startYear": 1958,
+          "endYear": null,
+          "capital": "Conakry",
+          "cities": [],
+          "history": "Guinea became independent in 1958. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "GNB",
+      "periods": [
+        {
+          "id": "gnb-portugal",
+          "power": "Portugal",
+          "colonialName": "Portuguese Guinea",
+          "startYear": 1879,
+          "endYear": 1973,
+          "capital": "Bolama",
+          "cities": ["Bissau"],
+          "history": "Portugal separated Guinea as its own colony in 1879. The capital moved from Bolama to Bissau."
+        },
+        {
+          "id": "gnb-independent",
+          "power": null,
+          "colonialName": "Guinea-Bissau",
+          "startYear": 1974,
+          "endYear": null,
+          "capital": "Bissau",
+          "cities": [],
+          "history": "Guinea-Bissau became independent in 1974. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "KEN",
+      "periods": [
+        {
+          "id": "ken-before",
+          "power": null,
+          "colonialName": "Before the British protectorate",
+          "startYear": 1880,
+          "endYear": 1894,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the British East Africa Protectorate. The map stays the paper color."
+        },
+        {
+          "id": "ken-britain",
+          "power": "Britain",
+          "colonialName": "East Africa Protectorate and Kenya Colony",
+          "startYear": 1895,
+          "endYear": 1962,
+          "capital": "Nairobi",
+          "cities": ["Mombasa", "Kisumu"],
+          "history": "Britain declared the East Africa Protectorate in 1895 and the Kenya Colony in 1920. The capital moved from Mombasa to Nairobi."
+        },
+        {
+          "id": "ken-independent",
+          "power": null,
+          "colonialName": "Kenya",
+          "startYear": 1963,
+          "endYear": null,
+          "capital": "Nairobi",
+          "cities": ["Mombasa"],
+          "history": "Kenya became independent in 1963. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "LSO",
+      "periods": [
+        {
+          "id": "lso-britain",
+          "power": "Britain",
+          "colonialName": "Basutoland",
+          "startYear": 1868,
+          "endYear": 1965,
+          "capital": "Maseru",
+          "cities": ["Mafeteng"],
+          "history": "Britain took Basutoland under protection in 1868. Maseru was the capital."
+        },
+        {
+          "id": "lso-independent",
+          "power": null,
+          "colonialName": "Lesotho",
+          "startYear": 1966,
+          "endYear": null,
+          "capital": "Maseru",
+          "cities": [],
+          "history": "Basutoland became independent as Lesotho in 1966. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "LBR",
+      "periods": [
+        {
+          "id": "lbr-acs",
+          "power": "American Colonization Society",
+          "colonialName": "Colony of Liberia",
+          "startYear": 1822,
+          "endYear": 1846,
+          "capital": "Monrovia",
+          "cities": ["Harper"],
+          "history": "The American Colonization Society settled freed Black Americans at Cape Mesurado. This was a settler colony. It was not a European partition of an existing state."
+        },
+        {
+          "id": "lbr-republic",
+          "power": null,
+          "colonialName": "Republic of Liberia",
+          "startYear": 1847,
+          "endYear": null,
+          "capital": "Monrovia",
+          "cities": ["Harper"],
+          "history": "Liberia declared a republic in 1847 and was not taken as a European colony. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "LBY",
+      "periods": [
+        {
+          "id": "lby-ottoman",
+          "power": null,
+          "colonialName": "Ottoman Tripolitania",
+          "startYear": 1880,
+          "endYear": 1911,
+          "capital": "Tripoli",
+          "cities": ["Benghazi"],
+          "history": "This coast was still an Ottoman province. The map stays the paper color."
+        },
+        {
+          "id": "lby-italy",
+          "power": "Italy",
+          "colonialName": "Libia",
+          "startYear": 1912,
+          "endYear": 1942,
+          "capital": "Tripoli",
+          "cities": ["Benghazi"],
+          "history": "Italy took the territory from the Ottomans and later united Tripolitania, Cyrenaica, and Fezzan as Libya."
+        },
+        {
+          "id": "lby-britain",
+          "power": "Britain",
+          "colonialName": "British administration",
+          "startYear": 1943,
+          "endYear": 1950,
+          "capital": "Tripoli",
+          "cities": ["Benghazi"],
+          "history": "Britain administered Tripolitania and Cyrenaica after Italy's defeat."
+        },
+        {
+          "id": "lby-france",
+          "power": "France",
+          "colonialName": "Fezzan",
+          "startYear": 1943,
+          "endYear": 1950,
+          "capital": "Sebha",
+          "cities": [],
+          "history": "France administered Fezzan in the same years. The country uses the more-than-one color."
+        },
+        {
+          "id": "lby-independent",
+          "power": null,
+          "colonialName": "Libya",
+          "startYear": 1951,
+          "endYear": null,
+          "capital": "Tripoli",
+          "cities": ["Benghazi"],
+          "history": "Libya became independent in 1951. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MDG",
+      "periods": [
+        {
+          "id": "mdg-before",
+          "power": null,
+          "colonialName": "Merina kingdom",
+          "startYear": 1880,
+          "endYear": 1895,
+          "capital": "Antananarivo",
+          "cities": ["Toamasina"],
+          "history": "The Merina kingdom still ruled the island. The map stays the paper color."
+        },
+        {
+          "id": "mdg-france",
+          "power": "France",
+          "colonialName": "Madagascar",
+          "startYear": 1896,
+          "endYear": 1959,
+          "capital": "Antananarivo",
+          "cities": ["Toamasina"],
+          "history": "France abolished the monarchy and made Madagascar a colony in 1896."
+        },
+        {
+          "id": "mdg-independent",
+          "power": null,
+          "colonialName": "Madagascar",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Antananarivo",
+          "cities": [],
+          "history": "Madagascar became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MWI",
+      "periods": [
+        {
+          "id": "mwi-before",
+          "power": null,
+          "colonialName": "Before Nyasaland",
+          "startYear": 1880,
+          "endYear": 1890,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the British protectorate. The map stays the paper color."
+        },
+        {
+          "id": "mwi-britain",
+          "power": "Britain",
+          "colonialName": "Nyasaland",
+          "startYear": 1891,
+          "endYear": 1963,
+          "capital": "Zomba",
+          "cities": ["Blantyre"],
+          "history": "Britain declared the Nyasaland protectorate in 1891. Zomba was the capital."
+        },
+        {
+          "id": "mwi-independent",
+          "power": null,
+          "colonialName": "Malawi",
+          "startYear": 1964,
+          "endYear": null,
+          "capital": "Zomba",
+          "cities": ["Blantyre", "Lilongwe"],
+          "history": "Nyasaland became independent as Malawi in 1964. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MLI",
+      "periods": [
+        {
+          "id": "mli-before",
+          "power": null,
+          "colonialName": "Before French Sudan",
+          "startYear": 1880,
+          "endYear": 1891,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before French Sudan. The map stays the paper color."
+        },
+        {
+          "id": "mli-france",
+          "power": "France",
+          "colonialName": "Soudan français",
+          "startYear": 1892,
+          "endYear": 1959,
+          "capital": "Bamako",
+          "cities": ["Timbuktu", "Gao"],
+          "history": "France built French Sudan around the Niger valley. Bamako was the capital."
+        },
+        {
+          "id": "mli-independent",
+          "power": null,
+          "colonialName": "Mali",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Bamako",
+          "cities": [],
+          "history": "The Sudanese Republic became independent as Mali in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MRT",
+      "periods": [
+        {
+          "id": "mrt-before",
+          "power": null,
+          "colonialName": "Before the French colony",
+          "startYear": 1880,
+          "endYear": 1903,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the French colony. The map stays the paper color."
+        },
+        {
+          "id": "mrt-france",
+          "power": "France",
+          "colonialName": "Mauritanie",
+          "startYear": 1904,
+          "endYear": 1959,
+          "capital": "Saint-Louis",
+          "cities": ["Nouakchott"],
+          "history": "France created the colony in 1904. It was administered from Saint-Louis, in Senegal."
+        },
+        {
+          "id": "mrt-independent",
+          "power": null,
+          "colonialName": "Mauritania",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Nouakchott",
+          "cities": [],
+          "history": "Mauritania became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MAR",
+      "periods": [
+        {
+          "id": "mar-sultanate",
+          "power": null,
+          "colonialName": "Sultanate of Morocco",
+          "startYear": 1880,
+          "endYear": 1911,
+          "capital": "Fez",
+          "cities": ["Marrakesh"],
+          "history": "Morocco was still an independent sultanate. The map stays the paper color."
+        },
+        {
+          "id": "mar-france",
+          "power": "France",
+          "colonialName": "Protectorat français",
+          "startYear": 1912,
+          "endYear": 1955,
+          "capital": "Rabat",
+          "cities": ["Casablanca", "Fez"],
+          "history": "France administered most of Morocco from 1912. The international zone of Tangier is named here and does not get its own color."
+        },
+        {
+          "id": "mar-spain",
+          "power": "Spain",
+          "colonialName": "Protectorado español",
+          "startYear": 1912,
+          "endYear": 1955,
+          "capital": "Tétouan",
+          "cities": ["Larache"],
+          "history": "Spain administered the northern zone and Ifni in the same years. The country uses the more-than-one color."
+        },
+        {
+          "id": "mar-independent",
+          "power": null,
+          "colonialName": "Morocco",
+          "startYear": 1956,
+          "endYear": null,
+          "capital": "Rabat",
+          "cities": ["Casablanca"],
+          "history": "The protectorates ended in 1956. Spain kept small enclaves, which this polygon does not separate. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "MOZ",
+      "periods": [
+        {
+          "id": "moz-portugal",
+          "power": "Portugal",
+          "colonialName": "Moçambique",
+          "startYear": 1505,
+          "endYear": 1974,
+          "capital": "Lourenço Marques",
+          "cities": ["Beira", "Ilha de Moçambique"],
+          "history": "Portugal held coastal posts from the 1500s and later claimed the inland colony. Lourenço Marques, now Maputo, was the capital. This period runs through the year before independence in 1975."
+        },
+        {
+          "id": "moz-independent",
+          "power": null,
+          "colonialName": "Mozambique",
+          "startYear": 1975,
+          "endYear": null,
+          "capital": "Maputo",
+          "cities": ["Beira"],
+          "history": "Mozambique became independent in 1975. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "NAM",
+      "periods": [
+        {
+          "id": "nam-before",
+          "power": null,
+          "colonialName": "Before the German colony",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the German colony. The map stays the paper color."
+        },
+        {
+          "id": "nam-germany",
+          "power": "Germany",
+          "colonialName": "Deutsch-Südwestafrika",
+          "startYear": 1884,
+          "endYear": 1914,
+          "capital": "Windhoek",
+          "cities": ["Swakopmund", "Lüderitz"],
+          "history": "Germany declared a protectorate in 1884. Windhoek was the capital."
+        },
+        {
+          "id": "nam-south-africa",
+          "power": "South Africa",
+          "colonialName": "South West Africa",
+          "startYear": 1915,
+          "endYear": 1989,
+          "capital": "Windhoek",
+          "cities": ["Walvis Bay"],
+          "history": "South Africa occupied the colony in 1915, held it as a mandate, and kept it after the mandate was ended, until independence in 1990."
+        },
+        {
+          "id": "nam-independent",
+          "power": null,
+          "colonialName": "Namibia",
+          "startYear": 1990,
+          "endYear": null,
+          "capital": "Windhoek",
+          "cities": [],
+          "history": "Namibia became independent in 1990. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "NER",
+      "periods": [
+        {
+          "id": "ner-before",
+          "power": null,
+          "colonialName": "Before the French territory",
+          "startYear": 1880,
+          "endYear": 1899,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before French military territory. The map stays the paper color."
+        },
+        {
+          "id": "ner-france",
+          "power": "France",
+          "colonialName": "Niger",
+          "startYear": 1900,
+          "endYear": 1959,
+          "capital": "Niamey",
+          "cities": ["Zinder"],
+          "history": "France set up a military territory in 1900 and a colony in 1922. Zinder was the early center, and Niamey became the capital."
+        },
+        {
+          "id": "ner-independent",
+          "power": null,
+          "colonialName": "Niger",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Niamey",
+          "cities": [],
+          "history": "Niger became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "RWA",
+      "periods": [
+        {
+          "id": "rwa-before",
+          "power": null,
+          "colonialName": "Kingdom of Rwanda",
+          "startYear": 1880,
+          "endYear": 1889,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before German East Africa. The map stays the paper color."
+        },
+        {
+          "id": "rwa-germany",
+          "power": "Germany",
+          "colonialName": "Deutsch-Ostafrika",
+          "startYear": 1890,
+          "endYear": 1915,
+          "capital": "Dar es Salaam",
+          "cities": ["Kigali"],
+          "history": "Rwanda was part of German East Africa. The colonial capital was Dar es Salaam."
+        },
+        {
+          "id": "rwa-belgium",
+          "power": "Belgium",
+          "colonialName": "Ruanda-Urundi",
+          "startYear": 1916,
+          "endYear": 1961,
+          "capital": "Usumbura",
+          "cities": ["Kigali"],
+          "history": "Belgium occupied the territory in 1916 and later held Ruanda-Urundi as a mandate, then a trust territory."
+        },
+        {
+          "id": "rwa-independent",
+          "power": null,
+          "colonialName": "Rwanda",
+          "startYear": 1962,
+          "endYear": null,
+          "capital": "Kigali",
+          "cities": [],
+          "history": "Rwanda became independent in 1962. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "STP",
+      "periods": [
+        {
+          "id": "stp-portugal",
+          "power": "Portugal",
+          "colonialName": "São Tomé and Príncipe",
+          "startYear": 1493,
+          "endYear": 1974,
+          "capital": "São Tomé",
+          "cities": ["Santo António"],
+          "history": "Portugal settled the islands from 1493. This period runs through the year before independence in 1975."
+        },
+        {
+          "id": "stp-independent",
+          "power": null,
+          "colonialName": "São Tomé and Príncipe",
+          "startYear": 1975,
+          "endYear": null,
+          "capital": "São Tomé",
+          "cities": [],
+          "history": "The islands became independent in 1975. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SLE",
+      "periods": [
+        {
+          "id": "sle-britain",
+          "power": "Britain",
+          "colonialName": "Sierra Leone",
+          "startYear": 1808,
+          "endYear": 1960,
+          "capital": "Freetown",
+          "cities": ["Bo"],
+          "history": "Britain made the Freetown settlement a crown colony in 1808 and later added the protectorate inland."
+        },
+        {
+          "id": "sle-independent",
+          "power": null,
+          "colonialName": "Sierra Leone",
+          "startYear": 1961,
+          "endYear": null,
+          "capital": "Freetown",
+          "cities": ["Bo"],
+          "history": "Sierra Leone became independent in 1961. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SOM",
+      "periods": [
+        {
+          "id": "som-before",
+          "power": null,
+          "colonialName": "Before Italian Somaliland",
+          "startYear": 1880,
+          "endYear": 1888,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the Italian colony on this polygon. British Somaliland is the separate Somaliland shape. The map stays the paper color."
+        },
+        {
+          "id": "som-italy",
+          "power": "Italy",
+          "colonialName": "Somalia Italiana",
+          "startYear": 1889,
+          "endYear": 1940,
+          "capital": "Mogadishu",
+          "cities": ["Merca"],
+          "history": "Italy established Somaliland on this coast. Mogadishu was the capital."
+        },
+        {
+          "id": "som-britain",
+          "power": "Britain",
+          "colonialName": "British administration",
+          "startYear": 1941,
+          "endYear": 1949,
+          "capital": "Mogadishu",
+          "cities": [],
+          "history": "Britain administered former Italian Somaliland after Italy's defeat."
+        },
+        {
+          "id": "som-trust",
+          "power": "Italy",
+          "colonialName": "Trust Territory of Somaliland",
+          "startYear": 1950,
+          "endYear": 1959,
+          "capital": "Mogadishu",
+          "cities": [],
+          "history": "Italy returned as the administering power of a United Nations trust territory."
+        },
+        {
+          "id": "som-independent",
+          "power": null,
+          "colonialName": "Somalia",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Mogadishu",
+          "cities": [],
+          "history": "The trust territory joined British Somaliland in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SOL",
+      "periods": [
+        {
+          "id": "sol-before",
+          "power": null,
+          "colonialName": "Before the British protectorate",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the British protectorate. The map stays the paper color."
+        },
+        {
+          "id": "sol-britain",
+          "power": "Britain",
+          "colonialName": "British Somaliland",
+          "startYear": 1884,
+          "endYear": 1959,
+          "capital": "Berbera",
+          "cities": ["Hargeisa"],
+          "history": "Britain declared a protectorate in 1884. Berbera was the port, and Hargeisa later became the main town."
+        },
+        {
+          "id": "sol-after",
+          "power": null,
+          "colonialName": "Somaliland",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Hargeisa",
+          "cities": ["Berbera"],
+          "history": "The protectorate joined Somalia in 1960. Natural Earth draws this polygon on its own. This map does not mark it disputed, and it does not paint a colonial power after 1960."
+        }
+      ]
+    },
+    {
+      "id": "ZAF",
+      "periods": [
+        {
+          "id": "zaf-britain",
+          "power": "Britain",
+          "colonialName": "Cape Colony and Natal",
+          "startYear": 1880,
+          "endYear": 1901,
+          "capital": "Cape Town",
+          "cities": ["Durban"],
+          "history": "Britain held the Cape and Natal. The Boer republics are a second period on this same polygon."
+        },
+        {
+          "id": "zaf-boer",
+          "power": "Boer republics",
+          "colonialName": "South African Republic and Orange Free State",
+          "startYear": 1880,
+          "endYear": 1901,
+          "capital": "Pretoria",
+          "cities": ["Bloemfontein", "Johannesburg"],
+          "history": "The South African Republic and the Orange Free State were Boer republics, not British colonies. Until the South African War ended them, the polygon uses the more-than-one color."
+        },
+        {
+          "id": "zaf-british",
+          "power": "Britain",
+          "colonialName": "British colonies",
+          "startYear": 1902,
+          "endYear": 1909,
+          "capital": "Pretoria",
+          "cities": ["Cape Town", "Bloemfontein"],
+          "history": "After the war, Britain administered the former republics with the Cape and Natal."
+        },
+        {
+          "id": "zaf-union",
+          "power": "South Africa",
+          "colonialName": "Union of South Africa",
+          "startYear": 1910,
+          "endYear": 1960,
+          "capital": "Pretoria",
+          "cities": ["Cape Town", "Bloemfontein"],
+          "history": "The Union joined the four colonies in 1910. It is drawn as South Africa, not as Britain. Pretoria, Cape Town, and Bloemfontein shared the capitals."
+        },
+        {
+          "id": "zaf-republic",
+          "power": null,
+          "colonialName": "Republic of South Africa",
+          "startYear": 1961,
+          "endYear": null,
+          "capital": "Pretoria",
+          "cities": ["Cape Town", "Bloemfontein"],
+          "history": "South Africa became a republic in 1961. That state is not drawn as a colonial administration, so the map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SDS",
+      "periods": [
+        {
+          "id": "sds-before",
+          "power": null,
+          "colonialName": "Before the condominium",
+          "startYear": 1880,
+          "endYear": 1898,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the Anglo-Egyptian condominium. The map stays the paper color."
+        },
+        {
+          "id": "sds-condominium",
+          "power": "Anglo-Egyptian condominium",
+          "colonialName": "Anglo-Egyptian Sudan",
+          "startYear": 1899,
+          "endYear": 1955,
+          "capital": "Khartoum",
+          "cities": ["Juba"],
+          "history": "Britain and Egypt ran one joint government from Khartoum. It is one administration on this map, not two colors."
+        },
+        {
+          "id": "sds-sudan",
+          "power": null,
+          "colonialName": "Sudan",
+          "startYear": 1956,
+          "endYear": 2010,
+          "capital": "Khartoum",
+          "cities": ["Juba"],
+          "history": "After 1956 this polygon was part of independent Sudan. The map stays the paper color."
+        },
+        {
+          "id": "sds-independent",
+          "power": null,
+          "colonialName": "South Sudan",
+          "startYear": 2011,
+          "endYear": null,
+          "capital": "Juba",
+          "cities": [],
+          "history": "South Sudan became independent in 2011. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SDN",
+      "periods": [
+        {
+          "id": "sdn-before",
+          "power": null,
+          "colonialName": "Before the condominium",
+          "startYear": 1880,
+          "endYear": 1898,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the Anglo-Egyptian condominium. The map stays the paper color."
+        },
+        {
+          "id": "sdn-condominium",
+          "power": "Anglo-Egyptian condominium",
+          "colonialName": "Anglo-Egyptian Sudan",
+          "startYear": 1899,
+          "endYear": 1955,
+          "capital": "Khartoum",
+          "cities": ["Omdurman"],
+          "history": "Britain and Egypt ran one joint government. It is one administration on this map, not two colors. The south of this territory is now the South Sudan polygon."
+        },
+        {
+          "id": "sdn-independent",
+          "power": null,
+          "colonialName": "Sudan",
+          "startYear": 1956,
+          "endYear": null,
+          "capital": "Khartoum",
+          "cities": ["Omdurman"],
+          "history": "Sudan became independent in 1956. South Sudan left it in 2011. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "TGO",
+      "periods": [
+        {
+          "id": "tgo-before",
+          "power": null,
+          "colonialName": "Before Togoland",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the German colony. The map stays the paper color."
+        },
+        {
+          "id": "tgo-germany",
+          "power": "Germany",
+          "colonialName": "Togoland",
+          "startYear": 1884,
+          "endYear": 1913,
+          "capital": "Lomé",
+          "cities": ["Aného"],
+          "history": "Germany declared a protectorate in 1884. Lomé was the capital."
+        },
+        {
+          "id": "tgo-france",
+          "power": "France",
+          "colonialName": "Togo",
+          "startYear": 1914,
+          "endYear": 1959,
+          "capital": "Lomé",
+          "cities": ["Sokodé"],
+          "history": "France administered most of Togoland after 1914. A western strip under Britain joined Ghana in 1956. That strip is not given a second color, because it was the smaller part."
+        },
+        {
+          "id": "tgo-independent",
+          "power": null,
+          "colonialName": "Togo",
+          "startYear": 1960,
+          "endYear": null,
+          "capital": "Lomé",
+          "cities": [],
+          "history": "French Togoland became independent in 1960. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "TUN",
+      "periods": [
+        {
+          "id": "tun-beylik",
+          "power": null,
+          "colonialName": "Beylik of Tunis",
+          "startYear": 1880,
+          "endYear": 1880,
+          "capital": "Tunis",
+          "cities": [],
+          "history": "Tunis was still a beylik. France imposed a protectorate the next year. The map stays the paper color."
+        },
+        {
+          "id": "tun-france",
+          "power": "France",
+          "colonialName": "Tunisie",
+          "startYear": 1881,
+          "endYear": 1955,
+          "capital": "Tunis",
+          "cities": ["Sfax"],
+          "history": "France established a protectorate in 1881. The bey remained, and Tunis stayed the capital."
+        },
+        {
+          "id": "tun-independent",
+          "power": null,
+          "colonialName": "Tunisia",
+          "startYear": 1956,
+          "endYear": null,
+          "capital": "Tunis",
+          "cities": [],
+          "history": "Tunisia became independent in 1956. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "UGA",
+      "periods": [
+        {
+          "id": "uga-before",
+          "power": null,
+          "colonialName": "Buganda and neighboring kingdoms",
+          "startYear": 1880,
+          "endYear": 1893,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the British protectorate. The map stays the paper color."
+        },
+        {
+          "id": "uga-britain",
+          "power": "Britain",
+          "colonialName": "Uganda Protectorate",
+          "startYear": 1894,
+          "endYear": 1961,
+          "capital": "Entebbe",
+          "cities": ["Kampala"],
+          "history": "Britain declared the Uganda Protectorate in 1894. Entebbe was the administrative capital."
+        },
+        {
+          "id": "uga-independent",
+          "power": null,
+          "colonialName": "Uganda",
+          "startYear": 1962,
+          "endYear": null,
+          "capital": "Kampala",
+          "cities": ["Entebbe"],
+          "history": "Uganda became independent in 1962. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "SAH",
+      "periods": [
+        {
+          "id": "sah-before",
+          "power": null,
+          "colonialName": "Before Spanish Sahara",
+          "startYear": 1880,
+          "endYear": 1883,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before the Spanish claim. The map stays the paper color."
+        },
+        {
+          "id": "sah-spain",
+          "power": "Spain",
+          "colonialName": "Spanish Sahara",
+          "startYear": 1884,
+          "endYear": 1975,
+          "capital": "El Aaiún",
+          "cities": ["Villa Cisneros"],
+          "history": "Spain claimed a protectorate on this coast in 1884 and later ruled it as Spanish Sahara. El Aaiún was the capital."
+        },
+        {
+          "id": "sah-disputed",
+          "power": null,
+          "colonialName": "Disputed territory",
+          "startYear": 1976,
+          "endYear": null,
+          "capital": null,
+          "cities": [],
+          "history": "Spain left in 1975. Morocco and Mauritania then claimed the territory, and Mauritania withdrew in 1979. No single administration is drawn after 1975. The disputed label stays."
+        }
+      ]
+    },
+    {
+      "id": "ZMB",
+      "periods": [
+        {
+          "id": "zmb-before",
+          "power": null,
+          "colonialName": "Before Northern Rhodesia",
+          "startYear": 1880,
+          "endYear": 1889,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before company rule. The map stays the paper color."
+        },
+        {
+          "id": "zmb-britain",
+          "power": "Britain",
+          "colonialName": "Northern Rhodesia",
+          "startYear": 1890,
+          "endYear": 1963,
+          "capital": "Livingstone",
+          "cities": ["Lusaka", "Ndola"],
+          "history": "The British South Africa Company administered the territory from the 1890s. Britain took it as a protectorate in 1924. The capital moved from Livingstone to Lusaka."
+        },
+        {
+          "id": "zmb-independent",
+          "power": null,
+          "colonialName": "Zambia",
+          "startYear": 1964,
+          "endYear": null,
+          "capital": "Lusaka",
+          "cities": ["Ndola"],
+          "history": "Northern Rhodesia became independent as Zambia in 1964. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "ZWE",
+      "periods": [
+        {
+          "id": "zwe-before",
+          "power": null,
+          "colonialName": "Before Southern Rhodesia",
+          "startYear": 1880,
+          "endYear": 1889,
+          "capital": null,
+          "cities": [],
+          "history": "These years are before company rule. The map stays the paper color."
+        },
+        {
+          "id": "zwe-britain",
+          "power": "Britain",
+          "colonialName": "Southern Rhodesia",
+          "startYear": 1890,
+          "endYear": 1964,
+          "capital": "Salisbury",
+          "cities": ["Bulawayo"],
+          "history": "The British South Africa Company occupied the territory in 1890. It became a self-governing colony in 1923. Salisbury, now Harare, was the capital."
+        },
+        {
+          "id": "zwe-rhodesia",
+          "power": "Rhodesian state",
+          "colonialName": "Rhodesia",
+          "startYear": 1965,
+          "endYear": 1979,
+          "capital": "Salisbury",
+          "cities": ["Bulawayo"],
+          "history": "The colonial government declared independence in 1965. Britain did not accept the declaration. Those years are not painted as Britain."
+        },
+        {
+          "id": "zwe-independent",
+          "power": null,
+          "colonialName": "Zimbabwe",
+          "startYear": 1980,
+          "endYear": null,
+          "capital": "Harare",
+          "cities": ["Bulawayo"],
+          "history": "Recognized independence came in 1980 as Zimbabwe. The map stays the paper color."
+        }
+      ]
+    },
+    {
+      "id": "DZA",
+      "periods": [
+        {
+          "id": "dza-france",
+          "power": "France",
+          "colonialName": "Algérie",
+          "startYear": 1830,
+          "endYear": 1961,
+          "capital": "Algiers",
+          "cities": ["Oran", "Constantine"],
+          "history": "France invaded Algiers in 1830 and ruled Algeria as part of France, not as a protectorate. Algiers was the capital."
+        },
+        {
+          "id": "dza-independent",
+          "power": null,
+          "colonialName": "Algeria",
+          "startYear": 1962,
+          "endYear": null,
+          "capital": "Algiers",
+          "cities": ["Oran"],
+          "history": "Algeria became independent in 1962. The map stays the paper color."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "edition": "CIA World Factbook 2024",
+  "snapshot": "factbook.json @ b8538d78e87c, as republished by worldfactbook.co",
+  "retrieved": "2026-12-11",
+  "license": "Public domain",
+  "countries": {
+    "NGA": {
+      "publishPeoples": true,
+      "estimateYear": 2018,
+      "ethnicGroups": "Hausa 30%, Yoruba 15.5%, Igbo (Ibo) 15.2%, Fulani 6%, Tiv 2.4%, Kanuri/Beriberi 2.4%, Ibibio 1.8%, Ijaw/Izon 1.8%, other 24.9% (2018 est.)",
+      "languages": "English (official), Hausa, Yoruba, Igbo (Ibo), Fulani, over 500 additional indigenous languages"
+    },
+    "TZA": {
+      "publishPeoples": false,
+      "ethnicGroups": "mainland - African 99% (of which 95% are Bantu consisting of more than 130 tribes), other 1% (consisting of Asian, European, and Arab); Zanzibar - Arab, African, mixed Arab and African",
+      "languages": "Kiswahili or Swahili (official), Kiunguja (name for Swahili in Zanzibar), English (official, primary language of commerce, administration, and higher education), Arabic, many local languages"
+    },
+    "SEN": {
+      "publishPeoples": true,
+      "estimateYear": 2019,
+      "ethnicGroups": "Wolof 39.7%, Pulaar 27.5%, Sereer 16%, Mandinka 4.9%, Jola 4.2%, Soninke 2.4%, other 5.4% (includes Europeans and persons of Lebanese descent) (2019 est.)",
+      "languages": "French (official), Wolof, Pulaar, Jola, Mandinka, Serer, Soninke"
+    }
+  }
+}

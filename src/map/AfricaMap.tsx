@@ -1,8 +1,10 @@
-import { forwardRef, useImperativeHandle, useRef } from 'react'
+import { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react'
 import { Layer, Map, Source, type MapLayerMouseEvent, type MapRef } from 'react-map-gl/maplibre'
 import type { Map as MaplibreMap } from 'maplibre-gl'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import type { SelectedCountry } from '../countries.ts'
+import { administrationIndex, colonialFillColor } from '../data/administration.ts'
+import { facts } from '../data/facts.ts'
 
 const HOME = { longitude: 17, latitude: 2, zoom: 2.3 }
 const FLASH_MS = 100
@@ -21,6 +23,7 @@ const mapStyle = {
 }
 
 type AfricaMapProps = {
+  year: number
   onSelect: (country: SelectedCountry | null) => void
 }
 
@@ -60,13 +63,33 @@ function moveToBounds(map: MaplibreMap, box: { minX: number; minY: number; maxX:
 }
 
 export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function AfricaMap(
-  { onSelect },
+  { year, onSelect },
   ref,
 ) {
   const mapRef = useRef<MapRef>(null)
   const hoveredId = useRef<string | null>(null)
   const selectedId = useRef<string | null>(null)
   const flashTimer = useRef<number | null>(null)
+  const applied = useRef<Record<string, number>>({})
+  const [ready, setReady] = useState(false)
+  const indexes = useMemo(() => {
+    const next: Record<string, number> = {}
+    for (const fact of Object.values(facts)) {
+      next[fact.id] = administrationIndex(fact.periods, year)
+    }
+    return next
+  }, [year])
+
+  useEffect(() => {
+    if (!ready) return
+    const map = mapRef.current?.getMap()
+    if (!map?.getSource('africa')) return
+    for (const [id, index] of Object.entries(indexes)) {
+      if (applied.current[id] === index) continue
+      map.setFeatureState({ source: 'africa', id }, { power: index })
+      applied.current[id] = index
+    }
+  }, [ready, indexes])
 
   function clearState(id: string | null, state: { hover?: boolean; selected?: boolean; flash?: boolean }) {
     const map = mapRef.current?.getMap()
@@ -157,7 +180,11 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
         pitchWithRotate={false}
         attributionControl={{ compact: false, customAttribution: 'Natural Earth' }}
         onLoad={() => {
-          mapRef.current?.getMap().touchZoomRotate.disableRotation()
+          const map = mapRef.current?.getMap()
+          if (!map) return
+          map.touchZoomRotate.disableRotation()
+          if (map.isSourceLoaded('africa')) setReady(true)
+          else map.once('idle', () => setReady(true))
         }}
         onMouseMove={onMouseMove}
         onMouseLeave={onMouseLeave}
@@ -169,14 +196,7 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
             id="countries-fill"
             type="fill"
             paint={{
-              'fill-color': [
-                'case',
-                ['boolean', ['feature-state', 'flash'], false],
-                '#ffec27',
-                ['boolean', ['feature-state', 'selected'], false],
-                '#00e436',
-                '#fff1e8',
-              ],
+              'fill-color': colonialFillColor(),
             }}
           />
           <Layer

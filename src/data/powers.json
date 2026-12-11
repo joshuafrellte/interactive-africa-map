@@ -1,0 +1,19 @@
+{
+  "none": { "label": "No colonial administration", "color": "#fff1e8" },
+  "many": { "label": "More than one administration", "color": "#ff004d" },
+  "powers": [
+    { "name": "Britain", "color": "#29adff" },
+    { "name": "France", "color": "#83769c" },
+    { "name": "Portugal", "color": "#ffa300" },
+    { "name": "Belgium", "color": "#ff77a8" },
+    { "name": "Germany", "color": "#ab5236" },
+    { "name": "Italy", "color": "#00e436" },
+    { "name": "Spain", "color": "#ffec27" },
+    { "name": "South Africa", "color": "#ff6c24" },
+    { "name": "Leopold II", "color": "#7e2553" },
+    { "name": "Anglo-Egyptian condominium", "color": "#5f574f" },
+    { "name": "Boer republics", "color": "#008751" },
+    { "name": "Rhodesian state", "color": "#c2c3c7" },
+    { "name": "American Colonization Society", "color": "#1d2b53" }
+  ]
+}
