@@ -2,7 +2,7 @@
 
 A map for learning how languages, peoples, and colonial history intersect across Africa.
 
-Stage 3 colors the map by colonial administration for a chosen year, from 1880 to 1994. Nigeria, Tanzania, and Senegal also have language and people panels. Other countries show colonial periods only.
+Stage 4 adds an official-language map beside the colonial year map. A country is colored only when it has one official language. Nigeria, Tanzania, and Senegal also have people panels.
 
 - [User tutorial](docs/tutorial.md) — how to use the map.
 - [Technical tutorial](docs/technical.md) — how the project is built and what comes next.

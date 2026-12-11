@@ -1,0 +1,1867 @@
+{
+  "edition": "CIA World Factbook languages field, 2025 edition",
+  "retrieved": "2026-12-11",
+  "source": "https://thefactbook.org/fields/languages",
+  "countries": [
+    {
+      "id": "DZA",
+      "comparison": "Arabic and Tamazight are both official, so the official-language map leaves Algeria the paper color. French is a lingua franca and is not marked official.",
+      "text": "Arabic (official), French (lingua franca), Tamazight (official)(dialects include Kabyle (Taqbaylit), Shawiya (Tacawit), Mzab, Tuareg (Tamahaq))",
+      "languages": [
+        {
+          "id": "dza-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "dza-independent",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language. It is the language of daily life and of the state after independence."
+        },
+        {
+          "id": "dza-tamazight",
+          "name": "Tamazight",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "dza-independent",
+          "factbookName": "Tamazight (official)",
+          "history": "Tamazight is an official language. The Factbook names Kabyle, Shawiya, Mzab, and Tuareg as dialects."
+        },
+        {
+          "id": "dza-french",
+          "name": "French",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "dza-france",
+          "factbookName": "French (lingua franca)",
+          "history": "French is the colonial language and remains a lingua franca. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "AGO",
+      "comparison": "Portuguese is the only official language, so Angola takes the Portuguese color. Umbundu and the other home languages are indigenous. The Factbook publishes 2014 shares that add past 100 percent because people could name more than one language. Those shares are not charted.",
+      "text": "Portuguese 71.2% (official), Umbundu 23%, Kikongo 8.2%, Kimbundu 7.8%, Chokwe 6.5%, Nhaneca 3.4%, Nganguela 3.1%, Fiote 2.4%, Kwanhama 2.3%, Muhumbi 2.1%, Luvale 1%, other 3.6% (2014 est.)",
+      "languages": [
+        {
+          "id": "ago-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "ago-portugal",
+          "factbookName": "Portuguese 71.2% (official)",
+          "history": "Portuguese is the official language and the language of the Portuguese administration."
+        },
+        {
+          "id": "ago-umbundu",
+          "name": "Umbundu",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ago-independent",
+          "factbookName": "Umbundu",
+          "history": "Umbundu is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "ago-kikongo",
+          "name": "Kikongo",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ago-independent",
+          "factbookName": "Kikongo",
+          "history": "Kikongo is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "ago-kimbundu",
+          "name": "Kimbundu",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ago-independent",
+          "factbookName": "Kimbundu",
+          "history": "Kimbundu is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "BEN",
+      "comparison": "French is the only language the Factbook marks official. Fon, Yom, and Yoruba are major indigenous languages of the south. The official-language map uses the French color.",
+      "text": "55 languages; French (official); Fon (a Gbe language), Yom (a Gur language) and Yoruba are the most important indigenous languages in the south; half a dozen regionally important languages in the north, including Bariba and Fulfulde",
+      "languages": [
+        {
+          "id": "ben-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "ben-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "ben-fon",
+          "name": "Fon",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ben-before",
+          "factbookName": "Fon",
+          "history": "Fon is an indigenous language of the south. The Factbook calls it one of the most important and does not mark it official."
+        },
+        {
+          "id": "ben-yoruba",
+          "name": "Yoruba",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ben-before",
+          "factbookName": "Yoruba",
+          "history": "Yoruba is an indigenous language of the south. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "BWA",
+      "comparison": "English is the only language the Factbook marks official, so Botswana takes the English color. Setswana is the largest home language in the 2011 list and is not marked official there. Those shares are not charted.",
+      "text": "Setswana 77.3%, Sekalanga 7.4%, Shekgalagadi 3.4%, English (official) 2.8%, Zezuru/Shona 2%, Sesarwa 1.7%, Sembukushu 1.6%, Ndebele 1%, other 2.8% (2011 est.)",
+      "languages": [
+        {
+          "id": "bwa-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "bwa-britain",
+          "factbookName": "English (official)",
+          "history": "English is the official language and the language of the British protectorate."
+        },
+        {
+          "id": "bwa-setswana",
+          "name": "Setswana",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "bwa-before",
+          "factbookName": "Setswana",
+          "history": "Setswana is the largest home language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "BFA",
+      "comparison": "French is the only language the Factbook marks official. Mossi is the largest home language. The official-language map uses the French color. The 2019 shares are not charted.",
+      "text": "Mossi 52.9%, Fula 7.8%, Gourmantche 6.8%, Dyula 5.7%, Bissa 3.3%, Gurunsi 3.2%, French (official) 2.2%, Bwamu 2%, Dagara 2%, San 1.7%, Marka 1.6%, Bobo 1.5%, Senufo 1.5%, Lobi 1.2%, other 6.6% (2019 est.)",
+      "languages": [
+        {
+          "id": "bfa-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "bfa-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "bfa-mossi",
+          "name": "Mossi",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "bfa-before",
+          "factbookName": "Mossi",
+          "history": "Mossi is the largest home language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "bfa-dyula",
+          "name": "Dyula",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "bfa-france",
+          "factbookName": "Dyula",
+          "history": "Dyula is a trade language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "BDI",
+      "comparison": "Kirundi, French, and English are all official, so Burundi stays the paper color. The Factbook says spoken Kirundi is nearly universal, and that the 2008 figures count languages read and written.",
+      "text": "Kirundi (official), French (official), English (official, least spoken), Swahili (2008 est.)",
+      "languages": [
+        {
+          "id": "bdi-kirundi",
+          "name": "Kirundi",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "bdi-before",
+          "factbookName": "Kirundi (official)",
+          "history": "Kirundi is an official language and the language people speak."
+        },
+        {
+          "id": "bdi-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "bdi-belgium",
+          "factbookName": "French (official)",
+          "history": "French is an official language. It came in with Belgian administration."
+        },
+        {
+          "id": "bdi-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "bdi-independent",
+          "factbookName": "English (official",
+          "history": "English is an official language. The Factbook calls it the least spoken of the official languages."
+        },
+        {
+          "id": "bdi-swahili",
+          "name": "Swahili",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "bdi-independent",
+          "factbookName": "Swahili",
+          "history": "Swahili is in the Factbook list and is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "CPV",
+      "comparison": "Portuguese is the only official language, so Cabo Verde takes the Portuguese color. Kriolu is the creole people speak.",
+      "text": "Portuguese (official), Crioulo (a Portuguese-based creole language with two main dialects)",
+      "languages": [
+        {
+          "id": "cpv-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "cpv-portugal",
+          "factbookName": "Portuguese (official)",
+          "history": "Portuguese is the official language and the language of the Portuguese colony."
+        },
+        {
+          "id": "cpv-kriolu",
+          "name": "Kriolu",
+          "role": "major",
+          "origin": "creole",
+          "periodId": "cpv-portugal",
+          "factbookName": "Crioulo",
+          "history": "Kriolu is the Portuguese-based creole of the islands. The Factbook calls it Crioulo and does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "CMR",
+      "comparison": "English and French are both official, so Cameroon stays the paper color. The Factbook also says the country has 24 major African language groups and does not name them here.",
+      "text": "24 major African language groups, English (official), French (official)",
+      "languages": [
+        {
+          "id": "cmr-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "cmr-france",
+          "factbookName": "French (official)",
+          "history": "French is an official language and the language of the larger French mandate."
+        },
+        {
+          "id": "cmr-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "cmr-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language and the language of the British Cameroons."
+        }
+      ]
+    },
+    {
+      "id": "CAF",
+      "comparison": "French is the only language the Factbook marks official, so the Central African Republic takes the French color. Sango is the national lingua franca and is not marked official.",
+      "text": "French (official), Sangho (lingua franca and national language), tribal languages",
+      "languages": [
+        {
+          "id": "caf-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "caf-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "caf-sango",
+          "name": "Sango",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "caf-france",
+          "factbookName": "Sangho (lingua franca and national language)",
+          "history": "Sango is the national lingua franca. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "TCD",
+      "comparison": "French and Arabic are both official, so Chad stays the paper color. Sara is a major language of the south and is not marked official.",
+      "text": "French (official), Arabic (official), Sara (in south), more than 120 languages and dialects",
+      "languages": [
+        {
+          "id": "tcd-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "tcd-france",
+          "factbookName": "French (official)",
+          "history": "French is an official language and the language of the French colony."
+        },
+        {
+          "id": "tcd-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "tcd-france",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language. It is a lingua franca of the north, not the language of the French colony."
+        },
+        {
+          "id": "tcd-sara",
+          "name": "Sara",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "tcd-before",
+          "factbookName": "Sara (in south)",
+          "history": "Sara is a major indigenous language of the south. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "COM",
+      "comparison": "Arabic, French, and Shikomoro are all official, so the Comoros stay the paper color. The Factbook also lists Comorian beside Shikomoro.",
+      "text": "Arabic (official), French (official), Shikomoro (official; similar to Swahili), Comorian",
+      "languages": [
+        {
+          "id": "com-shikomoro",
+          "name": "Shikomoro",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "com-before",
+          "factbookName": "Shikomoro (official",
+          "history": "Shikomoro is an official language. The Factbook says it is similar to Swahili."
+        },
+        {
+          "id": "com-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "com-france",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language and a language of religion and writing."
+        },
+        {
+          "id": "com-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "com-france",
+          "factbookName": "French (official)",
+          "history": "French is an official language and the language of the French colony."
+        }
+      ]
+    },
+    {
+      "id": "COD",
+      "comparison": "French is the only language the Factbook marks official, so the Democratic Republic of the Congo takes the French color. Lingala, Kingwana, Kikongo, and Tshiluba are major languages and are not marked official.",
+      "text": "French (official), Lingala (a trade language), Kingwana (a dialect of Kiswahili or Swahili), Kikongo, Tshiluba",
+      "languages": [
+        {
+          "id": "cod-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "cod-belgium",
+          "factbookName": "French (official)",
+          "history": "French is the official language. It became the language of the Belgian administration."
+        },
+        {
+          "id": "cod-lingala",
+          "name": "Lingala",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "cod-belgium",
+          "factbookName": "Lingala (a trade language)",
+          "history": "Lingala is a trade language. The Factbook does not mark it official."
+        },
+        {
+          "id": "cod-kingwana",
+          "name": "Kingwana",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "cod-belgium",
+          "factbookName": "Kingwana",
+          "history": "Kingwana is a Swahili dialect in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "cod-kikongo",
+          "name": "Kikongo",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "cod-independent",
+          "factbookName": "Kikongo",
+          "history": "Kikongo is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "cod-tshiluba",
+          "name": "Tshiluba",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "cod-independent",
+          "factbookName": "Tshiluba",
+          "history": "Tshiluba is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "COG",
+      "comparison": "French is the only language the Factbook marks official, so the Republic of the Congo takes the French color. Lingala and Monokutuba are trade languages.",
+      "text": "French (official), French Lingala and Monokutuba (trade languages), many local languages and dialects (of which Kikongo is the most widespread)",
+      "languages": [
+        {
+          "id": "cog-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "cog-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "cog-lingala",
+          "name": "Lingala",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "cog-france",
+          "factbookName": "Lingala",
+          "history": "Lingala is a trade language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "cog-monokutuba",
+          "name": "Monokutuba",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "cog-france",
+          "factbookName": "Monokutuba",
+          "history": "Monokutuba is a trade language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "CIV",
+      "comparison": "French is the only language the Factbook marks official, so Ivory Coast takes the French color. Dioula is the most widely spoken of the indigenous languages the Factbook names.",
+      "text": "French (official), 60 native dialects of which Dioula is the most widely spoken",
+      "languages": [
+        {
+          "id": "civ-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "civ-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "civ-dioula",
+          "name": "Dioula",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "civ-france",
+          "factbookName": "Dioula",
+          "history": "Dioula is the most widely spoken indigenous language in the Factbook note. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "DJI",
+      "comparison": "French and Arabic are both official, so Djibouti stays the paper color. Somali and Afar are major indigenous languages and are not marked official.",
+      "text": "French (official), Arabic (official), Somali, Afar",
+      "languages": [
+        {
+          "id": "dji-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "dji-france",
+          "factbookName": "French (official)",
+          "history": "French is an official language and the language of the French colony."
+        },
+        {
+          "id": "dji-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "dji-france",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language. It is not the language of the French colony."
+        },
+        {
+          "id": "dji-somali",
+          "name": "Somali",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "dji-before",
+          "factbookName": "Somali",
+          "history": "Somali is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "dji-afar",
+          "name": "Afar",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "dji-before",
+          "factbookName": "Afar",
+          "history": "Afar is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "EGY",
+      "comparison": "Arabic is the only official language, so Egypt takes the Arabic color. The Factbook says English and French are widely understood by educated classes and does not mark them official.",
+      "text": "Arabic (official); English and French widely understood by educated classes",
+      "languages": [
+        {
+          "id": "egy-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "egy-khedivate",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is the official language and the language of daily life."
+        },
+        {
+          "id": "egy-english",
+          "name": "English",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "egy-britain",
+          "factbookName": "English",
+          "history": "English is widely understood and is not marked official. It spread with the British occupation."
+        },
+        {
+          "id": "egy-french",
+          "name": "French",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "egy-khedivate",
+          "factbookName": "French",
+          "history": "French is widely understood by educated classes. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "GNQ",
+      "comparison": "Spanish, French, and Portuguese are all marked official, so Equatorial Guinea stays the paper color. The 1994 shares are not charted.",
+      "text": "Spanish (official) 67.6%, other (includes Fang, Bubi, Portuguese (official), French (official), Fa d'Ambo spoken in Annobon) 32.4% (1994 est.)",
+      "languages": [
+        {
+          "id": "gnq-spanish",
+          "name": "Spanish",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gnq-spain",
+          "factbookName": "Spanish (official)",
+          "history": "Spanish is an official language and the language of the Spanish colony."
+        },
+        {
+          "id": "gnq-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gnq-independent",
+          "factbookName": "French (official)",
+          "history": "French is an official language. The Factbook lists it inside the other share."
+        },
+        {
+          "id": "gnq-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gnq-spain",
+          "factbookName": "Portuguese (official)",
+          "history": "Portuguese is an official language. The Factbook lists it inside the other share."
+        },
+        {
+          "id": "gnq-fang",
+          "name": "Fang",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gnq-independent",
+          "factbookName": "Fang",
+          "history": "Fang is an indigenous language named in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "ERI",
+      "comparison": "Tigrinya, Arabic, and English are all official, so Eritrea stays the paper color. Tigre, Kunama, and Afar are major languages and are not marked official.",
+      "text": "Tigrinya (official), Arabic (official), English (official), Tigre, Kunama, Afar, other Cushitic languages",
+      "languages": [
+        {
+          "id": "eri-tigrinya",
+          "name": "Tigrinya",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "eri-before",
+          "factbookName": "Tigrinya (official)",
+          "history": "Tigrinya is an official language and an indigenous language of the highlands."
+        },
+        {
+          "id": "eri-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "eri-italy",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language. It is not the language of the Italian colony."
+        },
+        {
+          "id": "eri-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "eri-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language. It came in with the British administration."
+        },
+        {
+          "id": "eri-tigre",
+          "name": "Tigre",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "eri-before",
+          "factbookName": "Tigre",
+          "history": "Tigre is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "SWZ",
+      "comparison": "English and siSwati are both official, so Eswatini stays the paper color.",
+      "text": "English (official, used for government business), siSwati (official)",
+      "languages": [
+        {
+          "id": "swz-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "swz-britain",
+          "factbookName": "English (official",
+          "history": "English is an official language and the language of government business from the British protectorate."
+        },
+        {
+          "id": "swz-siswati",
+          "name": "siSwati",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "swz-before",
+          "factbookName": "siSwati (official)",
+          "history": "siSwati is an official language and the indigenous language of the Swazi kingdom."
+        }
+      ]
+    },
+    {
+      "id": "ETH",
+      "comparison": "Amharic is the only national official language in the Factbook list, so Ethiopia takes the Amharic color. Oromo, Somali, Tigrinya, and Afar are official regional working languages, so their role is co-official. The 2007 shares are not charted.",
+      "text": "Oromo (official regional working language) 33.8%, Amharic (official national language) 29.3%, Somali (official regional working language) 6.2%, Tigrigna (Tigrinya)(official regional working language) 5.9%, Sidamo 4%, Wolaytta 2.2%, Gurage 2%, Afar (official regional working language) 1.7%, Hadiyya 1.7%, Gamo 1.5%, Gedeo 1.3%, Opuuo 1.2%, Kafa 1.1%, other 8.1%, English (2007 est.)",
+      "languages": [
+        {
+          "id": "eth-amharic",
+          "name": "Amharic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Amharic (official national language)",
+          "history": "Amharic is the official national language. It is indigenous, and it is not a European colonial language."
+        },
+        {
+          "id": "eth-oromo",
+          "name": "Oromo",
+          "role": "co-official",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Oromo (official regional working language)",
+          "history": "Oromo is an official regional working language, so the role is co-official. It is not a second national official language."
+        },
+        {
+          "id": "eth-somali",
+          "name": "Somali",
+          "role": "co-official",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Somali (official regional working language)",
+          "history": "Somali is an official regional working language, so the role is co-official."
+        },
+        {
+          "id": "eth-tigrinya",
+          "name": "Tigrinya",
+          "role": "co-official",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Tigrinya)(official regional working language)",
+          "history": "Tigrinya is an official regional working language, so the role is co-official."
+        },
+        {
+          "id": "eth-afar",
+          "name": "Afar",
+          "role": "co-official",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Afar (official regional working language)",
+          "history": "Afar is an official regional working language, so the role is co-official."
+        },
+        {
+          "id": "eth-sidamo",
+          "name": "Sidamo",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "eth-state",
+          "factbookName": "Sidamo",
+          "history": "Sidamo is a major home language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "GAB",
+      "comparison": "French is the only language the Factbook marks official, so Gabon takes the French color. Fang and the other named languages are indigenous and are not marked official.",
+      "text": "French (official), Fang, Myene, Nzebi, Bapounou/Eschira, Bandjabi",
+      "languages": [
+        {
+          "id": "gab-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gab-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "gab-fang",
+          "name": "Fang",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gab-before",
+          "factbookName": "Fang",
+          "history": "Fang is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "GMB",
+      "comparison": "English is the only language the Factbook marks official, so The Gambia takes the English color. Mandinka, Wolof, and Fula are major indigenous languages.",
+      "text": "English (official), Mandinka, Wolof, Fula, other indigenous vernaculars",
+      "languages": [
+        {
+          "id": "gmb-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gmb-britain",
+          "factbookName": "English (official)",
+          "history": "English is the official language and the language of the British colony."
+        },
+        {
+          "id": "gmb-mandinka",
+          "name": "Mandinka",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gmb-britain",
+          "factbookName": "Mandinka",
+          "history": "Mandinka is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "gmb-wolof",
+          "name": "Wolof",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gmb-britain",
+          "factbookName": "Wolof",
+          "history": "Wolof is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "GHA",
+      "comparison": "English is the official language of government. The Factbook 2010 list counts home languages and does not name English, so the English row says so. Asante is the largest home language in that list. The shares are not charted. The official-language map uses the English color.",
+      "text": "Asante 16%, Ewe 14%, Fante 11.6%, Boron (Brong) 4.9%, Dagomba 4.4%, Dangme 4.2%, Dagarte (Dagaba) 3.9%, Kokomba 3.5%, Akyem 3.2%, Ga 3.1%, other 31.2% (2010 est.)",
+      "languages": [
+        {
+          "id": "gha-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gha-britain",
+          "factbookName": null,
+          "history": "The Factbook does not name English in this home-language list. English is the official language and the language of the British colony."
+        },
+        {
+          "id": "gha-asante",
+          "name": "Asante",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gha-britain",
+          "factbookName": "Asante",
+          "history": "Asante is the largest home language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "gha-ewe",
+          "name": "Ewe",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gha-britain",
+          "factbookName": "Ewe",
+          "history": "Ewe is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "gha-fante",
+          "name": "Fante",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gha-britain",
+          "factbookName": "Fante",
+          "history": "Fante is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "GIN",
+      "comparison": "French is the only language the Factbook marks official, so Guinea takes the French color. Pular, Maninka, and Susu are major indigenous languages.",
+      "text": "French (official), Pular, Maninka, Susu, other native languages",
+      "languages": [
+        {
+          "id": "gin-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gin-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "gin-pular",
+          "name": "Pular",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gin-before",
+          "factbookName": "Pular",
+          "history": "Pular is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "gin-maninka",
+          "name": "Maninka",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gin-before",
+          "factbookName": "Maninka",
+          "history": "Maninka is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "gin-susu",
+          "name": "Susu",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gin-before",
+          "factbookName": "Susu",
+          "history": "Susu is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "GNB",
+      "comparison": "Portuguese is the only language the Factbook marks official, so Guinea-Bissau takes the Portuguese color. The Portuguese-based creole is a major language and is not marked official.",
+      "text": "Portuguese-based Creole, Portuguese (official; largely used as a second or third language), Pular (a Fula language), Mandingo",
+      "languages": [
+        {
+          "id": "gnb-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "gnb-portugal",
+          "factbookName": "Portuguese (official",
+          "history": "Portuguese is the official language. The Factbook says it is largely a second or third language."
+        },
+        {
+          "id": "gnb-creole",
+          "name": "Guinea-Bissau Creole",
+          "role": "major",
+          "origin": "creole",
+          "periodId": "gnb-portugal",
+          "factbookName": "Portuguese-based Creole",
+          "history": "The Portuguese-based creole is a major language. The Factbook does not mark it official."
+        },
+        {
+          "id": "gnb-pular",
+          "name": "Pular",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "gnb-portugal",
+          "factbookName": "Pular",
+          "history": "Pular is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "KEN",
+      "comparison": "English and Kiswahili are both official, so Kenya stays the paper color. The Factbook says numerous indigenous languages and does not name them in this field.",
+      "text": "English (official), Kiswahili (official), numerous indigenous languages",
+      "languages": [
+        {
+          "id": "ken-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "ken-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language and the language of the British colony."
+        },
+        {
+          "id": "ken-swahili",
+          "name": "Kiswahili",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "ken-britain",
+          "factbookName": "Kiswahili (official)",
+          "history": "Kiswahili is an official language and the lingua franca of the coast and of trade."
+        }
+      ]
+    },
+    {
+      "id": "LSO",
+      "comparison": "Sesotho and English are both official, so Lesotho stays the paper color.",
+      "text": "Sesotho (official), English (official), Phuthi, Xhosa, Zulu",
+      "languages": [
+        {
+          "id": "lso-sesotho",
+          "name": "Sesotho",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "lso-britain",
+          "factbookName": "Sesotho (official)",
+          "history": "Sesotho is an official language and the indigenous language of Basutoland."
+        },
+        {
+          "id": "lso-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "lso-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language and the language of the British administration."
+        }
+      ]
+    },
+    {
+      "id": "LBR",
+      "comparison": "English is the only language the Factbook marks official, so Liberia takes the English color. The Factbook also says 27 indigenous languages and does not name them in this field.",
+      "text": "English 20% (official) and 27 indigenous languages, including Liberian English variants",
+      "languages": [
+        {
+          "id": "lbr-english",
+          "name": "English",
+          "role": "official",
+          "origin": "diaspora",
+          "periodId": "lbr-republic",
+          "factbookName": "English 20% (official)",
+          "history": "English is the official language. It came with the settler colony, not with a European partition."
+        }
+      ]
+    },
+    {
+      "id": "LBY",
+      "comparison": "Arabic is the only official language, so Libya takes the Arabic color. Italian and English are widely understood in the cities and are not marked official. Tamazight is indigenous and is not marked official.",
+      "text": "Arabic (official), Italian, English (all widely understood in the major cities); Tamazight (Nafusi, Ghadamis, Suknah, Awjilah, Tamasheq)",
+      "languages": [
+        {
+          "id": "lby-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "lby-ottoman",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is the official language and the language of daily life."
+        },
+        {
+          "id": "lby-italian",
+          "name": "Italian",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "lby-italy",
+          "factbookName": "Italian",
+          "history": "Italian is the language of the Italian colony. The Factbook does not mark it official."
+        },
+        {
+          "id": "lby-tamazight",
+          "name": "Tamazight",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "lby-ottoman",
+          "factbookName": "Tamazight",
+          "history": "Tamazight is an indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "MDG",
+      "comparison": "Malagasy and French are both official, so Madagascar stays the paper color. The 2018 shares add past 100 percent because people could name more than one language. Those shares are not charted.",
+      "text": "Malagasy (official) 99.9%, French (official) 23.6%, English 8.2%, other 0.6% (2018 est.)",
+      "languages": [
+        {
+          "id": "mdg-malagasy",
+          "name": "Malagasy",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "mdg-before",
+          "factbookName": "Malagasy (official)",
+          "history": "Malagasy is an official language and the indigenous language of the island."
+        },
+        {
+          "id": "mdg-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "mdg-france",
+          "factbookName": "French (official)",
+          "history": "French is an official language and the language of the French colony."
+        },
+        {
+          "id": "mdg-english",
+          "name": "English",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "mdg-independent",
+          "factbookName": "English",
+          "history": "English is in the Factbook list and is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "MWI",
+      "comparison": "English is the only language the Factbook marks official, so Malawi takes the English color. Chewa is the dominant indigenous language and is not marked official.",
+      "text": "English (official), Chewa (dominant), Lambya, Lomwe, Ngoni, Nkhonde, Nyakyusa, Nyanja, Sena, Tonga, Tumbuka, Yao",
+      "languages": [
+        {
+          "id": "mwi-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "mwi-britain",
+          "factbookName": "English (official)",
+          "history": "English is the official language and the language of the British protectorate."
+        },
+        {
+          "id": "mwi-chewa",
+          "name": "Chewa",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "mwi-before",
+          "factbookName": "Chewa (dominant)",
+          "history": "Chewa is the dominant indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "mwi-tumbuka",
+          "name": "Tumbuka",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "mwi-before",
+          "factbookName": "Tumbuka",
+          "history": "Tumbuka is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "MLI",
+      "comparison": "Bambara is the only language the Factbook marks official, so Mali takes the Bambara color. French has a 2009 share and is not marked official in this list. The Factbook says Mali has 13 national languages besides its official language. The shares are not charted.",
+      "text": "Bambara (official), French 17.2%, Peuhl/Foulfoulbe/Fulani 9.4%, Dogon 7.2%, Maraka/Soninke 6.4%, Malinke 5.6%, Sonrhai/Djerma 5.6%, Minianka 4.3%, Tamacheq 3.5%, Senoufo 2.6%, Bobo 2.1%, other 6.3%, unspecified 0.7% (2009 est.)",
+      "languages": [
+        {
+          "id": "mli-bambara",
+          "name": "Bambara",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "mli-before",
+          "factbookName": "Bambara (official)",
+          "history": "Bambara is the official language. It is a lingua franca of the Niger valley, not the language of the French colony."
+        },
+        {
+          "id": "mli-french",
+          "name": "French",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "mli-france",
+          "factbookName": "French",
+          "history": "French is the language of the French colony. This Factbook list gives it a share and does not mark it official."
+        },
+        {
+          "id": "mli-fulani",
+          "name": "Fulani",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "mli-before",
+          "factbookName": "Fulani",
+          "history": "Fulani is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "MRT",
+      "comparison": "Arabic is the only language the Factbook marks official, so Mauritania takes the Arabic color. Pular, Soninke, and Wolof are national languages in the Factbook note and are not marked official. French is not marked official.",
+      "text": "Arabic (official and national), Pular, Soninke, Wolof (all national languages), French",
+      "languages": [
+        {
+          "id": "mrt-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "mrt-before",
+          "factbookName": "Arabic (official and national)",
+          "history": "Arabic is the official language. The spoken variety is Hassaniya."
+        },
+        {
+          "id": "mrt-pular",
+          "name": "Pular",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "mrt-before",
+          "factbookName": "Pular",
+          "history": "Pular is a national language in the Factbook note. It is not marked official."
+        },
+        {
+          "id": "mrt-french",
+          "name": "French",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "mrt-france",
+          "factbookName": "French",
+          "history": "French is the language of the French colony. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "MAR",
+      "comparison": "Arabic and Tamazight are both official, so Morocco stays the paper color. French is often the language of business and government and is not marked official.",
+      "text": "Arabic (official), Tamazight languages (Tamazight (official), Tachelhit, Tarifit), French (often the language of business, government, and diplomacy)",
+      "languages": [
+        {
+          "id": "mar-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "mar-sultanate",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language and the language of the sultanate."
+        },
+        {
+          "id": "mar-tamazight",
+          "name": "Tamazight",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "mar-sultanate",
+          "factbookName": "Tamazight (official)",
+          "history": "Tamazight is an official language. The Factbook says the proportion of speakers is disputed."
+        },
+        {
+          "id": "mar-french",
+          "name": "French",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "mar-france",
+          "factbookName": "French",
+          "history": "French is the language of the French protectorate. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "MOZ",
+      "comparison": "Portuguese is the only language the Factbook marks official, so Mozambique takes the Portuguese color. Makhuwa is the largest home language. The 2017 shares are not charted.",
+      "text": "Makhuwa 26.1%, Portuguese (official) 16.6%, Tsonga 8.6%, Nyanja 8.1, Sena 7.1%, Lomwe 7.1%, Chuwabo 4.7%, Ndau 3.8%, Tswa 3.8%, other Mozambican languages 11.8%, other 0.5%, unspecified 1.8% (2017 est.)",
+      "languages": [
+        {
+          "id": "moz-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "moz-portugal",
+          "factbookName": "Portuguese (official)",
+          "history": "Portuguese is the official language and the language of the Portuguese colony."
+        },
+        {
+          "id": "moz-makhuwa",
+          "name": "Makhuwa",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "moz-independent",
+          "factbookName": "Makhuwa",
+          "history": "Makhuwa is the largest home language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "moz-tsonga",
+          "name": "Tsonga",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "moz-independent",
+          "factbookName": "Tsonga",
+          "history": "Tsonga is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "NAM",
+      "comparison": "English is the only language the Factbook marks official, so Namibia takes the English color. Oshiwambo languages are the largest home-language group. The Factbook says 13 national languages are recognized. The 2016 shares are not charted.",
+      "text": "Oshiwambo languages 49.7%, Nama/Damara 11%, Kavango languages 10.4%, Afrikaans 9.4%, Herero languages 9.2%, Zambezi languages 4.9%, English (official) 2.3%, other African languages 1.5%, other European languages 0.7%, other 1% (2016 est.)",
+      "languages": [
+        {
+          "id": "nam-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "nam-south-africa",
+          "factbookName": "English (official)",
+          "history": "English is the official language. South Africa administered the territory before independence, and English was the official choice of the new state."
+        },
+        {
+          "id": "nam-oshiwambo",
+          "name": "Oshiwambo",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "nam-before",
+          "factbookName": "Oshiwambo languages",
+          "history": "Oshiwambo languages are the largest home-language group in the Factbook list. They are not marked official."
+        },
+        {
+          "id": "nam-afrikaans",
+          "name": "Afrikaans",
+          "role": "major",
+          "origin": "diaspora",
+          "periodId": "nam-south-africa",
+          "factbookName": "Afrikaans",
+          "history": "Afrikaans is a major language from the South African period. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "NER",
+      "comparison": "French is the only language the Factbook marks official, so Niger takes the French color. Hausa and Zarma are major indigenous languages. The Factbook says Niger has 10 national languages.",
+      "text": "Hausa, Zarma, French (official), Fufulde, Tamashek, Kanuri, Gurmancema, Tagdal",
+      "languages": [
+        {
+          "id": "ner-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "ner-france",
+          "factbookName": "French (official)",
+          "history": "French is the official language and the language of the French colony."
+        },
+        {
+          "id": "ner-hausa",
+          "name": "Hausa",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "ner-before",
+          "factbookName": "Hausa",
+          "history": "Hausa is a major lingua franca in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "ner-zarma",
+          "name": "Zarma",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "ner-before",
+          "factbookName": "Zarma",
+          "history": "Zarma is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "RWA",
+      "comparison": "Kinyarwanda, French, English, and Swahili are all official, so Rwanda stays the paper color. The Factbook calls Kinyarwanda the universal vernacular. The 2002 shares are not charted.",
+      "text": "Kinyarwanda (official, universal Bantu vernacular) 93.2%, French (official) <0.1%, English (official) <0.1%, Swahili/Kiswahili (official, used in commercial centers) <0.1%, more than one language, other 6.3%, unspecified 0.3% (2002 est.)",
+      "languages": [
+        {
+          "id": "rwa-kinyarwanda",
+          "name": "Kinyarwanda",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "rwa-before",
+          "factbookName": "Kinyarwanda (official",
+          "history": "Kinyarwanda is an official language and the vernacular people speak."
+        },
+        {
+          "id": "rwa-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "rwa-belgium",
+          "factbookName": "French (official)",
+          "history": "French is an official language. It came in with Belgian administration."
+        },
+        {
+          "id": "rwa-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "rwa-independent",
+          "factbookName": "English (official)",
+          "history": "English is an official language. The Factbook gives it a very small share."
+        },
+        {
+          "id": "rwa-swahili",
+          "name": "Swahili",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "rwa-independent",
+          "factbookName": "Swahili/Kiswahili (official",
+          "history": "Swahili is an official language used in commercial centers. It is a lingua franca, not the Belgian colonial language."
+        }
+      ]
+    },
+    {
+      "id": "STP",
+      "comparison": "Portuguese is the only language the Factbook marks official, so São Tomé and Príncipe takes the Portuguese color. Forro is a Portuguese-based creole and is not marked official. The 2012 shares add past 100 percent and are not charted.",
+      "text": "Portuguese 98.4% (official), Forro 36.2%, Cabo Verdian 8.5%, French 6.8%, Angolar 6.6%, English 4.9%, Lunguie 1%, other (including sign language) 2.4% (2012 est.)",
+      "languages": [
+        {
+          "id": "stp-portuguese",
+          "name": "Portuguese",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "stp-portugal",
+          "factbookName": "Portuguese 98.4% (official)",
+          "history": "Portuguese is the official language and the language of the Portuguese colony."
+        },
+        {
+          "id": "stp-forro",
+          "name": "Forro",
+          "role": "major",
+          "origin": "creole",
+          "periodId": "stp-portugal",
+          "factbookName": "Forro",
+          "history": "Forro is a Portuguese-based creole. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "SLE",
+      "comparison": "English is the only language the Factbook marks official, so Sierra Leone takes the English color. Krio is the creole understood by most people. Mende and Temne are the principal vernaculars of the south and the north.",
+      "text": "English (official, regular use limited to literate minority), Mende (principal vernacular in the south), Temne (principal vernacular in the north), Krio (English-based Creole, spoken by the descendants of freed Jamaican slaves; a first language for 10% of the population but understood by 95%)",
+      "languages": [
+        {
+          "id": "sle-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "sle-britain",
+          "factbookName": "English (official",
+          "history": "English is the official language. The Factbook says regular use is limited to a literate minority."
+        },
+        {
+          "id": "sle-krio",
+          "name": "Krio",
+          "role": "major",
+          "origin": "creole",
+          "periodId": "sle-britain",
+          "factbookName": "Krio",
+          "history": "Krio is an English-based creole. The Factbook says it is understood by 95 percent of the population and does not mark it official."
+        },
+        {
+          "id": "sle-mende",
+          "name": "Mende",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sle-britain",
+          "factbookName": "Mende",
+          "history": "Mende is the principal vernacular of the south. The Factbook does not mark it official."
+        },
+        {
+          "id": "sle-temne",
+          "name": "Temne",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sle-britain",
+          "factbookName": "Temne",
+          "history": "Temne is the principal vernacular of the north. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "SOM",
+      "comparison": "Somali and Arabic are both official, so Somalia stays the paper color. Italian and English are in the list and are not marked official.",
+      "text": "Somali (official), Arabic (official), Italian, English",
+      "languages": [
+        {
+          "id": "som-somali",
+          "name": "Somali",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "som-before",
+          "factbookName": "Somali (official)",
+          "history": "Somali is an official language and the indigenous language of the country."
+        },
+        {
+          "id": "som-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "som-italy",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language. It is a language of religion and writing, not the Italian colonial language."
+        },
+        {
+          "id": "som-italian",
+          "name": "Italian",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "som-italy",
+          "factbookName": "Italian",
+          "history": "Italian is the language of the Italian colony. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "SOL",
+      "comparison": "The Factbook languages page does not list this polygon on its own. Somali is the language of daily life here. No official language is recorded for the polygon, so it stays the paper color.",
+      "text": "",
+      "languages": [
+        {
+          "id": "sol-somali",
+          "name": "Somali",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sol-before",
+          "factbookName": null,
+          "history": "The Factbook does not name Somaliland as its own language entry. Somali is the indigenous language of this territory."
+        }
+      ]
+    },
+    {
+      "id": "ZAF",
+      "comparison": "Twelve languages are marked official, including South African Sign Language, so South Africa stays the paper color. Zulu is the largest home language in the 2018 list. The shares are languages spoken most often at home, and they are not charted.",
+      "text": "isiZulu or Zulu (official) 25.3%, isiXhosa or Xhosa (official) 14.8%, Afrikaans (official) 12.2%, Sepedi or Pedi (official) 10.1%, Setswana or Tswana (official) 9.1%, English (official) 8.1%, Sesotho or Sotho (official) 7.9%, Xitsonga or Tsonga (official) 3.6%, siSwati or Swati (official) 2.8%, Tshivenda or Venda (official) 2.5%, isiNdebele or Ndebele (official) 1.6%, other (includes South African sign language (official) and Khoi or Khoisan or Khoe languages) 2% (2018 est.)",
+      "languages": [
+        {
+          "id": "zaf-zulu",
+          "name": "Zulu",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Zulu (official)",
+          "history": "Zulu is an official language and the largest home language in the Factbook list."
+        },
+        {
+          "id": "zaf-xhosa",
+          "name": "Xhosa",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Xhosa (official)",
+          "history": "Xhosa is an official language."
+        },
+        {
+          "id": "zaf-afrikaans",
+          "name": "Afrikaans",
+          "role": "official",
+          "origin": "diaspora",
+          "periodId": "zaf-boer",
+          "factbookName": "Afrikaans (official)",
+          "history": "Afrikaans is an official language. It grew from the Dutch settler community, so the origin is diaspora."
+        },
+        {
+          "id": "zaf-pedi",
+          "name": "Pedi",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Pedi (official)",
+          "history": "Pedi is an official language."
+        },
+        {
+          "id": "zaf-tswana",
+          "name": "Tswana",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Tswana (official)",
+          "history": "Tswana is an official language."
+        },
+        {
+          "id": "zaf-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "zaf-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language and the language of the British colonies."
+        },
+        {
+          "id": "zaf-sotho",
+          "name": "Sotho",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Sotho (official)",
+          "history": "Sotho is an official language."
+        },
+        {
+          "id": "zaf-tsonga",
+          "name": "Tsonga",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Tsonga (official)",
+          "history": "Tsonga is an official language."
+        },
+        {
+          "id": "zaf-swati",
+          "name": "Swati",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Swati (official)",
+          "history": "Swati is an official language."
+        },
+        {
+          "id": "zaf-venda",
+          "name": "Venda",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Venda (official)",
+          "history": "Venda is an official language."
+        },
+        {
+          "id": "zaf-ndebele",
+          "name": "Ndebele",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "Ndebele (official)",
+          "history": "Ndebele is an official language."
+        },
+        {
+          "id": "zaf-sign",
+          "name": "South African Sign Language",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zaf-republic",
+          "factbookName": "South African sign language (official)",
+          "history": "South African Sign Language is an official language. The Factbook lists it inside the other share."
+        }
+      ]
+    },
+    {
+      "id": "SDS",
+      "comparison": "English is the only language the Factbook marks official, so South Sudan takes the English color. Arabic, Dinka, and Nuer are major languages and are not marked official.",
+      "text": "English (official), Arabic (includes Juba and Sudanese variants), ethnic languages include Dinka, Nuer, Bari, Zande, Shilluk",
+      "languages": [
+        {
+          "id": "sds-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "sds-condominium",
+          "factbookName": "English (official)",
+          "history": "English is the official language. It came in with the Anglo-Egyptian administration."
+        },
+        {
+          "id": "sds-arabic",
+          "name": "Arabic",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "sds-sudan",
+          "factbookName": "Arabic",
+          "history": "Arabic, including Juba Arabic, is a major language. The Factbook does not mark it official."
+        },
+        {
+          "id": "sds-dinka",
+          "name": "Dinka",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sds-before",
+          "factbookName": "Dinka",
+          "history": "Dinka is a major indigenous language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "sds-nuer",
+          "name": "Nuer",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sds-before",
+          "factbookName": "Nuer",
+          "history": "Nuer is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "SDN",
+      "comparison": "Arabic and English are both official, so Sudan stays the paper color.",
+      "text": "Arabic (official), English (official), Nubian, Ta Bedawie, Fur",
+      "languages": [
+        {
+          "id": "sdn-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "sdn-condominium",
+          "factbookName": "Arabic (official)",
+          "history": "Arabic is an official language and the main language of the north."
+        },
+        {
+          "id": "sdn-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "sdn-condominium",
+          "factbookName": "English (official)",
+          "history": "English is an official language. It came in with the Anglo-Egyptian condominium."
+        },
+        {
+          "id": "sdn-fur",
+          "name": "Fur",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sdn-before",
+          "factbookName": "Fur",
+          "history": "Fur is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "TGO",
+      "comparison": "French is the only language the Factbook marks official, so Togo takes the French color. Ewe and Mina are languages of the south, and Kabye and Dagomba are languages of the north. None of those is marked official, so they are major languages, not co-official.",
+      "text": "French (official, language of commerce), Ewe and Mina (in the south), Kabye (sometimes spelled Kabiye) and Dagomba (in the north)",
+      "languages": [
+        {
+          "id": "tgo-french",
+          "name": "French",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "tgo-france",
+          "factbookName": "French (official",
+          "history": "French is the official language and the language of commerce from the French administration."
+        },
+        {
+          "id": "tgo-ewe",
+          "name": "Ewe",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "tgo-before",
+          "factbookName": "Ewe",
+          "history": "Ewe is an indigenous language of the south. The Factbook does not mark it official."
+        },
+        {
+          "id": "tgo-kabye",
+          "name": "Kabye",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "tgo-before",
+          "factbookName": "Kabye",
+          "history": "Kabye is an indigenous language of the north. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "TUN",
+      "comparison": "Arabic is the only official language, so Tunisia takes the Arabic color. French has no official status in the Factbook note and is still widely spoken. Tamazight is not marked official.",
+      "text": "Arabic (official, one of the languages of commerce), French (commerce), Tamazight",
+      "languages": [
+        {
+          "id": "tun-arabic",
+          "name": "Arabic",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "tun-beylik",
+          "factbookName": "Arabic (official",
+          "history": "Arabic is the official language and a language of commerce."
+        },
+        {
+          "id": "tun-french",
+          "name": "French",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "tun-france",
+          "factbookName": "French (commerce)",
+          "history": "French is the language of the French protectorate. The Factbook gives it no official status and says about two thirds of the population speak it."
+        },
+        {
+          "id": "tun-tamazight",
+          "name": "Tamazight",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "tun-beylik",
+          "factbookName": "Tamazight",
+          "history": "Tamazight is in the Factbook list and is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "UGA",
+      "comparison": "English and Swahili are both official, so Uganda stays the paper color. Luganda is the language used most often in the capital and is not marked official.",
+      "text": "English (official), Ganda or Luganda (most widely used of the Niger-Congo languages and the language used most often in the capital), other Niger-Congo languages, Nilo-Saharan languages, Swahili (official), Arabic",
+      "languages": [
+        {
+          "id": "uga-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "uga-britain",
+          "factbookName": "English (official)",
+          "history": "English is an official language and the language of the British protectorate."
+        },
+        {
+          "id": "uga-swahili",
+          "name": "Swahili",
+          "role": "official",
+          "origin": "lingua-franca",
+          "periodId": "uga-independent",
+          "factbookName": "Swahili (official)",
+          "history": "Swahili is an official language and a lingua franca. It is not the language of the British protectorate."
+        },
+        {
+          "id": "uga-luganda",
+          "name": "Luganda",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "uga-before",
+          "factbookName": "Luganda",
+          "history": "Luganda is the language used most often in the capital. The Factbook does not mark it official."
+        }
+      ]
+    },
+    {
+      "id": "SAH",
+      "comparison": "The Factbook languages page does not list Western Sahara. No official language is recorded here, so the polygon stays the paper color. Spanish was the colonial language and is not given a current share.",
+      "text": "",
+      "languages": [
+        {
+          "id": "sah-arabic",
+          "name": "Arabic",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "sah-disputed",
+          "factbookName": null,
+          "history": "The Factbook does not name a language list for Western Sahara. Arabic, including Hassaniya, is the language of daily life."
+        },
+        {
+          "id": "sah-spanish",
+          "name": "Spanish",
+          "role": "major",
+          "origin": "colonial-official",
+          "periodId": "sah-spain",
+          "factbookName": null,
+          "history": "The Factbook does not name Spanish for Western Sahara. Spanish was the language of the Spanish Sahara administration."
+        }
+      ]
+    },
+    {
+      "id": "ZMB",
+      "comparison": "English is the only language the Factbook marks official, so Zambia takes the English color. Bemba is the largest home language. The 2010 shares are not charted.",
+      "text": "Bemba 33.4%, Nyanja 14.7%, Tonga 11.4%, Lozi 5.5%, Chewa 4.5%, Nsenga 2.9%, Tumbuka 2.5%, Lunda (North Western) 1.9%, Kaonde 1.8%, Lala 1.8%, Lamba 1.8%, English (official) 1.7%, Luvale 1.5%, Mambwe 1.3%, Namwanga 1.2%, Lenje 1.1%, Bisa 1%, other 9.7%, unspecified 0.2% (2010 est.)",
+      "languages": [
+        {
+          "id": "zmb-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "zmb-britain",
+          "factbookName": "English (official)",
+          "history": "English is the official language and the language of the British protectorate."
+        },
+        {
+          "id": "zmb-bemba",
+          "name": "Bemba",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "zmb-before",
+          "factbookName": "Bemba",
+          "history": "Bemba is the largest home language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "zmb-nyanja",
+          "name": "Nyanja",
+          "role": "major",
+          "origin": "lingua-franca",
+          "periodId": "zmb-britain",
+          "factbookName": "Nyanja",
+          "history": "Nyanja is a major language in the Factbook list. It is not marked official."
+        },
+        {
+          "id": "zmb-tonga",
+          "name": "Tonga",
+          "role": "major",
+          "origin": "indigenous",
+          "periodId": "zmb-before",
+          "factbookName": "Tonga",
+          "history": "Tonga is a major indigenous language in the Factbook list. It is not marked official."
+        }
+      ]
+    },
+    {
+      "id": "ZWE",
+      "comparison": "Shona, Ndebele, English, and 13 named minority languages are all official, so Zimbabwe stays the paper color. Shona is the largest mother tongue in the 2022 list. The shares are not charted.",
+      "text": "Shona (official, most widely spoken) 80.9%, Ndebele (official, second most widely spoken) 11.5%, English (official, traditionally used for official business) 0.3%, 13 minority languages (official; includes Chewa, Chibarwe, Kalanga, Koisan, Nambya, Ndau, Shangani, sign language, Sotho, Tonga, Tswana, Venda, and Xhosa) 7%, other 0.3% (2022 est.)",
+      "languages": [
+        {
+          "id": "zwe-shona",
+          "name": "Shona",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-before",
+          "factbookName": "Shona (official",
+          "history": "Shona is an official language and the most widely spoken mother tongue."
+        },
+        {
+          "id": "zwe-ndebele",
+          "name": "Ndebele",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-before",
+          "factbookName": "Ndebele (official",
+          "history": "Ndebele is an official language and the second most widely spoken mother tongue."
+        },
+        {
+          "id": "zwe-english",
+          "name": "English",
+          "role": "official",
+          "origin": "colonial-official",
+          "periodId": "zwe-britain",
+          "factbookName": "English (official",
+          "history": "English is an official language. It was the language of official business in the British colony."
+        },
+        {
+          "id": "zwe-chewa",
+          "name": "Chewa",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-independent",
+          "factbookName": "Chewa",
+          "history": "Chewa is one of the official minority languages named by the Factbook."
+        },
+        {
+          "id": "zwe-kalanga",
+          "name": "Kalanga",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-independent",
+          "factbookName": "Kalanga",
+          "history": "Kalanga is one of the official minority languages named by the Factbook."
+        },
+        {
+          "id": "zwe-ndau",
+          "name": "Ndau",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-independent",
+          "factbookName": "Ndau",
+          "history": "Ndau is one of the official minority languages named by the Factbook."
+        },
+        {
+          "id": "zwe-sign",
+          "name": "Zimbabwean sign language",
+          "role": "official",
+          "origin": "indigenous",
+          "periodId": "zwe-independent",
+          "factbookName": "sign language",
+          "history": "Sign language is one of the official minority languages named by the Factbook."
+        }
+      ]
+    }
+  ]
+}

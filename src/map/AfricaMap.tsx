@@ -3,7 +3,12 @@ import { Layer, Map, Source, type MapLayerMouseEvent, type MapRef } from 'react-
 import type { Map as MaplibreMap } from 'maplibre-gl'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import type { SelectedCountry } from '../countries.ts'
-import { administrationIndex, colonialFillColor } from '../data/administration.ts'
+import {
+  administrationIndex,
+  colonialFillColor,
+  languageFillColor,
+  officialLanguageIndex,
+} from '../data/administration.ts'
 import { facts } from '../data/facts.ts'
 
 const HOME = { longitude: 17, latitude: 2, zoom: 2.3 }
@@ -24,11 +29,13 @@ const mapStyle = {
 
 type AfricaMapProps = {
   year: number
+  mode: 'colonial' | 'languages'
   onSelect: (country: SelectedCountry | null) => void
 }
 
 export type AfricaMapHandle = {
   resetView: () => void
+  resize: () => void
 }
 
 function featureId(feature: { id?: string | number }): string | null {
@@ -63,7 +70,7 @@ function moveToBounds(map: MaplibreMap, box: { minX: number; minY: number; maxX:
 }
 
 export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function AfricaMap(
-  { year, onSelect },
+  { year, mode, onSelect },
   ref,
 ) {
   const mapRef = useRef<MapRef>(null)
@@ -71,25 +78,33 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
   const selectedId = useRef<string | null>(null)
   const flashTimer = useRef<number | null>(null)
   const applied = useRef<Record<string, number>>({})
+  const appliedMode = useRef(mode)
   const [ready, setReady] = useState(false)
   const indexes = useMemo(() => {
     const next: Record<string, number> = {}
     for (const fact of Object.values(facts)) {
-      next[fact.id] = administrationIndex(fact.periods, year)
+      next[fact.id] =
+        mode === 'languages'
+          ? officialLanguageIndex(fact.languages)
+          : administrationIndex(fact.periods, year)
     }
     return next
-  }, [year])
+  }, [mode, year])
 
   useEffect(() => {
     if (!ready) return
     const map = mapRef.current?.getMap()
     if (!map?.getSource('africa')) return
+    if (appliedMode.current !== mode) {
+      applied.current = {}
+      appliedMode.current = mode
+    }
     for (const [id, index] of Object.entries(indexes)) {
       if (applied.current[id] === index) continue
       map.setFeatureState({ source: 'africa', id }, { power: index })
       applied.current[id] = index
     }
-  }, [ready, indexes])
+  }, [ready, indexes, mode])
 
   function clearState(id: string | null, state: { hover?: boolean; selected?: boolean; flash?: boolean }) {
     const map = mapRef.current?.getMap()
@@ -111,6 +126,13 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
         duration: MOVE_MS,
         essential: false,
       })
+    },
+    resize() {
+      try {
+        mapRef.current?.getMap().resize()
+      } catch {
+        // The map canvas is not constructed yet.
+      }
     },
   }))
 
@@ -196,7 +218,7 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
             id="countries-fill"
             type="fill"
             paint={{
-              'fill-color': colonialFillColor(),
+              'fill-color': mode === 'languages' ? languageFillColor() : colonialFillColor(),
             }}
           />
           <Layer

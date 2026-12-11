@@ -4,18 +4,19 @@ Interactive Africa Map is a way to look at a country and see how its languages, 
 
 ## What you can do now
 
-The screen is a year control, a map of Africa, and a panel.
+The screen is a mode control, a map of Africa, and a panel.
 
-1. Move the year slider. The map color is who administered that country in that year. The color changes only when a period starts or ends. It does not blend between colors.
-2. Move the pointer over a country. Its outline thickens.
-3. Click a country. It flashes, then the outline stays thick. The fill stays the color for that year.
-4. Read the panel. A boxed period is active in the chosen year. If two periods with different powers cover that year, the country is red and the panel lists both. Nigeria’s two protectorates are both British, so Nigeria stays blue and the panel lists both names.
+1. Choose Colonial or Languages. Colonial colors the map by who administered the country in the chosen year. Languages colors a country only when it has one official language. A country with more than one official language stays the paper color.
+2. On the colonial map, move the year slider. The color changes only when a period starts or ends. It does not blend between colors.
+3. Move the pointer over a country. Its outline thickens.
+4. Click a country. It flashes, then the outline stays thick. The fill stays the color for that view.
+5. Read the panel. Every country lists its official and major languages, and compares the official language with the major spoken language. A boxed period is active in the chosen year. If two periods with different powers cover that year, the country is red on the colonial map and the panel lists both. Nigeria’s two protectorates are both British, so Nigeria stays blue and the panel lists both names.
 
-Nigeria, Tanzania, and Senegal also show languages and peoples. Every other country shows colonial periods, and says that language and people facts are not compiled yet.
+Nigeria, Tanzania, and Senegal also show peoples. Every other country says people counts are not compiled yet. Tanzania lists Swahili and English both as official, so it stays the paper color on the language map.
 
-Ethiopia stays the paper color except for the Italian occupation of 1936–1941. Liberia stays the paper color through the years on the slider. Its earlier settler colony is still listed in the panel. Western Sahara is labeled disputed. After 1975 it stays the paper color, because no single administration is drawn.
+On the colonial map, Ethiopia stays the paper color except for the Italian occupation of 1936–1941. On the language map it takes the Amharic color, because Amharic is the only national official language. Liberia stays the paper color through the years on the slider. Its earlier settler colony is still listed in the panel. Western Sahara is labeled disputed. After 1975 it stays the paper color, because no single administration is drawn.
 
-If the country you click is small or outside the current view, the map moves to it. On a narrow screen the panel sits under the map. On a wide screen it sits beside the map.
+If the country you click is small or outside the current view, the map moves to it. On a narrow screen the panel sits under the map. On a wide screen it sits beside the map. Drag the gap between them left or right to give either one more room. Each panel keeps its own border. The gap moves in 4px steps. Left and right arrow keys do the same when that gap is focused.
 
 Buttons press in. They shift down and to the right instead of fading.
 
@@ -43,7 +44,7 @@ A language row names a role and an origin badge. The badge names the colonial pe
 
 These parts of the site are specified and not built. Colonial periods and the year control are already on the map. Language and people facts are still limited to Nigeria, Tanzania, and Senegal.
 
-**Languages.** Official and other major languages, with an approximate share and a short history. A country with two official languages lists both as official. Tanzania lists Swahili and English. The map colors a country only when it has one official language. A country with more than one stays uncolored, and the panel lists each one. A language that is official only in part of the country is marked co-official. An origin badge says whether a language is indigenous, a regional lingua franca, a colonial official language, a creole, or a diaspora language. The badge names the colonial period it refers to. The panel compares the official language with the major spoken language.
+**Language shares.** Home-language percentages from the Factbook are named in the comparison when that list publishes them. They are not charted yet. A language that is official only in part of the country is already marked co-official. Ethiopia’s regional working languages are the case on the map.
 
 **Peoples.** The largest reported groups, with a share and a link to the languages they speak. The map does not paint a country in one group's color. It paints a fact about the country, such as the largest reported group being under half, no count being published, or the official language not being the largest group's language. A country with no published count stays uncolored. The full set of those colors is chosen with the patterns.
 

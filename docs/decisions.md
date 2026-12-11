@@ -109,3 +109,15 @@ Language and people facts are still only compiled for Nigeria, Tanzania, and Sen
 Locked in the docs only. Not built.
 
 The source name on a chip is specified to be the link for a share. A comparison, a peoples note, a language history, and each colonial period are specified to carry one link under that block. The host allowlist and the rule for which work backs which claim are in the locked decisions above. The panel still shows the chip as plain text. The sources view that lists each work once remains part of stage 8.
+
+### Panel width
+
+The wide layout no longer keeps the facts panel at a fixed 320px. That width is the start. The gap between the map and the panel is the page color, and each frame keeps its own border. Dragging that gap left or right resizes both, and the arrow keys step it by 16px. The width snaps to the 4px grid. The panel stays at least 240px and the map stays at least 280px. Below 800px the gap is hidden and the panel still stacks under the map.
+
+### Stage 4 — languages
+
+Every map feature now lists languages. The role follows the Factbook languages field: `(official)` stays `official`, and an official regional working language is `co-official`. Ethiopia is the co-official case. Tanzania’s Swahili and English rows were `co-official` and are now both `official`, so the language map leaves Tanzania the paper color.
+
+The language strings for countries other than Nigeria, Tanzania, and Senegal are the 2025 Factbook languages field, retrieved on 11 Dec 2026 from thefactbook.org. Those three countries keep the 2024 pin. Ghana’s 2010 home-language list does not name English. English is still recorded as the official language, and the row says the Factbook does not name it. Western Sahara and Somaliland have no separate Factbook language entry, so they have no official language on this map and stay the paper color.
+
+A country is painted only when it has one official language. The colors are English, French, Portuguese, Arabic, Amharic, and Bambara. Home-language percentages are not charted. People counts outside Nigeria, Tanzania, and Senegal are still not compiled.

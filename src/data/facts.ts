@@ -249,7 +249,7 @@ export const facts: Record<string, Country> = {
       {
         "id": "tza-swahili",
         "name": "Swahili",
-        "role": "co-official",
+        "role": "official",
         "share": null,
         "provenance": null,
         "origin": "lingua-franca",
@@ -260,12 +260,12 @@ export const facts: Record<string, Country> = {
       {
         "id": "tza-english",
         "name": "English",
-        "role": "co-official",
+        "role": "official",
         "share": null,
         "provenance": null,
         "origin": "colonial-official",
         "periodId": "tza-tanganyika",
-        "history": "English is the colonial official language of the Tanganyika Territory. It remains a co-official language of commerce, administration, and higher education. It is not the language most people speak.",
+        "history": "English is the colonial official language of the Tanganyika Territory. It remains an official language of commerce, administration, and higher education. It is not the language most people speak.",
         "glottocode": "stan1293"
       },
       {
@@ -541,9 +541,54 @@ export const facts: Record<string, Country> = {
     "id": "AGO",
     "name": "Angola",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Portuguese is the only official language, so Angola takes the Portuguese color. Umbundu and the other home languages are indigenous. The Factbook publishes 2014 shares that add past 100 percent because people could name more than one language. Those shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "ago-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "ago-portugal",
+        "history": "Portuguese is the official language and the language of the Portuguese administration.",
+        "glottocode": null
+      },
+      {
+        "id": "ago-umbundu",
+        "name": "Umbundu",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ago-independent",
+        "history": "Umbundu is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "ago-kikongo",
+        "name": "Kikongo",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ago-independent",
+        "history": "Kikongo is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "ago-kimbundu",
+        "name": "Kimbundu",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ago-independent",
+        "history": "Kimbundu is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -576,9 +621,43 @@ export const facts: Record<string, Country> = {
     "id": "BEN",
     "name": "Benin",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official. Fon, Yom, and Yoruba are major indigenous languages of the south. The official-language map uses the French color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "ben-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "ben-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "ben-fon",
+        "name": "Fon",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ben-before",
+        "history": "Fon is an indigenous language of the south. The Factbook calls it one of the most important and does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "ben-yoruba",
+        "name": "Yoruba",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ben-before",
+        "history": "Yoruba is an indigenous language of the south. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -624,9 +703,32 @@ export const facts: Record<string, Country> = {
     "id": "BWA",
     "name": "Botswana",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Botswana takes the English color. Setswana is the largest home language in the 2011 list and is not marked official there. Those shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "bwa-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "bwa-britain",
+        "history": "English is the official language and the language of the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "bwa-setswana",
+        "name": "Setswana",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "bwa-before",
+        "history": "Setswana is the largest home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -667,9 +769,43 @@ export const facts: Record<string, Country> = {
     "id": "BFA",
     "name": "Burkina Faso",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official. Mossi is the largest home language. The official-language map uses the French color. The 2019 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "bfa-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "bfa-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "bfa-mossi",
+        "name": "Mossi",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "bfa-before",
+        "history": "Mossi is the largest home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "bfa-dyula",
+        "name": "Dyula",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "bfa-france",
+        "history": "Dyula is a trade language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -710,9 +846,54 @@ export const facts: Record<string, Country> = {
     "id": "BDI",
     "name": "Burundi",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Kirundi, French, and English are all official, so Burundi stays the paper color. The Factbook says spoken Kirundi is nearly universal, and that the 2008 figures count languages read and written.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "bdi-kirundi",
+        "name": "Kirundi",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "bdi-before",
+        "history": "Kirundi is an official language and the language people speak.",
+        "glottocode": null
+      },
+      {
+        "id": "bdi-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "bdi-belgium",
+        "history": "French is an official language. It came in with Belgian administration.",
+        "glottocode": null
+      },
+      {
+        "id": "bdi-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "bdi-independent",
+        "history": "English is an official language. The Factbook calls it the least spoken of the official languages.",
+        "glottocode": null
+      },
+      {
+        "id": "bdi-swahili",
+        "name": "Swahili",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "bdi-independent",
+        "history": "Swahili is in the Factbook list and is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -767,9 +948,32 @@ export const facts: Record<string, Country> = {
     "id": "CPV",
     "name": "Cabo Verde",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Portuguese is the only official language, so Cabo Verde takes the Portuguese color. Kriolu is the creole people speak.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "cpv-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "cpv-portugal",
+        "history": "Portuguese is the official language and the language of the Portuguese colony.",
+        "glottocode": null
+      },
+      {
+        "id": "cpv-kriolu",
+        "name": "Kriolu",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "creole",
+        "periodId": "cpv-portugal",
+        "history": "Kriolu is the Portuguese-based creole of the islands. The Factbook calls it Crioulo and does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -801,9 +1005,32 @@ export const facts: Record<string, Country> = {
     "id": "CMR",
     "name": "Cameroon",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English and French are both official, so Cameroon stays the paper color. The Factbook also says the country has 24 major African language groups and does not name them here.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "cmr-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "cmr-france",
+        "history": "French is an official language and the language of the larger French mandate.",
+        "glottocode": null
+      },
+      {
+        "id": "cmr-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "cmr-britain",
+        "history": "English is an official language and the language of the British Cameroons.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -871,9 +1098,32 @@ export const facts: Record<string, Country> = {
     "id": "CAF",
     "name": "Central African Republic",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so the Central African Republic takes the French color. Sango is the national lingua franca and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "caf-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "caf-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "caf-sango",
+        "name": "Sango",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "caf-france",
+        "history": "Sango is the national lingua franca. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -914,9 +1164,43 @@ export const facts: Record<string, Country> = {
     "id": "TCD",
     "name": "Chad",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French and Arabic are both official, so Chad stays the paper color. Sara is a major language of the south and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "tcd-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "tcd-france",
+        "history": "French is an official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "tcd-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "tcd-france",
+        "history": "Arabic is an official language. It is a lingua franca of the north, not the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "tcd-sara",
+        "name": "Sara",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "tcd-before",
+        "history": "Sara is a major indigenous language of the south. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -957,9 +1241,43 @@ export const facts: Record<string, Country> = {
     "id": "COM",
     "name": "Comoros",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic, French, and Shikomoro are all official, so the Comoros stay the paper color. The Factbook also lists Comorian beside Shikomoro.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "com-shikomoro",
+        "name": "Shikomoro",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "com-before",
+        "history": "Shikomoro is an official language. The Factbook says it is similar to Swahili.",
+        "glottocode": null
+      },
+      {
+        "id": "com-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "com-france",
+        "history": "Arabic is an official language and a language of religion and writing.",
+        "glottocode": null
+      },
+      {
+        "id": "com-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "com-france",
+        "history": "French is an official language and the language of the French colony.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1000,9 +1318,65 @@ export const facts: Record<string, Country> = {
     "id": "COD",
     "name": "Democratic Republic of the Congo",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so the Democratic Republic of the Congo takes the French color. Lingala, Kingwana, Kikongo, and Tshiluba are major languages and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "cod-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "cod-belgium",
+        "history": "French is the official language. It became the language of the Belgian administration.",
+        "glottocode": null
+      },
+      {
+        "id": "cod-lingala",
+        "name": "Lingala",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "cod-belgium",
+        "history": "Lingala is a trade language. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "cod-kingwana",
+        "name": "Kingwana",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "cod-belgium",
+        "history": "Kingwana is a Swahili dialect in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "cod-kikongo",
+        "name": "Kikongo",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "cod-independent",
+        "history": "Kikongo is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "cod-tshiluba",
+        "name": "Tshiluba",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "cod-independent",
+        "history": "Tshiluba is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1056,9 +1430,43 @@ export const facts: Record<string, Country> = {
     "id": "COG",
     "name": "Republic of the Congo",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so the Republic of the Congo takes the French color. Lingala and Monokutuba are trade languages.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "cog-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "cog-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "cog-lingala",
+        "name": "Lingala",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "cog-france",
+        "history": "Lingala is a trade language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "cog-monokutuba",
+        "name": "Monokutuba",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "cog-france",
+        "history": "Monokutuba is a trade language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1089,9 +1497,32 @@ export const facts: Record<string, Country> = {
     "id": "CIV",
     "name": "Ivory Coast",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so Ivory Coast takes the French color. Dioula is the most widely spoken of the indigenous languages the Factbook names.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "civ-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "civ-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "civ-dioula",
+        "name": "Dioula",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "civ-france",
+        "history": "Dioula is the most widely spoken indigenous language in the Factbook note. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1135,9 +1566,54 @@ export const facts: Record<string, Country> = {
     "id": "DJI",
     "name": "Djibouti",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French and Arabic are both official, so Djibouti stays the paper color. Somali and Afar are major indigenous languages and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "dji-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "dji-france",
+        "history": "French is an official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "dji-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "dji-france",
+        "history": "Arabic is an official language. It is not the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "dji-somali",
+        "name": "Somali",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "dji-before",
+        "history": "Somali is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "dji-afar",
+        "name": "Afar",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "dji-before",
+        "history": "Afar is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1178,9 +1654,43 @@ export const facts: Record<string, Country> = {
     "id": "EGY",
     "name": "Egypt",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic is the only official language, so Egypt takes the Arabic color. The Factbook says English and French are widely understood by educated classes and does not mark them official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "egy-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "egy-khedivate",
+        "history": "Arabic is the official language and the language of daily life.",
+        "glottocode": null
+      },
+      {
+        "id": "egy-english",
+        "name": "English",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "egy-britain",
+        "history": "English is widely understood and is not marked official. It spread with the British occupation.",
+        "glottocode": null
+      },
+      {
+        "id": "egy-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "egy-khedivate",
+        "history": "French is widely understood by educated classes. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1225,9 +1735,54 @@ export const facts: Record<string, Country> = {
     "id": "GNQ",
     "name": "Equatorial Guinea",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Spanish, French, and Portuguese are all marked official, so Equatorial Guinea stays the paper color. The 1994 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gnq-spanish",
+        "name": "Spanish",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gnq-spain",
+        "history": "Spanish is an official language and the language of the Spanish colony.",
+        "glottocode": null
+      },
+      {
+        "id": "gnq-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gnq-independent",
+        "history": "French is an official language. The Factbook lists it inside the other share.",
+        "glottocode": null
+      },
+      {
+        "id": "gnq-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gnq-spain",
+        "history": "Portuguese is an official language. The Factbook lists it inside the other share.",
+        "glottocode": null
+      },
+      {
+        "id": "gnq-fang",
+        "name": "Fang",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gnq-independent",
+        "history": "Fang is an indigenous language named in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1260,9 +1815,54 @@ export const facts: Record<string, Country> = {
     "id": "ERI",
     "name": "Eritrea",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Tigrinya, Arabic, and English are all official, so Eritrea stays the paper color. Tigre, Kunama, and Afar are major languages and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "eri-tigrinya",
+        "name": "Tigrinya",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eri-before",
+        "history": "Tigrinya is an official language and an indigenous language of the highlands.",
+        "glottocode": null
+      },
+      {
+        "id": "eri-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "eri-italy",
+        "history": "Arabic is an official language. It is not the language of the Italian colony.",
+        "glottocode": null
+      },
+      {
+        "id": "eri-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "eri-britain",
+        "history": "English is an official language. It came in with the British administration.",
+        "glottocode": null
+      },
+      {
+        "id": "eri-tigre",
+        "name": "Tigre",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eri-before",
+        "history": "Tigre is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1325,9 +1925,32 @@ export const facts: Record<string, Country> = {
     "id": "SWZ",
     "name": "eSwatini",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English and siSwati are both official, so Eswatini stays the paper color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "swz-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "swz-britain",
+        "history": "English is an official language and the language of government business from the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "swz-siswati",
+        "name": "siSwati",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "swz-before",
+        "history": "siSwati is an official language and the indigenous language of the Swazi kingdom.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1370,9 +1993,76 @@ export const facts: Record<string, Country> = {
     "id": "ETH",
     "name": "Ethiopia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Amharic is the only national official language in the Factbook list, so Ethiopia takes the Amharic color. Oromo, Somali, Tigrinya, and Afar are official regional working languages, so their role is co-official. The 2007 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "eth-amharic",
+        "name": "Amharic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Amharic is the official national language. It is indigenous, and it is not a European colonial language.",
+        "glottocode": null
+      },
+      {
+        "id": "eth-oromo",
+        "name": "Oromo",
+        "role": "co-official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Oromo is an official regional working language, so the role is co-official. It is not a second national official language.",
+        "glottocode": null
+      },
+      {
+        "id": "eth-somali",
+        "name": "Somali",
+        "role": "co-official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Somali is an official regional working language, so the role is co-official.",
+        "glottocode": null
+      },
+      {
+        "id": "eth-tigrinya",
+        "name": "Tigrinya",
+        "role": "co-official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Tigrinya is an official regional working language, so the role is co-official.",
+        "glottocode": null
+      },
+      {
+        "id": "eth-afar",
+        "name": "Afar",
+        "role": "co-official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Afar is an official regional working language, so the role is co-official.",
+        "glottocode": null
+      },
+      {
+        "id": "eth-sidamo",
+        "name": "Sidamo",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "eth-state",
+        "history": "Sidamo is a major home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1416,9 +2106,32 @@ export const facts: Record<string, Country> = {
     "id": "GAB",
     "name": "Gabon",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so Gabon takes the French color. Fang and the other named languages are indigenous and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gab-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gab-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "gab-fang",
+        "name": "Fang",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gab-before",
+        "history": "Fang is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1459,9 +2172,43 @@ export const facts: Record<string, Country> = {
     "id": "GMB",
     "name": "Gambia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so The Gambia takes the English color. Mandinka, Wolof, and Fula are major indigenous languages.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gmb-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gmb-britain",
+        "history": "English is the official language and the language of the British colony.",
+        "glottocode": null
+      },
+      {
+        "id": "gmb-mandinka",
+        "name": "Mandinka",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gmb-britain",
+        "history": "Mandinka is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "gmb-wolof",
+        "name": "Wolof",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gmb-britain",
+        "history": "Wolof is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1492,9 +2239,54 @@ export const facts: Record<string, Country> = {
     "id": "GHA",
     "name": "Ghana",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the official language of government. The Factbook 2010 list counts home languages and does not name English, so the English row says so. Asante is the largest home language in that list. The shares are not charted. The official-language map uses the English color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gha-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gha-britain",
+        "history": "The Factbook does not name English in this home-language list. English is the official language and the language of the British colony.",
+        "glottocode": null
+      },
+      {
+        "id": "gha-asante",
+        "name": "Asante",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gha-britain",
+        "history": "Asante is the largest home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "gha-ewe",
+        "name": "Ewe",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gha-britain",
+        "history": "Ewe is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "gha-fante",
+        "name": "Fante",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gha-britain",
+        "history": "Fante is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1528,9 +2320,54 @@ export const facts: Record<string, Country> = {
     "id": "GIN",
     "name": "Guinea",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so Guinea takes the French color. Pular, Maninka, and Susu are major indigenous languages.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gin-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gin-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "gin-pular",
+        "name": "Pular",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gin-before",
+        "history": "Pular is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "gin-maninka",
+        "name": "Maninka",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gin-before",
+        "history": "Maninka is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "gin-susu",
+        "name": "Susu",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gin-before",
+        "history": "Susu is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1571,9 +2408,43 @@ export const facts: Record<string, Country> = {
     "id": "GNB",
     "name": "Guinea-Bissau",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Portuguese is the only language the Factbook marks official, so Guinea-Bissau takes the Portuguese color. The Portuguese-based creole is a major language and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "gnb-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "gnb-portugal",
+        "history": "Portuguese is the official language. The Factbook says it is largely a second or third language.",
+        "glottocode": null
+      },
+      {
+        "id": "gnb-creole",
+        "name": "Guinea-Bissau Creole",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "creole",
+        "periodId": "gnb-portugal",
+        "history": "The Portuguese-based creole is a major language. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "gnb-pular",
+        "name": "Pular",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "gnb-portugal",
+        "history": "Pular is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1604,9 +2475,32 @@ export const facts: Record<string, Country> = {
     "id": "KEN",
     "name": "Kenya",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English and Kiswahili are both official, so Kenya stays the paper color. The Factbook says numerous indigenous languages and does not name them in this field.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "ken-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "ken-britain",
+        "history": "English is an official language and the language of the British colony.",
+        "glottocode": null
+      },
+      {
+        "id": "ken-swahili",
+        "name": "Kiswahili",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "ken-britain",
+        "history": "Kiswahili is an official language and the lingua franca of the coast and of trade.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1650,9 +2544,32 @@ export const facts: Record<string, Country> = {
     "id": "LSO",
     "name": "Lesotho",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Sesotho and English are both official, so Lesotho stays the paper color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "lso-sesotho",
+        "name": "Sesotho",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "lso-britain",
+        "history": "Sesotho is an official language and the indigenous language of Basutoland.",
+        "glottocode": null
+      },
+      {
+        "id": "lso-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "lso-britain",
+        "history": "English is an official language and the language of the British administration.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1683,9 +2600,21 @@ export const facts: Record<string, Country> = {
     "id": "LBR",
     "name": "Liberia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Liberia takes the English color. The Factbook also says 27 indigenous languages and does not name them in this field.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "lbr-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "diaspora",
+        "periodId": "lbr-republic",
+        "history": "English is the official language. It came with the settler colony, not with a European partition.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1718,9 +2647,43 @@ export const facts: Record<string, Country> = {
     "id": "LBY",
     "name": "Libya",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic is the only official language, so Libya takes the Arabic color. Italian and English are widely understood in the cities and are not marked official. Tamazight is indigenous and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "lby-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "lby-ottoman",
+        "history": "Arabic is the official language and the language of daily life.",
+        "glottocode": null
+      },
+      {
+        "id": "lby-italian",
+        "name": "Italian",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "lby-italy",
+        "history": "Italian is the language of the Italian colony. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "lby-tamazight",
+        "name": "Tamazight",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "lby-ottoman",
+        "history": "Tamazight is an indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1787,9 +2750,43 @@ export const facts: Record<string, Country> = {
     "id": "MDG",
     "name": "Madagascar",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Malagasy and French are both official, so Madagascar stays the paper color. The 2018 shares add past 100 percent because people could name more than one language. Those shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "mdg-malagasy",
+        "name": "Malagasy",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mdg-before",
+        "history": "Malagasy is an official language and the indigenous language of the island.",
+        "glottocode": null
+      },
+      {
+        "id": "mdg-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "mdg-france",
+        "history": "French is an official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "mdg-english",
+        "name": "English",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "mdg-independent",
+        "history": "English is in the Factbook list and is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1832,9 +2829,43 @@ export const facts: Record<string, Country> = {
     "id": "MWI",
     "name": "Malawi",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Malawi takes the English color. Chewa is the dominant indigenous language and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "mwi-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "mwi-britain",
+        "history": "English is the official language and the language of the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "mwi-chewa",
+        "name": "Chewa",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mwi-before",
+        "history": "Chewa is the dominant indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "mwi-tumbuka",
+        "name": "Tumbuka",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mwi-before",
+        "history": "Tumbuka is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1878,9 +2909,43 @@ export const facts: Record<string, Country> = {
     "id": "MLI",
     "name": "Mali",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Bambara is the only language the Factbook marks official, so Mali takes the Bambara color. French has a 2009 share and is not marked official in this list. The Factbook says Mali has 13 national languages besides its official language. The shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "mli-bambara",
+        "name": "Bambara",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "mli-before",
+        "history": "Bambara is the official language. It is a lingua franca of the Niger valley, not the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "mli-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "mli-france",
+        "history": "French is the language of the French colony. This Factbook list gives it a share and does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "mli-fulani",
+        "name": "Fulani",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mli-before",
+        "history": "Fulani is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1922,9 +2987,43 @@ export const facts: Record<string, Country> = {
     "id": "MRT",
     "name": "Mauritania",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic is the only language the Factbook marks official, so Mauritania takes the Arabic color. Pular, Soninke, and Wolof are national languages in the Factbook note and are not marked official. French is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "mrt-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mrt-before",
+        "history": "Arabic is the official language. The spoken variety is Hassaniya.",
+        "glottocode": null
+      },
+      {
+        "id": "mrt-pular",
+        "name": "Pular",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mrt-before",
+        "history": "Pular is a national language in the Factbook note. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "mrt-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "mrt-france",
+        "history": "French is the language of the French colony. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -1965,9 +3064,43 @@ export const facts: Record<string, Country> = {
     "id": "MAR",
     "name": "Morocco",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic and Tamazight are both official, so Morocco stays the paper color. French is often the language of business and government and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "mar-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mar-sultanate",
+        "history": "Arabic is an official language and the language of the sultanate.",
+        "glottocode": null
+      },
+      {
+        "id": "mar-tamazight",
+        "name": "Tamazight",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "mar-sultanate",
+        "history": "Tamazight is an official language. The Factbook says the proportion of speakers is disputed.",
+        "glottocode": null
+      },
+      {
+        "id": "mar-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "mar-france",
+        "history": "French is the language of the French protectorate. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2025,9 +3158,43 @@ export const facts: Record<string, Country> = {
     "id": "MOZ",
     "name": "Mozambique",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Portuguese is the only language the Factbook marks official, so Mozambique takes the Portuguese color. Makhuwa is the largest home language. The 2017 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "moz-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "moz-portugal",
+        "history": "Portuguese is the official language and the language of the Portuguese colony.",
+        "glottocode": null
+      },
+      {
+        "id": "moz-makhuwa",
+        "name": "Makhuwa",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "moz-independent",
+        "history": "Makhuwa is the largest home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "moz-tsonga",
+        "name": "Tsonga",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "moz-independent",
+        "history": "Tsonga is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2061,9 +3228,43 @@ export const facts: Record<string, Country> = {
     "id": "NAM",
     "name": "Namibia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Namibia takes the English color. Oshiwambo languages are the largest home-language group. The Factbook says 13 national languages are recognized. The 2016 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "nam-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "nam-south-africa",
+        "history": "English is the official language. South Africa administered the territory before independence, and English was the official choice of the new state.",
+        "glottocode": null
+      },
+      {
+        "id": "nam-oshiwambo",
+        "name": "Oshiwambo",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "nam-before",
+        "history": "Oshiwambo languages are the largest home-language group in the Factbook list. They are not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "nam-afrikaans",
+        "name": "Afrikaans",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "diaspora",
+        "periodId": "nam-south-africa",
+        "history": "Afrikaans is a major language from the South African period. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2117,9 +3318,43 @@ export const facts: Record<string, Country> = {
     "id": "NER",
     "name": "Niger",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so Niger takes the French color. Hausa and Zarma are major indigenous languages. The Factbook says Niger has 10 national languages.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "ner-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "ner-france",
+        "history": "French is the official language and the language of the French colony.",
+        "glottocode": null
+      },
+      {
+        "id": "ner-hausa",
+        "name": "Hausa",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "ner-before",
+        "history": "Hausa is a major lingua franca in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "ner-zarma",
+        "name": "Zarma",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "ner-before",
+        "history": "Zarma is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2160,9 +3395,54 @@ export const facts: Record<string, Country> = {
     "id": "RWA",
     "name": "Rwanda",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Kinyarwanda, French, English, and Swahili are all official, so Rwanda stays the paper color. The Factbook calls Kinyarwanda the universal vernacular. The 2002 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "rwa-kinyarwanda",
+        "name": "Kinyarwanda",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "rwa-before",
+        "history": "Kinyarwanda is an official language and the vernacular people speak.",
+        "glottocode": null
+      },
+      {
+        "id": "rwa-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "rwa-belgium",
+        "history": "French is an official language. It came in with Belgian administration.",
+        "glottocode": null
+      },
+      {
+        "id": "rwa-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "rwa-independent",
+        "history": "English is an official language. The Factbook gives it a very small share.",
+        "glottocode": null
+      },
+      {
+        "id": "rwa-swahili",
+        "name": "Swahili",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "rwa-independent",
+        "history": "Swahili is an official language used in commercial centers. It is a lingua franca, not the Belgian colonial language.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2215,9 +3495,32 @@ export const facts: Record<string, Country> = {
     "id": "STP",
     "name": "São Tomé and Principe",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Portuguese is the only language the Factbook marks official, so São Tomé and Príncipe takes the Portuguese color. Forro is a Portuguese-based creole and is not marked official. The 2012 shares add past 100 percent and are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "stp-portuguese",
+        "name": "Portuguese",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "stp-portugal",
+        "history": "Portuguese is the official language and the language of the Portuguese colony.",
+        "glottocode": null
+      },
+      {
+        "id": "stp-forro",
+        "name": "Forro",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "creole",
+        "periodId": "stp-portugal",
+        "history": "Forro is a Portuguese-based creole. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2248,9 +3551,54 @@ export const facts: Record<string, Country> = {
     "id": "SLE",
     "name": "Sierra Leone",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Sierra Leone takes the English color. Krio is the creole understood by most people. Mende and Temne are the principal vernaculars of the south and the north.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "sle-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "sle-britain",
+        "history": "English is the official language. The Factbook says regular use is limited to a literate minority.",
+        "glottocode": null
+      },
+      {
+        "id": "sle-krio",
+        "name": "Krio",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "creole",
+        "periodId": "sle-britain",
+        "history": "Krio is an English-based creole. The Factbook says it is understood by 95 percent of the population and does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "sle-mende",
+        "name": "Mende",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sle-britain",
+        "history": "Mende is the principal vernacular of the south. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "sle-temne",
+        "name": "Temne",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sle-britain",
+        "history": "Temne is the principal vernacular of the north. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2283,9 +3631,43 @@ export const facts: Record<string, Country> = {
     "id": "SOM",
     "name": "Somalia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Somali and Arabic are both official, so Somalia stays the paper color. Italian and English are in the list and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "som-somali",
+        "name": "Somali",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "som-before",
+        "history": "Somali is an official language and the indigenous language of the country.",
+        "glottocode": null
+      },
+      {
+        "id": "som-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "som-italy",
+        "history": "Arabic is an official language. It is a language of religion and writing, not the Italian colonial language.",
+        "glottocode": null
+      },
+      {
+        "id": "som-italian",
+        "name": "Italian",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "som-italy",
+        "history": "Italian is the language of the Italian colony. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2346,9 +3728,21 @@ export const facts: Record<string, Country> = {
     "id": "SOL",
     "name": "Somaliland",
     "disputed": false,
-    "comparison": "",
+    "comparison": "The Factbook languages page does not list this polygon on its own. Somali is the language of daily life here. No official language is recorded for the polygon, so it stays the paper color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "sol-somali",
+        "name": "Somali",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sol-before",
+        "history": "The Factbook does not name Somaliland as its own language entry. Somali is the indigenous language of this territory.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2391,9 +3785,142 @@ export const facts: Record<string, Country> = {
     "id": "ZAF",
     "name": "South Africa",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Twelve languages are marked official, including South African Sign Language, so South Africa stays the paper color. Zulu is the largest home language in the 2018 list. The shares are languages spoken most often at home, and they are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "zaf-zulu",
+        "name": "Zulu",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Zulu is an official language and the largest home language in the Factbook list.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-xhosa",
+        "name": "Xhosa",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Xhosa is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-afrikaans",
+        "name": "Afrikaans",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "diaspora",
+        "periodId": "zaf-boer",
+        "history": "Afrikaans is an official language. It grew from the Dutch settler community, so the origin is diaspora.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-pedi",
+        "name": "Pedi",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Pedi is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-tswana",
+        "name": "Tswana",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Tswana is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "zaf-britain",
+        "history": "English is an official language and the language of the British colonies.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-sotho",
+        "name": "Sotho",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Sotho is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-tsonga",
+        "name": "Tsonga",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Tsonga is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-swati",
+        "name": "Swati",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Swati is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-venda",
+        "name": "Venda",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Venda is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-ndebele",
+        "name": "Ndebele",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "Ndebele is an official language.",
+        "glottocode": null
+      },
+      {
+        "id": "zaf-sign",
+        "name": "South African Sign Language",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zaf-republic",
+        "history": "South African Sign Language is an official language. The Factbook lists it inside the other share.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2466,9 +3993,54 @@ export const facts: Record<string, Country> = {
     "id": "SDS",
     "name": "South Sudan",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so South Sudan takes the English color. Arabic, Dinka, and Nuer are major languages and are not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "sds-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "sds-condominium",
+        "history": "English is the official language. It came in with the Anglo-Egyptian administration.",
+        "glottocode": null
+      },
+      {
+        "id": "sds-arabic",
+        "name": "Arabic",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "sds-sudan",
+        "history": "Arabic, including Juba Arabic, is a major language. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "sds-dinka",
+        "name": "Dinka",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sds-before",
+        "history": "Dinka is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "sds-nuer",
+        "name": "Nuer",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sds-before",
+        "history": "Nuer is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2521,9 +4093,43 @@ export const facts: Record<string, Country> = {
     "id": "SDN",
     "name": "Sudan",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic and English are both official, so Sudan stays the paper color.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "sdn-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sdn-condominium",
+        "history": "Arabic is an official language and the main language of the north.",
+        "glottocode": null
+      },
+      {
+        "id": "sdn-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "sdn-condominium",
+        "history": "English is an official language. It came in with the Anglo-Egyptian condominium.",
+        "glottocode": null
+      },
+      {
+        "id": "sdn-fur",
+        "name": "Fur",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sdn-before",
+        "history": "Fur is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2566,9 +4172,43 @@ export const facts: Record<string, Country> = {
     "id": "TGO",
     "name": "Togo",
     "disputed": false,
-    "comparison": "",
+    "comparison": "French is the only language the Factbook marks official, so Togo takes the French color. Ewe and Mina are languages of the south, and Kabye and Dagomba are languages of the north. None of those is marked official, so they are major languages, not co-official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "tgo-french",
+        "name": "French",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "tgo-france",
+        "history": "French is the official language and the language of commerce from the French administration.",
+        "glottocode": null
+      },
+      {
+        "id": "tgo-ewe",
+        "name": "Ewe",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "tgo-before",
+        "history": "Ewe is an indigenous language of the south. The Factbook does not mark it official.",
+        "glottocode": null
+      },
+      {
+        "id": "tgo-kabye",
+        "name": "Kabye",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "tgo-before",
+        "history": "Kabye is an indigenous language of the north. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2621,9 +4261,43 @@ export const facts: Record<string, Country> = {
     "id": "TUN",
     "name": "Tunisia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic is the only official language, so Tunisia takes the Arabic color. French has no official status in the Factbook note and is still widely spoken. Tamazight is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "tun-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "tun-beylik",
+        "history": "Arabic is the official language and a language of commerce.",
+        "glottocode": null
+      },
+      {
+        "id": "tun-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "tun-france",
+        "history": "French is the language of the French protectorate. The Factbook gives it no official status and says about two thirds of the population speak it.",
+        "glottocode": null
+      },
+      {
+        "id": "tun-tamazight",
+        "name": "Tamazight",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "tun-beylik",
+        "history": "Tamazight is in the Factbook list and is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2664,9 +4338,43 @@ export const facts: Record<string, Country> = {
     "id": "UGA",
     "name": "Uganda",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English and Swahili are both official, so Uganda stays the paper color. Luganda is the language used most often in the capital and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "uga-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "uga-britain",
+        "history": "English is an official language and the language of the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "uga-swahili",
+        "name": "Swahili",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "uga-independent",
+        "history": "Swahili is an official language and a lingua franca. It is not the language of the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "uga-luganda",
+        "name": "Luganda",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "uga-before",
+        "history": "Luganda is the language used most often in the capital. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2709,9 +4417,32 @@ export const facts: Record<string, Country> = {
     "id": "SAH",
     "name": "Western Sahara",
     "disputed": true,
-    "comparison": "",
+    "comparison": "The Factbook languages page does not list Western Sahara. No official language is recorded here, so the polygon stays the paper color. Spanish was the colonial language and is not given a current share.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "sah-arabic",
+        "name": "Arabic",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "sah-disputed",
+        "history": "The Factbook does not name a language list for Western Sahara. Arabic, including Hassaniya, is the language of daily life.",
+        "glottocode": null
+      },
+      {
+        "id": "sah-spanish",
+        "name": "Spanish",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "sah-spain",
+        "history": "The Factbook does not name Spanish for Western Sahara. Spanish was the language of the Spanish Sahara administration.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2752,9 +4483,54 @@ export const facts: Record<string, Country> = {
     "id": "ZMB",
     "name": "Zambia",
     "disputed": false,
-    "comparison": "",
+    "comparison": "English is the only language the Factbook marks official, so Zambia takes the English color. Bemba is the largest home language. The 2010 shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "zmb-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "zmb-britain",
+        "history": "English is the official language and the language of the British protectorate.",
+        "glottocode": null
+      },
+      {
+        "id": "zmb-bemba",
+        "name": "Bemba",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zmb-before",
+        "history": "Bemba is the largest home language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "zmb-nyanja",
+        "name": "Nyanja",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "lingua-franca",
+        "periodId": "zmb-britain",
+        "history": "Nyanja is a major language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      },
+      {
+        "id": "zmb-tonga",
+        "name": "Tonga",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zmb-before",
+        "history": "Tonga is a major indigenous language in the Factbook list. It is not marked official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2798,9 +4574,87 @@ export const facts: Record<string, Country> = {
     "id": "ZWE",
     "name": "Zimbabwe",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Shona, Ndebele, English, and 13 named minority languages are all official, so Zimbabwe stays the paper color. Shona is the largest mother tongue in the 2022 list. The shares are not charted.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "zwe-shona",
+        "name": "Shona",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-before",
+        "history": "Shona is an official language and the most widely spoken mother tongue.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-ndebele",
+        "name": "Ndebele",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-before",
+        "history": "Ndebele is an official language and the second most widely spoken mother tongue.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-english",
+        "name": "English",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "zwe-britain",
+        "history": "English is an official language. It was the language of official business in the British colony.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-chewa",
+        "name": "Chewa",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-independent",
+        "history": "Chewa is one of the official minority languages named by the Factbook.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-kalanga",
+        "name": "Kalanga",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-independent",
+        "history": "Kalanga is one of the official minority languages named by the Factbook.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-ndau",
+        "name": "Ndau",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-independent",
+        "history": "Ndau is one of the official minority languages named by the Factbook.",
+        "glottocode": null
+      },
+      {
+        "id": "zwe-sign",
+        "name": "Zimbabwean sign language",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "zwe-independent",
+        "history": "Sign language is one of the official minority languages named by the Factbook.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {
@@ -2855,9 +4709,43 @@ export const facts: Record<string, Country> = {
     "id": "DZA",
     "name": "Algeria",
     "disputed": false,
-    "comparison": "",
+    "comparison": "Arabic and Tamazight are both official, so the official-language map leaves Algeria the paper color. French is a lingua franca and is not marked official.",
     "peoplesNote": "",
-    "languages": [],
+    "languages": [
+      {
+        "id": "dza-arabic",
+        "name": "Arabic",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "dza-independent",
+        "history": "Arabic is an official language. It is the language of daily life and of the state after independence.",
+        "glottocode": null
+      },
+      {
+        "id": "dza-tamazight",
+        "name": "Tamazight",
+        "role": "official",
+        "share": null,
+        "provenance": null,
+        "origin": "indigenous",
+        "periodId": "dza-independent",
+        "history": "Tamazight is an official language. The Factbook names Kabyle, Shawiya, Mzab, and Tuareg as dialects.",
+        "glottocode": null
+      },
+      {
+        "id": "dza-french",
+        "name": "French",
+        "role": "major",
+        "share": null,
+        "provenance": null,
+        "origin": "colonial-official",
+        "periodId": "dza-france",
+        "history": "French is the colonial language and remains a lingua franca. The Factbook does not mark it official.",
+        "glottocode": null
+      }
+    ],
     "peoples": [],
     "periods": [
       {

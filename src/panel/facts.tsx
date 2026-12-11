@@ -144,13 +144,16 @@ function activeLine(count: number, year: number): string {
 }
 
 export function CountryFacts({ fact, year }: { fact: Country; year: number }) {
-  const periodsOnly = fact.languages.length === 0 && fact.peoples.length === 0
-  const unpublished = fact.peoples.every((person) => person.unpublished)
+  const hasLanguages = fact.languages.length > 0
+  const hasPeoples = fact.peoples.length > 0
+  const unpublished = hasPeoples && fact.peoples.every((person) => person.unpublished)
   const activeCount = fact.periods.filter((period) => periodCovers(period, year)).length
   return (
     <>
-      {periodsOnly ? <p>Language and people facts for this country are not compiled yet.</p> : null}
-      {periodsOnly ? null : (
+      {!hasLanguages && !hasPeoples ? (
+        <p>Language and people facts for this country are not compiled yet.</p>
+      ) : null}
+      {hasLanguages ? (
         <>
           <h2>Compare</h2>
           <p>{fact.comparison}</p>
@@ -158,12 +161,21 @@ export function CountryFacts({ fact, year }: { fact: Country; year: number }) {
           {fact.languages.map((language) => (
             <LanguageRow key={language.id} language={language} periods={fact.periods} />
           ))}
+        </>
+      ) : null}
+      {hasPeoples ? (
+        <>
           <h2>Peoples</h2>
           {unpublished ? <p className="unpublished">NOT PUBLISHED</p> : null}
           <p>{fact.peoplesNote}</p>
           {unpublished ? null : <PeopleChart peoples={fact.peoples} languages={fact.languages} />}
         </>
-      )}
+      ) : hasLanguages ? (
+        <>
+          <h2>Peoples</h2>
+          <p>People counts are not compiled for this country yet.</p>
+        </>
+      ) : null}
       <h2>Colonial periods</h2>
       <p>{activeLine(activeCount, year)}</p>
       {fact.periods.map((period) => (

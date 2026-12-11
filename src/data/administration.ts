@@ -1,5 +1,6 @@
 import type { ExpressionSpecification } from 'maplibre-gl'
-import type { ColonialPeriod } from './types.ts'
+import type { ColonialPeriod, Language } from './types.ts'
+import officialLanguages from './official-languages.json' with { type: 'json' }
 import palette from './powers.json' with { type: 'json' }
 
 export const YEAR_MIN = 1880
@@ -35,6 +36,39 @@ export function legendFor(indexes: Iterable<number>): LegendEntry[] {
   if (used.has(1)) entries.push({ label: palette.many.label, color: palette.many.color })
   if (used.has(0)) entries.push({ label: palette.none.label, color: palette.none.color })
   return entries
+}
+
+const PAPER = '#fff1e8'
+
+export function officialLanguageIndex(languages: Pick<Language, 'role' | 'name'>[]): number {
+  const official = languages.filter((language) => language.role === 'official')
+  if (official.length !== 1) return 0
+  const index = officialLanguages.findIndex((item) => item.name === official[0].name)
+  return index < 0 ? 0 : index + 1
+}
+
+export function languageLegend(indexes: Iterable<number>): LegendEntry[] {
+  const used = new Set(indexes)
+  const entries: LegendEntry[] = []
+  officialLanguages.forEach((language, index) => {
+    if (used.has(index + 1)) entries.push({ label: language.name, color: language.color })
+  })
+  if (used.has(0)) entries.push({ label: 'No single official language', color: PAPER })
+  return entries
+}
+
+export function languageFillColor(): ExpressionSpecification {
+  const pairs: Array<number | string> = [0, PAPER]
+  officialLanguages.forEach((language, index) => {
+    pairs.push(index + 1, language.color)
+  })
+  const expression = [
+    'case',
+    ['boolean', ['feature-state', 'flash'], false],
+    '#ffec27',
+    ['match', ['coalesce', ['feature-state', 'power'], 0], ...pairs, PAPER],
+  ] as unknown as ExpressionSpecification
+  return expression
 }
 
 export function colonialFillColor(): ExpressionSpecification {

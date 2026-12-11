@@ -229,7 +229,7 @@
         {
           "id": "tza-swahili",
           "name": "Swahili",
-          "role": "co-official",
+          "role": "official",
           "share": null,
           "provenance": null,
           "origin": "lingua-franca",
@@ -241,12 +241,12 @@
         {
           "id": "tza-english",
           "name": "English",
-          "role": "co-official",
+          "role": "official",
           "share": null,
           "provenance": null,
           "origin": "colonial-official",
           "periodId": "tza-tanganyika",
-          "history": "English is the colonial official language of the Tanganyika Territory. It remains a co-official language of commerce, administration, and higher education. It is not the language most people speak.",
+          "history": "English is the colonial official language of the Tanganyika Territory. It remains an official language of commerce, administration, and higher education. It is not the language most people speak.",
           "glottocode": "stan1293",
           "factbookName": "English"
         },

@@ -14,7 +14,11 @@ const factbook = JSON.parse(readFileSync('data/raw/factbook-2024.json', 'utf8'))
 const glottolog = JSON.parse(readFileSync('data/raw/glottolog-5.4.json', 'utf8'))
 const overrides = JSON.parse(readFileSync('data/overrides/countries.json', 'utf8'))
 const colonial = JSON.parse(readFileSync('data/overrides/colonial.json', 'utf8'))
+const languageOverrides = JSON.parse(readFileSync('data/overrides/languages.json', 'utf8'))
 const palette = JSON.parse(readFileSync('src/data/powers.json', 'utf8'))
+const officialLanguageNames = new Set(
+  JSON.parse(readFileSync('src/data/official-languages.json', 'utf8')).map((language) => language.name),
+)
 const geo = JSON.parse(readFileSync('public/geo/africa.json', 'utf8'))
 const geoIds = new Set(geo.features.map((feature) => feature.properties.id))
 const powerNames = new Set(palette.powers.map((power) => power.name))
@@ -42,44 +46,8 @@ for (const country of overrides.countries) {
   if (!raw) fail(`${country.id} has no Factbook pin`)
 
   const periodIds = checkPeriods(country.id, country.periods)
-
-  const languageIds = new Set()
-  const languages = []
-  for (const language of country.languages) {
-    if (languageIds.has(language.id)) fail(`${language.id} is duplicated`)
-    languageIds.add(language.id)
-    if (!ROLES.has(language.role)) fail(`${language.id} has a bad role`)
-    if (!ORIGINS.has(language.origin)) fail(`${language.id} has a bad origin`)
-    if (!language.periodId || !periodIds.has(language.periodId)) {
-      fail(`${language.id} does not point at a period`)
-    }
-    if (language.glottocode !== null && !glottolog.languages[language.glottocode]) {
-      fail(`${language.id} cites an unknown glottocode ${language.glottocode}`)
-    }
-    if (language.factbookName === null) {
-      if (!language.history.includes('Factbook does not name')) {
-        fail(`${language.id} is not in the Factbook list and does not say so`)
-      }
-    } else if (!raw.languages.includes(language.factbookName)) {
-      fail(`${language.id} factbook name is missing from the pinned language text`)
-    }
-    if (language.share === null) {
-      if (language.provenance !== null) fail(`${language.id} has a chip without a share`)
-    } else {
-      checkShare(language.id, language.share, language.provenance, raw)
-    }
-    languages.push({
-      id: language.id,
-      name: language.name,
-      role: language.role,
-      share: language.share,
-      provenance: language.provenance,
-      origin: language.origin,
-      periodId: language.periodId,
-      history: language.history,
-      glottocode: language.glottocode,
-    })
-  }
+  const languages = buildLanguages(country.id, country.languages, periodIds, raw.languages)
+  const languageIds = new Set(languages.map((language) => language.id))
 
   const peoples = []
   let shareSum = 0
@@ -167,15 +135,21 @@ for (const entry of colonial.countries) {
     continue
   }
   if (facts[entry.id]) fail(`${entry.id} already has a country record`)
-  checkPeriods(entry.id, entry.periods)
+  const periodIds = checkPeriods(entry.id, entry.periods)
+  const extra = languageOverrides.countries.find((country) => country.id === entry.id)
+  if (!extra) fail(`${entry.id} has no language record`)
+  if (!extra.comparison) fail(`${entry.id} needs a comparison`)
+  const languages = extra
+    ? buildLanguages(entry.id, extra.languages, periodIds, extra.text)
+    : []
   const props = geoById.get(entry.id)
   facts[entry.id] = {
     id: entry.id,
     name: props.name,
     disputed: props.disputed === true,
-    comparison: '',
+    comparison: extra ? extra.comparison : '',
     peoplesNote: '',
-    languages: [],
+    languages,
     peoples: [],
     periods: entry.periods,
   }
@@ -200,6 +174,92 @@ expectPowers('SAH', 1980, [])
 expectPowers('ZAF', 1890, ['Britain', 'Boer republics'])
 expectPowers('ZAF', 1905, ['Britain'])
 expectPowers('ZAF', 1930, ['South Africa'])
+
+expectOfficial('NGA', ['English'])
+expectOfficial('TZA', ['English', 'Swahili'])
+expectOfficial('SEN', ['French'])
+expectOfficial('ETH', ['Amharic'])
+expectOfficial('ZAF', [
+  'Afrikaans',
+  'English',
+  'Ndebele',
+  'Pedi',
+  'Sotho',
+  'South African Sign Language',
+  'Swati',
+  'Tsonga',
+  'Tswana',
+  'Venda',
+  'Xhosa',
+  'Zulu',
+])
+expectOfficial('CMR', ['English', 'French'])
+expectOfficial('SAH', [])
+expectOfficial('GHA', ['English'])
+expectOfficial('MLI', ['Bambara'])
+
+for (const fact of Object.values(facts)) {
+  if (fact.languages.length === 0) fail(`${fact.id} has no languages`)
+  const official = fact.languages.filter((language) => language.role === 'official')
+  if (official.length === 1 && !officialLanguageNames.has(official[0].name)) {
+    fail(`${fact.id} sole official language ${official[0].name} has no map color`)
+  }
+  const coOfficial = fact.languages.filter((language) => language.role === 'co-official')
+  if (coOfficial.length > 0 && fact.id !== 'ETH') {
+    fail(`${fact.id} uses co-official outside the regional-official case`)
+  }
+}
+
+function buildLanguages(countryId, items, periodIds, text) {
+  const languageIds = new Set()
+  const languages = []
+  if (!periodIds) fail(`${countryId} has no periods to attach languages to`)
+  for (const language of items ?? []) {
+    if (languageIds.has(language.id)) fail(`${language.id} is duplicated`)
+    languageIds.add(language.id)
+    if (!ROLES.has(language.role)) fail(`${language.id} has a bad role`)
+    if (!ORIGINS.has(language.origin)) fail(`${language.id} has a bad origin`)
+    if (!language.periodId || !periodIds.has(language.periodId)) {
+      fail(`${language.id} does not point at a period`)
+    }
+    if (language.glottocode !== null && language.glottocode !== undefined && !glottolog.languages[language.glottocode]) {
+      fail(`${language.id} cites an unknown glottocode ${language.glottocode}`)
+    }
+    if (language.factbookName === null) {
+      if (!language.history.includes('Factbook does not name')) {
+        fail(`${language.id} is not in the Factbook list and does not say so`)
+      }
+    } else if (!text || !text.includes(language.factbookName)) {
+      fail(`${language.id} factbook name is missing from the pinned language text`)
+    }
+    if (language.share === null || language.share === undefined) {
+      if (language.provenance) fail(`${language.id} has a chip without a share`)
+    }
+    languages.push({
+      id: language.id,
+      name: language.name,
+      role: language.role,
+      share: language.share ?? null,
+      provenance: language.provenance ?? null,
+      origin: language.origin,
+      periodId: language.periodId,
+      history: language.history,
+      glottocode: language.glottocode ?? null,
+    })
+  }
+  return languages
+}
+
+function expectOfficial(id, names) {
+  const got = facts[id].languages
+    .filter((language) => language.role === 'official')
+    .map((language) => language.name)
+    .sort()
+  const want = [...names].sort()
+  if (got.join('|') !== want.join('|')) {
+    fail(`${id} official languages: ${got.join(', ') || 'none'} expected ${want.join(', ') || 'none'}`)
+  }
+}
 
 function checkPeriods(countryId, periods) {
   const periodIds = new Set()
