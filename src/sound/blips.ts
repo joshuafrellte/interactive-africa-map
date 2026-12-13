@@ -1,7 +1,29 @@
+const MUTE_KEY = 'africa-map-muted'
+
 let audio: AudioContext | null = null
+let muted = false
+
+try {
+  muted = localStorage.getItem(MUTE_KEY) === '1'
+} catch {
+  muted = false
+}
+
+export function readMuted(): boolean {
+  return muted
+}
+
+export function applyMute(next: boolean) {
+  muted = next
+  try {
+    localStorage.setItem(MUTE_KEY, next ? '1' : '0')
+  } catch {
+    // The choice still applies for this visit.
+  }
+}
 
 function quiet(): boolean {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  return muted || window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
 
 function context(): AudioContext | null {
@@ -32,6 +54,13 @@ function blip(notes: number[]) {
   notes.forEach((frequency, index) => {
     tone(ctx, frequency, start + index * 0.07, 0.06)
   })
+}
+
+export function playTick() {
+  const ctx = context()
+  if (!ctx) return
+  void ctx.resume()
+  tone(ctx, 140, ctx.currentTime, 0.05)
 }
 
 export function playConfirm() {

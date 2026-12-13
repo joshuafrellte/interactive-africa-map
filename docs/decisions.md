@@ -135,3 +135,11 @@ Dropped. Named patterns are not built. A title such as “colonial official lang
 There is no peoples choropleth. Fills such as “largest group under half” or “official language is not the largest group's language” are not added. “No count published” stays a panel state: `NOT PUBLISHED`, and no bar. The map still does not color a country by people.
 
 The intersection stays on the country card. A click still shows languages, peoples, and the colonial period for the selected year together. Comparison lines stay. They describe one country the viewer opened. Study (stage 7) and fit (stage 8) remain the next work. Fit no longer includes a pattern highlight.
+
+### Stage 8 — fit
+
+Search, the stepped narrow-screen sheet, keyboard study controls, the Glottolog sources list, mute, and the shell blips are in place.
+
+The chip source name is not a link. On 14 Dec 2026, `https://www.cia.gov/the-world-factbook/countries/nigeria/` returned the Factbook sunset notice rather than the country page. That URL does not support the figure, so it is not attached. The worldfactbook.co mirror stays off the allowlist. A colonial period still has no link. The sentence has not been checked against that country's Encyclopaedia Britannica history article, and a sentence without that check does not get a link.
+
+A language with a Glottolog code links `https://glottolog.org/resource/languoid/id/{code}`. The sources view lists each code once. That link names the language. It is not the source of the history sentence.

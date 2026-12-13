@@ -16,15 +16,19 @@ Every country has a peoples section. A chart lists each named group with a bar a
 
 On the colonial map, Ethiopia stays the paper color except for the Italian occupation of 1936–1941. On the language map it takes the Amharic color, because Amharic is the only national official language. Liberia stays the paper color through the years on the slider. Its earlier settler colony is still listed in the panel. Western Sahara is labeled disputed. After 1975 it stays the paper color, because no single administration is drawn.
 
-If the country you click is small or outside the current view, the map moves to it. On a narrow screen the panel sits under the map. On a wide screen it sits beside the map. Drag the gap between them left or right to give either one more room. Each panel keeps its own border. The gap moves in 4px steps. Left and right arrow keys do the same when that gap is focused.
+If the country you click is small or outside the current view, the map moves to it. On a wide screen the panel sits beside the map. Drag the gap between them left or right to give either one more room. Each panel keeps its own border. The gap moves in 4px steps. Left and right arrow keys do the same when that gap is focused.
 
 Buttons press in. They shift down and to the right instead of fading.
+
+Find a country sits under the year control. Focus it to open the list, or type to narrow it. Enter selects that country. On a narrow screen the panel covers the bottom of the map. Raise steps it up. Lower steps it down. Dragging that control snaps to the next step.
 
 Study uses the same records. Open it from the header.
 
 1. Choose Cards, Quiz, Point, or Blank. A session is eight questions. Cards, Quiz, and Blank ask two questions each for a role, a name, a power, and a period. Point asks you to click the one country a clue identifies.
 2. A correct answer turns the card green. When that row has a share, the same chip as the panel appears. A wrong answer turns the card red, then shows the answer from the record.
 3. The count is how many answers in the session were correct. It does not weight a rarer answer. A correct answer plays a short two-note blip. A wrong answer plays a lower one. If your system asks for less motion, the card stays still and the blips stay off.
+4. With the cursor outside a text field, 1–4 answers a quiz, Enter shows a card or goes on, K means knew it, and M means missed it. Point mode accepts a country from the list.
+5. Sources lists each Glottolog 5.4 code once. The same link sits on a language row that has a code. It names the language. Mute in the header remembers your choice. A button press clicks once. Choosing a country plays the higher blip.
 
 ## How to read a fact
 
@@ -52,6 +56,4 @@ These parts of the site are specified and not built. The map stays the colonial 
 
 **Language shares.** Home-language percentages from the Factbook are named in the comparison when that list publishes them. They are not charted yet. A language that is official only in part of the country is already marked co-official. Ethiopia’s regional working languages are the case on the map.
 
-**Sources.** The source name on a chip becomes a link. The basis and the year stay text, and there is no second line under the bar. A comparison, a peoples note, a language history, or a colonial period gets one short link under that block. Sentences that rest on the same page share that link. The link opens in a new tab, and it is part of the fact, the same way the chip already is. A language with a Glottolog code also gets a `Glottolog 5.4` link. That link names the language. It is not the source of the history sentence. The year slider does not cite a work of its own, because each period carries its own link. These links are not on the panel yet.
-
-**Sound.** A button press and choosing a country are still silent. A mute button is not in the header yet.
+**Factbook and colonial links.** The chip still prints the Factbook name as text. The country pages on cia.gov now show a sunset notice, so that name is not a link. A colonial period still has no link under it. That link waits until the sentence has been checked against the Britannica history article.

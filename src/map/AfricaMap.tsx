@@ -36,6 +36,7 @@ type AfricaMapProps = {
 export type AfricaMapHandle = {
   resetView: () => void
   resize: () => void
+  focus: (id: string) => void
 }
 
 function featureId(feature: { id?: string | number }): string | null {
@@ -132,6 +133,32 @@ export const AfricaMap = forwardRef<AfricaMapHandle, AfricaMapProps>(function Af
         mapRef.current?.getMap().resize()
       } catch {
         // The map canvas is not constructed yet.
+      }
+    },
+    focus(id: string) {
+      const map = mapRef.current?.getMap()
+      if (!map?.getSource('africa')) return
+      const feature = map.querySourceFeatures('africa').find((item) => {
+        return featureId(item) === id || item.properties?.id === id
+      })
+      if (!feature) return
+      const name = feature.properties?.name
+      if (typeof name !== 'string') return
+      if (flashTimer.current !== null) window.clearTimeout(flashTimer.current)
+      if (selectedId.current && selectedId.current !== id) {
+        clearState(selectedId.current, { selected: false, flash: false })
+      }
+      selectedId.current = id
+      map.setFeatureState({ source: 'africa', id }, { selected: true, flash: true })
+      flashTimer.current = window.setTimeout(() => {
+        clearState(id, { flash: false })
+      }, FLASH_MS)
+      const minX = Number(feature.properties?.minX)
+      const minY = Number(feature.properties?.minY)
+      const maxX = Number(feature.properties?.maxX)
+      const maxY = Number(feature.properties?.maxY)
+      if ([minX, minY, maxX, maxY].every(Number.isFinite)) {
+        moveToBounds(map, { minX, minY, maxX, maxY })
       }
     },
   }))

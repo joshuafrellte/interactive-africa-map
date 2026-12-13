@@ -1,3 +1,4 @@
+import { glottologUrl } from '../data/citations.ts'
 import { periodCovers } from '../data/administration.ts'
 import type { ColonialPeriod, Country, Language, People, Provenance } from '../data/facts.ts'
 
@@ -68,6 +69,13 @@ function LanguageRow({ language, periods }: { language: Language; periods: Colon
       <p className="badge">
         {ORIGIN_LABEL[language.origin]} · {caption}
       </p>
+      {language.glottocode ? (
+        <p>
+          <a className="source-link" href={glottologUrl(language.glottocode)} target="_blank" rel="noreferrer">
+            Glottolog 5.4
+          </a>
+        </p>
+      ) : null}
       {language.share !== null && language.provenance ? (
         <>
           {language.provenance.basis === 'language-proxy' ? (

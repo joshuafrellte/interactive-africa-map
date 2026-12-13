@@ -28,7 +28,7 @@ function steps(count: number) {
 
 type Mark = 'correct' | 'wrong' | null
 
-export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: string) => void> }) {
+export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: string) => boolean> }) {
   const reduced = useReducedMotion()
   const invert = useAnimation()
   const [mode, setMode] = useState<StudyMode>('cards')
@@ -100,13 +100,58 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
 
   useEffect(() => {
     pointRef.current = (id: string) => {
-      if (mode !== 'point' || phase !== 'ask' || !fact) return
+      if (mode !== 'point' || phase !== 'ask' || !fact) return false
       grade(id === fact.countryId, null)
+      return true
     }
     return () => {
-      pointRef.current = () => {}
+      pointRef.current = () => false
     }
   }, [fact, mode, phase, pointRef])
+
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      const target = event.target
+      if (
+        target instanceof HTMLInputElement ||
+        target instanceof HTMLTextAreaElement ||
+        target instanceof HTMLButtonElement
+      ) {
+        return
+      }
+      if (event.metaKey || event.ctrlKey || event.altKey) return
+      if (finished || !fact) {
+        if (event.key === 'Enter') {
+          event.preventDefault()
+          start(mode)
+        }
+        return
+      }
+      if (mode === 'quiz' && phase === 'ask' && /^[1-4]$/.test(event.key)) {
+        const choice = choices[Number(event.key) - 1]
+        if (!choice) return
+        event.preventDefault()
+        grade(answerMatches(fact, choice), choice)
+        return
+      }
+      if (mode === 'cards' && phase === 'shown' && (event.key === 'k' || event.key === 'K')) {
+        event.preventDefault()
+        grade(true, null)
+        return
+      }
+      if (mode === 'cards' && phase === 'shown' && (event.key === 'm' || event.key === 'M')) {
+        event.preventDefault()
+        grade(false, null)
+        return
+      }
+      if (event.key !== 'Enter') return
+      event.preventDefault()
+      if (mode === 'cards' && phase === 'ask') void showCard()
+      else if (phase === 'graded') next()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
 
   const prompt = fact ? (mode === 'point' ? fact.mapPrompt : fact.prompt) : ''
   const revealed = phase === 'shown' || phase === 'graded'
@@ -133,9 +178,8 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
               </button>
             ))}
           </div>
-          <p className="study-count">
-            {correct} correct
-          </p>
+          <p className="study-count">{correct} correct</p>
+          <p className="study-keys">1–4 answers a quiz. Enter shows a card or goes on. K knew it. M missed it.</p>
           {finished || !fact ? (
             <div className="study-card">
               <p>{round.length === 0 ? 'No questions for this mode.' : 'Session done.'}</p>
@@ -162,7 +206,9 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
                 transition={{ duration: 0.16, ease: steps(4) }}
               >
                 <p>{prompt}</p>
-                {mode === 'point' && phase === 'ask' ? <p>Click the country on the map.</p> : null}
+                {mode === 'point' && phase === 'ask' ? (
+                  <p>Click the country on the map, or choose it from the list.</p>
+                ) : null}
                 {mode === 'quiz' && phase === 'ask' ? (
                   <div className="study-choices">
                     {choices.map((choice) => (
@@ -170,6 +216,7 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
                         key={choice}
                         type="button"
                         className="press-button mode-button"
+                        data-sound="answer"
                         onClick={() => grade(answerMatches(fact, choice), choice)}
                       >
                         {choiceLabel(fact, choice)}
@@ -191,7 +238,7 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
                       aria-label="Answer"
                       onChange={(event) => setDraft(event.target.value)}
                     />
-                    <button type="submit" className="press-button mode-button">
+                    <button type="submit" className="press-button mode-button" data-sound="answer">
                       Check
                     </button>
                   </form>
@@ -211,10 +258,20 @@ export function StudyPanel({ pointRef }: { pointRef: MutableRefObject<(id: strin
                 ) : null}
                 {mode === 'cards' && phase === 'shown' ? (
                   <div className="study-actions">
-                    <button type="button" className="press-button mode-button" onClick={() => grade(true, null)}>
+                    <button
+                      type="button"
+                      className="press-button mode-button"
+                      data-sound="answer"
+                      onClick={() => grade(true, null)}
+                    >
                       Knew it
                     </button>
-                    <button type="button" className="press-button mode-button" onClick={() => grade(false, null)}>
+                    <button
+                      type="button"
+                      className="press-button mode-button"
+                      data-sound="answer"
+                      onClick={() => grade(false, null)}
+                    >
                       Missed it
                     </button>
                   </div>
