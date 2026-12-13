@@ -2,7 +2,7 @@
 
 A map for learning how languages, peoples, and colonial history intersect across Africa.
 
-Stage 4 adds an official-language map beside the colonial year map. A country is colored only when it has one official language. Nigeria, Tanzania, and Senegal also have people panels.
+Stage 5 adds a peoples section for every country, beside the colonial year map and the official-language map. A share is charted only when the Factbook names that group and gives one year. The map does not color a country by people.
 
 - [User tutorial](docs/tutorial.md) — how to use the map.
 - [Technical tutorial](docs/technical.md) — how the project is built and what comes next.

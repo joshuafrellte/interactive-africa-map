@@ -12,7 +12,7 @@ The screen is a mode control, a map of Africa, and a panel.
 4. Click a country. It flashes, then the outline stays thick. The fill stays the color for that view.
 5. Read the panel. Every country lists its official and major languages, and compares the official language with the major spoken language. A boxed period is active in the chosen year. If two periods with different powers cover that year, the country is red on the colonial map and the panel lists both. Nigeria’s two protectorates are both British, so Nigeria stays blue and the panel lists both names.
 
-Nigeria, Tanzania, and Senegal also show peoples. Every other country says people counts are not compiled yet. Tanzania lists Swahili and English both as official, so it stays the paper color on the language map.
+Every country has a peoples section. A chart lists each named group with a bar and a chip. A country with no published count says `NOT PUBLISHED` and shows no bar. Tanzania’s census stopped publishing a count by people. South Africa’s Factbook line is population groups, not peoples. Western Sahara has no separate entry. Tanzania lists Swahili and English both as official, so it stays the paper color on the language map.
 
 On the colonial map, Ethiopia stays the paper color except for the Italian occupation of 1936–1941. On the language map it takes the Amharic color, because Amharic is the only national official language. Liberia stays the paper color through the years on the slider. Its earlier settler colony is still listed in the panel. Western Sahara is labeled disputed. After 1975 it stays the paper color, because no single administration is drawn.
 
@@ -22,7 +22,7 @@ Buttons press in. They shift down and to the right instead of fading.
 
 ## How to read a fact
 
-Nigeria, Tanzania, and Senegal have facts. Read every number with the chip beside it. The chip is part of the fact, not a footnote.
+Every country has facts. Read every number with the chip beside it. The chip is part of the fact, not a footnote.
 
 A share looks like this:
 
@@ -36,17 +36,17 @@ The chip names three things:
 
 A bar is drawn at its full length. It does not grow. If the listed shares do not add up to the whole country, the last segment is `OTHER / UNPUBLISHED`. Nigeria and Senegal end that way. Nigeria’s note says there has been no ethnic census since 1963, so the bars are an estimate.
 
-Some countries do not publish ethnic counts. Those panels say `NOT PUBLISHED` and show no ethnicity bar. Tanzania is the one on the map today. The census stopped publishing a count by people.
+Some countries do not publish a count of peoples. Those panels say `NOT PUBLISHED` and show no ethnicity bar. Tanzania’s census stopped publishing one. South Africa’s line names population groups. A Factbook line with no year, or with no share for each group, is treated the same way. The note under the heading says what the Factbook printed.
 
-A language row names a role and an origin badge. The badge names the colonial period it refers to. These three countries do not show a speaker percentage. The Factbook lists the languages and does not publish shares. The Compare line says which language is official and which language people speak.
+A language row names a role and an origin badge. The badge names the colonial period it refers to. Language rows do not show a speaker percentage. The Compare line says which language is official and which language people speak. A people row names a language only when that language is already listed for the country under the same name.
 
 ## What is coming later
 
-These parts of the site are specified and not built. Colonial periods and the year control are already on the map. Language and people facts are still limited to Nigeria, Tanzania, and Senegal.
+These parts of the site are specified and not built. Colonial periods, languages, and peoples are already on the panel. The map still has no peoples fill.
 
 **Language shares.** Home-language percentages from the Factbook are named in the comparison when that list publishes them. They are not charted yet. A language that is official only in part of the country is already marked co-official. Ethiopia’s regional working languages are the case on the map.
 
-**Peoples.** The largest reported groups, with a share and a link to the languages they speak. The map does not paint a country in one group's color. It paints a fact about the country, such as the largest reported group being under half, no count being published, or the official language not being the largest group's language. A country with no published count stays uncolored. The full set of those colors is chosen with the patterns.
+**Peoples map.** The map does not paint a country in one group's color. It will paint a fact about the country, such as the largest reported group being under half, no count being published, or the official language not being the largest group's language. A country with no published count stays uncolored. The full set of those colors is chosen with the patterns.
 
 **Patterns.** Named overlaps, such as a colonial official language beside a different majority language, or a lingua franca that crosses old borders. Choosing a pattern lights the matching countries together.
 

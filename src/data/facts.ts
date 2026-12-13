@@ -542,7 +542,7 @@ export const facts: Record<string, Country> = {
     "name": "Angola",
     "disputed": false,
     "comparison": "Portuguese is the only official language, so Angola takes the Portuguese color. Umbundu and the other home languages are indigenous. The Factbook publishes 2014 shares that add past 100 percent because people could name more than one language. Those shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Ovimbundu 37%, Kimbundu 25%, Bakongo 13%, Mestico (mixed European and native African) 2%, European 1%, other 22%",
     "languages": [
       {
         "id": "ago-portuguese",
@@ -589,7 +589,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "ago-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "ago-portugal",
@@ -622,7 +631,7 @@ export const facts: Record<string, Country> = {
     "name": "Benin",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official. Fon, Yom, and Yoruba are major indigenous languages of the south. The official-language map uses the French color.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2013 estimate. They are not a census table. The named shares add to 97%. The Factbook also lists other 0.9%, foreigner 1.9%. The 0.2 point gap is rounding.",
     "languages": [
       {
         "id": "ben-french",
@@ -658,7 +667,104 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "ben-people-fon-and-related",
+        "name": "Fon and related",
+        "share": 38.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-adja-and-related",
+        "name": "Adja and related",
+        "share": 15.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-yoruba-and-related",
+        "name": "Yoruba and related",
+        "share": 12,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-bariba-and-related",
+        "name": "Bariba and related",
+        "share": 9.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-fulani-and-related",
+        "name": "Fulani and related",
+        "share": 8.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-ottamari-and-related",
+        "name": "Ottamari and related",
+        "share": 6.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-yoa-lokpa-and-related",
+        "name": "Yoa-Lokpa and related",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ben-people-dendi-and-related",
+        "name": "Dendi and related",
+        "share": 2.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2013,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "ben-before",
@@ -704,7 +810,7 @@ export const facts: Record<string, Country> = {
     "name": "Botswana",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Botswana takes the English color. Setswana is the largest home language in the 2011 list and is not marked official there. Those shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Tswana (or Setswana) 79%, Kalanga 11%, Basarwa 3%, other, including Kgalagadi and people of European ancestry 7%",
     "languages": [
       {
         "id": "bwa-english",
@@ -729,7 +835,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "bwa-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "bwa-before",
@@ -770,7 +885,7 @@ export const facts: Record<string, Country> = {
     "name": "Burkina Faso",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official. Mossi is the largest home language. The official-language map uses the French color. The 2019 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2021 estimate. They are not a census table. The named shares add to 85.7%. The Factbook also lists other 12.8%, foreign 0.7%. The 0.8 point gap is rounding. The Factbook lists Bissa twice, at 5.4% and at 1.5%.",
     "languages": [
       {
         "id": "bfa-french",
@@ -806,7 +921,130 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "bfa-people-mossi",
+        "name": "Mossi",
+        "share": 53.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "bfa-mossi"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-fulani",
+        "name": "Fulani",
+        "share": 6.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-gurunsi",
+        "name": "Gurunsi",
+        "share": 5.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-bissa",
+        "name": "Bissa",
+        "share": 5.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-gurma",
+        "name": "Gurma",
+        "share": 5.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-bobo",
+        "name": "Bobo",
+        "share": 3.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-senufo",
+        "name": "Senufo",
+        "share": 2.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-bissa-2",
+        "name": "Bissa",
+        "share": 1.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-lobi",
+        "name": "Lobi",
+        "share": 1.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "bfa-people-tuareg-bella",
+        "name": "Tuareg/Bella",
+        "share": 0.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "bfa-before",
@@ -847,7 +1085,7 @@ export const facts: Record<string, Country> = {
     "name": "Burundi",
     "disputed": false,
     "comparison": "Kirundi, French, and English are all official, so Burundi stays the paper color. The Factbook says spoken Kirundi is nearly universal, and that the 2008 figures count languages read and written.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Hutu, Tutsi, Twa, South Asian",
     "languages": [
       {
         "id": "bdi-kirundi",
@@ -894,7 +1132,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "bdi-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "bdi-before",
@@ -949,7 +1196,7 @@ export const facts: Record<string, Country> = {
     "name": "Cabo Verde",
     "disputed": false,
     "comparison": "Portuguese is the only official language, so Cabo Verde takes the Portuguese color. Kriolu is the creole people speak.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Creole (Mulatto) 71%, African 28%, European 1%",
     "languages": [
       {
         "id": "cpv-portuguese",
@@ -974,7 +1221,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "cpv-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "cpv-portugal",
@@ -1006,7 +1262,7 @@ export const facts: Record<string, Country> = {
     "name": "Cameroon",
     "disputed": false,
     "comparison": "English and French are both official, so Cameroon stays the paper color. The Factbook also says the country has 24 major African language groups and does not name them here.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2022 estimate. They are not a census table. The named shares add to 96.1%. The Factbook’s other category is foreign/other ethnic group 3.8%. The 0.1 point gap is rounding. Several of these names are wide clusters, such as Grassfields and Adamawa-Ubangi.",
     "languages": [
       {
         "id": "cmr-french",
@@ -1031,7 +1287,116 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "cmr-people-bamileke-bamu",
+        "name": "Bamileke-Bamu",
+        "share": 22.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-biu-mandara",
+        "name": "Biu-Mandara",
+        "share": 16.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-arab-choa-hausa-kanuri",
+        "name": "Arab-Choa/Hausa/Kanuri",
+        "share": 13.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-beti-bassa-mbam",
+        "name": "Beti/Bassa, Mbam",
+        "share": 13.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-grassfields",
+        "name": "Grassfields",
+        "share": 9.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-adamawa-ubangi",
+        "name": "Adamawa-Ubangi",
+        "share": 9.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-cotier-ngoe-oroko",
+        "name": "Cotier/Ngoe/Oroko",
+        "share": 4.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-southwestern-bantu",
+        "name": "Southwestern Bantu",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cmr-people-kako-meka",
+        "name": "Kako/Meka",
+        "share": 2.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "cmr-before",
@@ -1099,7 +1464,7 @@ export const facts: Record<string, Country> = {
     "name": "Central African Republic",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so the Central African Republic takes the French color. Sango is the national lingua franca and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2003 estimate. They are not a census table. The named shares add to 97.9%. The Factbook also lists other Central African Republic ethnic groups 2%, non-Central African Republic ethnic groups .1%.",
     "languages": [
       {
         "id": "caf-french",
@@ -1124,7 +1489,116 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "caf-people-baya",
+        "name": "Baya",
+        "share": 28.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-banda",
+        "name": "Banda",
+        "share": 22.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-mandjia",
+        "name": "Mandjia",
+        "share": 9.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-sara",
+        "name": "Sara",
+        "share": 7.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-m-baka-bantu",
+        "name": "M'Baka-Bantu",
+        "share": 7.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-arab-fulani",
+        "name": "Arab-Fulani",
+        "share": 6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-mbum",
+        "name": "Mbum",
+        "share": 6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-ngbanki",
+        "name": "Ngbanki",
+        "share": 5.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "caf-people-zande-nzakara",
+        "name": "Zande-Nzakara",
+        "share": 3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2003,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "caf-before",
@@ -1165,7 +1639,7 @@ export const facts: Record<string, Country> = {
     "name": "Chad",
     "disputed": false,
     "comparison": "French and Arabic are both official, so Chad stays the paper color. Sara is a major language of the south and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2014-15 estimate. The chip uses 2015, the last year of that range. They are not a census table. The named shares add to 93.8%. The Factbook also lists other 4.6%, unspecified 1.7%. The 0.1 point gap is rounding.",
     "languages": [
       {
         "id": "tcd-french",
@@ -1201,7 +1675,238 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "tcd-people-sara",
+        "name": "Sara",
+        "share": 30.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "tcd-sara"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-kanembu-bornu-buduma",
+        "name": "Kanembu/Bornu/Buduma",
+        "share": 9.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-arab",
+        "name": "Arab",
+        "share": 9.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-wadai-maba-masalit-mimi",
+        "name": "Wadai/Maba/Masalit/Mimi",
+        "share": 7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-gorane",
+        "name": "Gorane",
+        "share": 5.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-masa-musseye-musgum",
+        "name": "Masa/Musseye/Musgum",
+        "share": 4.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-bulala-medogo-kuka",
+        "name": "Bulala/Medogo/Kuka",
+        "share": 3.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-marba-lele-mesme",
+        "name": "Marba/Lele/Mesme",
+        "share": 3.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-mundang",
+        "name": "Mundang",
+        "share": 2.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-bidiyo-migaama-kenga-dangleat",
+        "name": "Bidiyo/Migaama/Kenga/Dangleat",
+        "share": 2.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-dadjo-kibet-muro",
+        "name": "Dadjo/Kibet/Muro",
+        "share": 2.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-tupuri-kera",
+        "name": "Tupuri/Kera",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-gabri-kabalaye-nanchere-somrai",
+        "name": "Gabri/Kabalaye/Nanchere/Somrai",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-fulani-fulbe-bodore",
+        "name": "Fulani/Fulbe/Bodore",
+        "share": 1.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-karo-zime-peve",
+        "name": "Karo/Zime/Peve",
+        "share": 1.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-baguirmi-barma",
+        "name": "Baguirmi/Barma",
+        "share": 1.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-zaghawa-bideyat-kobe",
+        "name": "Zaghawa/Bideyat/Kobe",
+        "share": 1.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-tama-assongori-mararit",
+        "name": "Tama/Assongori/Mararit",
+        "share": 1.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tcd-people-mesmedje-massalat-kadjakse",
+        "name": "Mesmedje/Massalat/Kadjakse",
+        "share": 0.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "tcd-before",
@@ -1242,7 +1947,7 @@ export const facts: Record<string, Country> = {
     "name": "Comoros",
     "disputed": false,
     "comparison": "Arabic, French, and Shikomoro are all official, so the Comoros stay the paper color. The Factbook also lists Comorian beside Shikomoro.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Antalote, Cafre, Makoa, Oimatsaha, Sakalava",
     "languages": [
       {
         "id": "com-shikomoro",
@@ -1278,7 +1983,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "com-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "com-before",
@@ -1319,7 +2033,7 @@ export const facts: Record<string, Country> = {
     "name": "Democratic Republic of the Congo",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so the Democratic Republic of the Congo takes the French color. Lingala, Kingwana, Kikongo, and Tshiluba are major languages and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. Mongo, Luba, Kongo, and Mangbetu-Azande are named and do not have their own shares. The Factbook says: more than 200 African ethnic groups of which the majority are Bantu; the four largest groups - Mongo, Luba, Kongo (all Bantu), and the Mangbetu-Azande (Hamitic) - make up about 45% of the population",
     "languages": [
       {
         "id": "cod-french",
@@ -1377,7 +2091,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "cod-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "cod-before",
@@ -1431,7 +2154,7 @@ export const facts: Record<string, Country> = {
     "name": "Republic of the Congo",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so the Republic of the Congo takes the French color. Lingala and Monokutuba are trade languages.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2014-15 estimate. The chip uses 2015, the last year of that range. They are not a census table. The named shares add to 90.8%. The Factbook also lists foreigner 8.2%, other and unspecified 1%.",
     "languages": [
       {
         "id": "cog-french",
@@ -1467,7 +2190,128 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "cog-people-kongo",
+        "name": "Kongo",
+        "share": 40.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-teke",
+        "name": "Teke",
+        "share": 16.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-mbochi",
+        "name": "Mbochi",
+        "share": 13.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-sangha",
+        "name": "Sangha",
+        "share": 5.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-mbere-mbeti-kele",
+        "name": "Mbere/Mbeti/Kele",
+        "share": 4.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-punu",
+        "name": "Punu",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-pygmy",
+        "name": "Pygmy",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-oubanguiens",
+        "name": "Oubanguiens",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-duma",
+        "name": "Duma",
+        "share": 1.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "cog-people-makaa",
+        "name": "Makaa",
+        "share": 1.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "cog-france",
@@ -1498,7 +2342,7 @@ export const facts: Record<string, Country> = {
     "name": "Ivory Coast",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so Ivory Coast takes the French color. Dioula is the most widely spoken of the indigenous languages the Factbook names.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2021 estimate. They are not a census table. The named shares add to 99.7%. The Factbook’s other category is other 0.3%.",
     "languages": [
       {
         "id": "civ-french",
@@ -1523,7 +2367,68 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "civ-people-akan",
+        "name": "Akan",
+        "share": 38,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "civ-people-voltaique-or-gur",
+        "name": "Voltaique or Gur",
+        "share": 22,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "civ-people-northern-mande",
+        "name": "Northern Mande",
+        "share": 22,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "civ-people-kru",
+        "name": "Kru",
+        "share": 9.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "civ-people-southern-mande",
+        "name": "Southern Mande",
+        "share": 8.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "civ-before",
@@ -1567,7 +2472,7 @@ export const facts: Record<string, Country> = {
     "name": "Djibouti",
     "disputed": false,
     "comparison": "French and Arabic are both official, so Djibouti stays the paper color. Somali and Afar are major indigenous languages and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)",
     "languages": [
       {
         "id": "dji-french",
@@ -1614,7 +2519,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "dji-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "dji-before",
@@ -1655,7 +2569,7 @@ export const facts: Record<string, Country> = {
     "name": "Egypt",
     "disputed": false,
     "comparison": "Arabic is the only official language, so Egypt takes the Arabic color. The Factbook says English and French are widely understood by educated classes and does not mark them official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2006 estimate. They are not a census table. The named shares add to 99.7%. The Factbook’s other category is other 0.3%.",
     "languages": [
       {
         "id": "egy-arabic",
@@ -1691,7 +2605,20 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "egy-people-egyptian",
+        "name": "Egyptian",
+        "share": 99.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "egy-khedivate",
@@ -1736,7 +2663,7 @@ export const facts: Record<string, Country> = {
     "name": "Equatorial Guinea",
     "disputed": false,
     "comparison": "Spanish, French, and Portuguese are all marked official, so Equatorial Guinea stays the paper color. The 1994 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2011 estimate. They are not a census table. The named shares add to 93.9%. The Factbook also lists foreigner 5.3%, other 0.7%, unspecified 0.2%. The 0.1 point gap is rounding.",
     "languages": [
       {
         "id": "gnq-spanish",
@@ -1783,7 +2710,70 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gnq-people-fang",
+        "name": "Fang",
+        "share": 78.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2011,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "gnq-fang"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "gnq-people-bubi",
+        "name": "Bubi",
+        "share": 9.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2011,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnq-people-ndowe",
+        "name": "Ndowe",
+        "share": 2.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2011,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnq-people-nanguedambo",
+        "name": "Nanguedambo",
+        "share": 2.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2011,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnq-people-bisio",
+        "name": "Bisio",
+        "share": 0.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2011,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gnq-spain",
@@ -1816,7 +2806,7 @@ export const facts: Record<string, Country> = {
     "name": "Eritrea",
     "disputed": false,
     "comparison": "Tigrinya, Arabic, and English are all official, so Eritrea stays the paper color. Tigre, Kunama, and Afar are major languages and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2021 estimate. They are not a census table. The named shares add to 100%. The Factbook says these are Eritrea’s nine recognized ethnic groups.",
     "languages": [
       {
         "id": "eri-tigrinya",
@@ -1863,7 +2853,120 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "eri-people-tigrinya",
+        "name": "Tigrinya",
+        "share": 50,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "eri-tigrinya"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-tigre",
+        "name": "Tigre",
+        "share": 30,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "eri-tigre"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-saho",
+        "name": "Saho",
+        "share": 4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-afar",
+        "name": "Afar",
+        "share": 4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-kunama",
+        "name": "Kunama",
+        "share": 4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-bilen",
+        "name": "Bilen",
+        "share": 3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-hedareb-beja",
+        "name": "Hedareb/Beja",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-nara",
+        "name": "Nara",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eri-people-rashaida",
+        "name": "Rashaida",
+        "share": 1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "eri-before",
@@ -1926,7 +3029,7 @@ export const facts: Record<string, Country> = {
     "name": "eSwatini",
     "disputed": false,
     "comparison": "English and siSwati are both official, so Eswatini stays the paper color.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Predominantly Swazi; smaller populations of other African ethnic groups, including the Zulu, as well as people of European ancestry",
     "languages": [
       {
         "id": "swz-english",
@@ -1951,7 +3054,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "swz-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "swz-before",
@@ -1994,7 +3106,7 @@ export const facts: Record<string, Country> = {
     "name": "Ethiopia",
     "disputed": false,
     "comparison": "Amharic is the only national official language in the Factbook list, so Ethiopia takes the Amharic color. Oromo, Somali, Tigrinya, and Afar are official regional working languages, so their role is co-official. The 2007 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2022 estimate. They are not a census table. The named shares add to 86.5%. The Factbook’s other category is other 13.5%.",
     "languages": [
       {
         "id": "eth-amharic",
@@ -2063,7 +3175,134 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "eth-people-oromo",
+        "name": "Oromo",
+        "share": 35.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "eth-oromo"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-amhara",
+        "name": "Amhara",
+        "share": 24.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-somali",
+        "name": "Somali",
+        "share": 7.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "eth-somali"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-tigray",
+        "name": "Tigray",
+        "share": 5.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-sidama",
+        "name": "Sidama",
+        "share": 4.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-guragie",
+        "name": "Guragie",
+        "share": 2.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-welaita",
+        "name": "Welaita",
+        "share": 2.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-afar",
+        "name": "Afar",
+        "share": 2.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "eth-afar"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-silte",
+        "name": "Silte",
+        "share": 1.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "eth-people-kefficho",
+        "name": "Kefficho",
+        "share": 1.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "eth-state",
@@ -2107,7 +3346,7 @@ export const facts: Record<string, Country> = {
     "name": "Gabon",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so Gabon takes the French color. Fang and the other named languages are indigenous and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2021 estimate. They are not a census table. The named shares add to 71.2%. The Factbook also lists other 12.6%, foreigner 16.2%.",
     "languages": [
       {
         "id": "gab-french",
@@ -2132,7 +3371,94 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gab-people-fang",
+        "name": "Fang",
+        "share": 23.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "gab-fang"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-shira-punu-vii",
+        "name": "Shira-Punu'Vii",
+        "share": 20.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-nzabi-duma",
+        "name": "Nzabi-Duma",
+        "share": 11.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-mbede-teke",
+        "name": "Mbede-Teke",
+        "share": 5.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-myene",
+        "name": "Myene",
+        "share": 4.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-kota-kele",
+        "name": "Kota-Kele",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gab-people-okande-tsogho",
+        "name": "Okande-Tsogho",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gab-before",
@@ -2173,7 +3499,7 @@ export const facts: Record<string, Country> = {
     "name": "Gambia",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so The Gambia takes the English color. Mandinka, Wolof, and Fula are major indigenous languages.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2019-20 estimate. The chip uses 2020, the last year of that range. They are not a census table. The named shares add to 86.1%. The Factbook also lists other 4%, non-Gambian 9.9%.",
     "languages": [
       {
         "id": "gmb-english",
@@ -2209,7 +3535,82 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gmb-people-mandinka-jahanka",
+        "name": "Mandinka/Jahanka",
+        "share": 33.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gmb-people-fulani-tukulur-lorobo",
+        "name": "Fulani/Tukulur/Lorobo",
+        "share": 18.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gmb-people-wolof",
+        "name": "Wolof",
+        "share": 12.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "gmb-wolof"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "gmb-people-jola-karoninka",
+        "name": "Jola/Karoninka",
+        "share": 11,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gmb-people-serahuleh",
+        "name": "Serahuleh",
+        "share": 7.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gmb-people-serer",
+        "name": "Serer",
+        "share": 3.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2020,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gmb-britain",
@@ -2240,7 +3641,7 @@ export const facts: Record<string, Country> = {
     "name": "Ghana",
     "disputed": false,
     "comparison": "English is the official language of government. The Factbook 2010 list counts home languages and does not name English, so the English row says so. Asante is the largest home language in that list. The shares are not charted. The official-language map uses the English color.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2021 estimate. They are not a census table. The named shares add to 98.4%. The Factbook’s other category is other 1.6%.",
     "languages": [
       {
         "id": "gha-english",
@@ -2287,7 +3688,106 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gha-people-akan",
+        "name": "Akan",
+        "share": 45.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-mole-dagbani",
+        "name": "Mole-Dagbani",
+        "share": 18.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-ewe",
+        "name": "Ewe",
+        "share": 12.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "gha-ewe"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-ga-dangme",
+        "name": "Ga-Dangme",
+        "share": 7.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-gurma",
+        "name": "Gurma",
+        "share": 6.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-guan",
+        "name": "Guan",
+        "share": 3.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-grusi",
+        "name": "Grusi",
+        "share": 2.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gha-people-mande",
+        "name": "Mande",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2021,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gha-britain",
@@ -2321,7 +3821,7 @@ export const facts: Record<string, Country> = {
     "name": "Guinea",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so Guinea takes the French color. Pular, Maninka, and Susu are major indigenous languages.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2018 estimate. They are not a census table. The named shares add to 99.6%. The Factbook’s other category is other/foreign 0.4%.",
     "languages": [
       {
         "id": "gin-french",
@@ -2368,7 +3868,82 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gin-people-fulani",
+        "name": "Fulani",
+        "share": 33.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gin-people-malinke",
+        "name": "Malinke",
+        "share": 29.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gin-people-susu",
+        "name": "Susu",
+        "share": 21.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "gin-susu"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "gin-people-guerze",
+        "name": "Guerze",
+        "share": 7.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gin-people-kissi",
+        "name": "Kissi",
+        "share": 6.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gin-people-toma",
+        "name": "Toma",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gin-before",
@@ -2409,7 +3984,7 @@ export const facts: Record<string, Country> = {
     "name": "Guinea-Bissau",
     "disputed": false,
     "comparison": "Portuguese is the only language the Factbook marks official, so Guinea-Bissau takes the Portuguese color. The Portuguese-based creole is a major language and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2015 estimate. They are not a census table. The named shares add to 94%. The Factbook’s other category is unspecified smaller ethnic groups 6%.",
     "languages": [
       {
         "id": "gnb-portuguese",
@@ -2445,7 +4020,68 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "gnb-people-balanta",
+        "name": "Balanta",
+        "share": 30,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnb-people-fulani",
+        "name": "Fulani",
+        "share": 30,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnb-people-manjaco",
+        "name": "Manjaco",
+        "share": 14,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnb-people-mandinga",
+        "name": "Mandinga",
+        "share": 13,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "gnb-people-papel",
+        "name": "Papel",
+        "share": 7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2015,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "gnb-portugal",
@@ -2476,7 +4112,7 @@ export const facts: Record<string, Country> = {
     "name": "Kenya",
     "disputed": false,
     "comparison": "English and Kiswahili are both official, so Kenya stays the paper color. The Factbook says numerous indigenous languages and does not name them in this field.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2019 estimate. They are not a census table. The named shares add to 90.8%. The Factbook also lists non-Kenyan 1%, other 8.2%.",
     "languages": [
       {
         "id": "ken-english",
@@ -2501,7 +4137,140 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "ken-people-kikuyu",
+        "name": "Kikuyu",
+        "share": 17.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-luhya",
+        "name": "Luhya",
+        "share": 14.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-kalenjin",
+        "name": "Kalenjin",
+        "share": 13.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-luo",
+        "name": "Luo",
+        "share": 10.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-kamba",
+        "name": "Kamba",
+        "share": 9.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-somali",
+        "name": "Somali",
+        "share": 5.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-kisii",
+        "name": "Kisii",
+        "share": 5.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-mijikenda",
+        "name": "Mijikenda",
+        "share": 5.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-meru",
+        "name": "Meru",
+        "share": 4.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-maasai",
+        "name": "Maasai",
+        "share": 2.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ken-people-turkana",
+        "name": "Turkana",
+        "share": 2.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "ken-before",
@@ -2545,7 +4314,7 @@ export const facts: Record<string, Country> = {
     "name": "Lesotho",
     "disputed": false,
     "comparison": "Sesotho and English are both official, so Lesotho stays the paper color.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Sotho 99.7%, other 0.3% (includes Kwena, Nguni (Hlubi and Phuthi), Zulu)",
     "languages": [
       {
         "id": "lso-sesotho",
@@ -2570,7 +4339,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "lso-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "lso-britain",
@@ -2601,7 +4379,7 @@ export const facts: Record<string, Country> = {
     "name": "Liberia",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Liberia takes the English color. The Factbook also says 27 indigenous languages and does not name them in this field.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2022 estimate. They are not a census table. The named shares add to 96.3%. The Factbook also lists other Liberian ethnic group 0.4%, other African 3%, non-African 0.2%. The 0.1 point gap is rounding.",
     "languages": [
       {
         "id": "lbr-english",
@@ -2615,7 +4393,212 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "lbr-people-kpelle",
+        "name": "Kpelle",
+        "share": 20.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-bassa",
+        "name": "Bassa",
+        "share": 13.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-grebo",
+        "name": "Grebo",
+        "share": 9.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-gio",
+        "name": "Gio",
+        "share": 7.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-mano",
+        "name": "Mano",
+        "share": 7.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-kru",
+        "name": "Kru",
+        "share": 5.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-lorma",
+        "name": "Lorma",
+        "share": 4.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-krahn",
+        "name": "Krahn",
+        "share": 4.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-kissi",
+        "name": "Kissi",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-mandingo",
+        "name": "Mandingo",
+        "share": 4.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-vai",
+        "name": "Vai",
+        "share": 3.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-gola",
+        "name": "Gola",
+        "share": 3.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-gbandi",
+        "name": "Gbandi",
+        "share": 2.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-mende",
+        "name": "Mende",
+        "share": 1.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-sapo",
+        "name": "Sapo",
+        "share": 1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-belle",
+        "name": "Belle",
+        "share": 0.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "lbr-people-dey",
+        "name": "Dey",
+        "share": 0.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2022,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "lbr-acs",
@@ -2648,7 +4631,7 @@ export const facts: Record<string, Country> = {
     "name": "Libya",
     "disputed": false,
     "comparison": "Arabic is the only official language, so Libya takes the Arabic color. Italian and English are widely understood in the cities and are not marked official. Tamazight is indigenous and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Amazigh and Arab 97%, other 3% (includes Egyptian, Greek, Indian, Italian, Maltese, Pakistani, Tunisian, and Turkish)",
     "languages": [
       {
         "id": "lby-arabic",
@@ -2684,7 +4667,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "lby-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "lby-ottoman",
@@ -2751,7 +4743,7 @@ export const facts: Record<string, Country> = {
     "name": "Madagascar",
     "disputed": false,
     "comparison": "Malagasy and French are both official, so Madagascar stays the paper color. The 2018 shares add past 100 percent because people could name more than one language. Those shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Malayo-Indonesian (Merina and related Betsileo), Cotiers (mixed African, Malayo-Indonesian, and Arab ancestry - Betsimisaraka, Tsimihety, Antaisaka, Sakalava), French, Indian, Creole, Comoran",
     "languages": [
       {
         "id": "mdg-malagasy",
@@ -2787,7 +4779,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "mdg-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "mdg-before",
@@ -2830,7 +4831,7 @@ export const facts: Record<string, Country> = {
     "name": "Malawi",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Malawi takes the English color. Chewa is the dominant indigenous language and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2018 estimate. They are not a census table. The named shares add to 97.5%. The Factbook also lists other 2.2%, foreign 0.3%.",
     "languages": [
       {
         "id": "mwi-english",
@@ -2866,7 +4867,132 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "mwi-people-chewa",
+        "name": "Chewa",
+        "share": 34.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "mwi-chewa"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-lomwe",
+        "name": "Lomwe",
+        "share": 18.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-yao",
+        "name": "Yao",
+        "share": 13.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-ngoni",
+        "name": "Ngoni",
+        "share": 10.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-tumbuka",
+        "name": "Tumbuka",
+        "share": 9.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "mwi-tumbuka"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-sena",
+        "name": "Sena",
+        "share": 3.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-mang-anja",
+        "name": "Mang'anja",
+        "share": 3.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-tonga",
+        "name": "Tonga",
+        "share": 1.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-nyanja",
+        "name": "Nyanja",
+        "share": 1.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mwi-people-nkhonde",
+        "name": "Nkhonde",
+        "share": 1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "mwi-before",
@@ -2910,7 +5036,7 @@ export const facts: Record<string, Country> = {
     "name": "Mali",
     "disputed": false,
     "comparison": "Bambara is the only language the Factbook marks official, so Mali takes the Bambara color. French has a 2009 share and is not marked official in this list. The Factbook says Mali has 13 national languages besides its official language. The shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2018 estimate. They are not a census table. The named shares add to 93.2%. The Factbook also lists other Malian 6%, from members of Economic Community of West Africa 0.4%, other 0.3%. The 0.1 point gap is rounding.",
     "languages": [
       {
         "id": "mli-bambara",
@@ -2946,7 +5072,120 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "mli-people-bambara",
+        "name": "Bambara",
+        "share": 33.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "mli-bambara"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-fulani",
+        "name": "Fulani",
+        "share": 13.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "mli-fulani"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-sarakole-soninke-marka",
+        "name": "Sarakole/Soninke/Marka",
+        "share": 9.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-senufo-manianka",
+        "name": "Senufo/Manianka",
+        "share": 9.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-malinke",
+        "name": "Malinke",
+        "share": 8.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-dogon",
+        "name": "Dogon",
+        "share": 8.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-sonrai",
+        "name": "Sonrai",
+        "share": 5.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-bobo",
+        "name": "Bobo",
+        "share": 2.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "mli-people-tuareg-bella",
+        "name": "Tuareg/Bella",
+        "share": 1.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2018,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "mli-before",
@@ -2988,7 +5227,7 @@ export const facts: Record<string, Country> = {
     "name": "Mauritania",
     "disputed": false,
     "comparison": "Arabic is the only language the Factbook marks official, so Mauritania takes the Arabic color. Pular, Soninke, and Wolof are national languages in the Factbook note and are not marked official. French is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Black Moors (Haratines - Arabic-speaking descendants of African origin who are or were enslaved by White Moors) 40%, White Moors (of Arab-Amazigh descent, known as Beydane) 30%, Sub-Saharan Mauritanians (non-Arabic speaking, largely resident in or originating from the Senegal River Valley, including Halpulaar, Fulani, Soninke, Wolof, and Bambara ethnic groups) 30%",
     "languages": [
       {
         "id": "mrt-arabic",
@@ -3024,7 +5263,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "mrt-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "mrt-before",
@@ -3065,7 +5313,7 @@ export const facts: Record<string, Country> = {
     "name": "Morocco",
     "disputed": false,
     "comparison": "Arabic and Tamazight are both official, so Morocco stays the paper color. French is often the language of business and government and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook adds that the line does not include Western Sahara. The Factbook says: Arab-Amazigh 99%, other 1%",
     "languages": [
       {
         "id": "mar-arabic",
@@ -3101,7 +5349,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "mar-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "mar-sultanate",
@@ -3159,7 +5416,7 @@ export const facts: Record<string, Country> = {
     "name": "Mozambique",
     "disputed": false,
     "comparison": "Portuguese is the only language the Factbook marks official, so Mozambique takes the Portuguese color. Makhuwa is the largest home language. The 2017 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook publishes a continental or racial total rather than a count of peoples, so they are not charted. Makhuwa, Tsonga, Lomwe, and Sena are named inside the African total and do not have their own shares. The Factbook says: African 99% (Makhuwa, Tsonga, Lomwe, Sena, and others), Mestizo 0.8%, other (includes European, Indian, Pakistani, Chinese) 0.2% (2017 est.)",
     "languages": [
       {
         "id": "moz-portuguese",
@@ -3195,7 +5452,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "moz-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "moz-portugal",
@@ -3229,7 +5495,7 @@ export const facts: Record<string, Country> = {
     "name": "Namibia",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Namibia takes the English color. Oshiwambo languages are the largest home-language group. The Factbook says 13 national languages are recognized. The 2016 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Ovambo 50%, Kavangos 9%, Herero 7%, Damara 7%, mixed European and African ancestry 6.5%, European 6%, Nama 5%, Caprivian 4%, San 3%, Baster 2%, Tswana 0.5%",
     "languages": [
       {
         "id": "nam-english",
@@ -3265,7 +5531,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "nam-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "nam-before",
@@ -3319,7 +5594,7 @@ export const facts: Record<string, Country> = {
     "name": "Niger",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so Niger takes the French color. Hausa and Zarma are major indigenous languages. The Factbook says Niger has 10 national languages.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2006 estimate. They are not a census table. The named shares add to 99.3%. The Factbook’s other category is other/unavailable 0.9%. The 0.2 point gap is rounding.",
     "languages": [
       {
         "id": "ner-french",
@@ -3355,7 +5630,106 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "ner-people-hausa",
+        "name": "Hausa",
+        "share": 53.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "ner-hausa"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-zarma-songhai",
+        "name": "Zarma/Songhai",
+        "share": 21.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-tuareg",
+        "name": "Tuareg",
+        "share": 11,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-fulani",
+        "name": "Fulani",
+        "share": 6.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-kanuri",
+        "name": "Kanuri",
+        "share": 5.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-gurma",
+        "name": "Gurma",
+        "share": 0.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-arab",
+        "name": "Arab",
+        "share": 0.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "ner-people-tubu",
+        "name": "Tubu",
+        "share": 0.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2006,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "ner-before",
@@ -3396,7 +5770,7 @@ export const facts: Record<string, Country> = {
     "name": "Rwanda",
     "disputed": false,
     "comparison": "Kinyarwanda, French, English, and Swahili are all official, so Rwanda stays the paper color. The Factbook calls Kinyarwanda the universal vernacular. The 2002 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Hutu, Tutsi, Twa",
     "languages": [
       {
         "id": "rwa-kinyarwanda",
@@ -3443,7 +5817,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "rwa-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "rwa-before",
@@ -3496,7 +5879,7 @@ export const facts: Record<string, Country> = {
     "name": "São Tomé and Principe",
     "disputed": false,
     "comparison": "Portuguese is the only language the Factbook marks official, so São Tomé and Príncipe takes the Portuguese color. Forro is a Portuguese-based creole and is not marked official. The 2012 shares add past 100 percent and are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Mestico, Angolares (descendants of Angolan slaves), Forros (descendants of freed slaves), Servicais (contract laborers from Angola, Mozambique, and Cabo Verde), Tongas (children of servicais born on the islands), Europeans (primarily Portuguese), Asians (mostly Chinese)",
     "languages": [
       {
         "id": "stp-portuguese",
@@ -3521,7 +5904,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "stp-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "stp-portugal",
@@ -3552,7 +5944,7 @@ export const facts: Record<string, Country> = {
     "name": "Sierra Leone",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Sierra Leone takes the English color. Krio is the creole understood by most people. Mende and Temne are the principal vernaculars of the south and the north.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2019 estimate. They are not a census table. The named shares add to 95%. The Factbook’s other category is other 5%.",
     "languages": [
       {
         "id": "sle-english",
@@ -3599,7 +5991,132 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "sle-people-temne",
+        "name": "Temne",
+        "share": 35.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "sle-temne"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-mende",
+        "name": "Mende",
+        "share": 30.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "sle-mende"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-limba",
+        "name": "Limba",
+        "share": 8.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-kono",
+        "name": "Kono",
+        "share": 4.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-korankoh",
+        "name": "Korankoh",
+        "share": 4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-fullah",
+        "name": "Fullah",
+        "share": 3.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-mandingo",
+        "name": "Mandingo",
+        "share": 2.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-loko",
+        "name": "Loko",
+        "share": 2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-sherbro",
+        "name": "Sherbro",
+        "share": 1.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "sle-people-creole",
+        "name": "Creole",
+        "share": 1.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2019,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "sle-britain",
@@ -3632,7 +6149,7 @@ export const facts: Record<string, Country> = {
     "name": "Somalia",
     "disputed": false,
     "comparison": "Somali and Arabic are both official, so Somalia stays the paper color. Italian and English are in the list and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook names groups and does not give a share for each one, so they are not charted. The Factbook says: Predominantly Somali with lesser numbers of Arabs, Bantus, and others",
     "languages": [
       {
         "id": "som-somali",
@@ -3668,7 +6185,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "som-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "som-before",
@@ -3729,7 +6255,7 @@ export const facts: Record<string, Country> = {
     "name": "Somaliland",
     "disputed": false,
     "comparison": "The Factbook languages page does not list this polygon on its own. Somali is the language of daily life here. No official language is recorded for the polygon, so it stays the paper color.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook ethnic-groups field has no separate entry, so no count is charted.",
     "languages": [
       {
         "id": "sol-somali",
@@ -3743,7 +6269,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "sol-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "sol-before",
@@ -3786,7 +6321,7 @@ export const facts: Record<string, Country> = {
     "name": "South Africa",
     "disputed": false,
     "comparison": "Twelve languages are marked official, including South African Sign Language, so South Africa stays the paper color. Zulu is the largest home language in the 2018 list. The shares are languages spoken most often at home, and they are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook publishes a continental or racial total rather than a count of peoples, so they are not charted. Colored, on this line and on the South African census, is a term for people of mixed ancestry. The Factbook says: Black African 80.9%, Colored 8.8%, White 7.8%, Indian/Asian 2.6% (2021 est.)",
     "languages": [
       {
         "id": "zaf-zulu",
@@ -3921,7 +6456,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "zaf-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "zaf-britain",
@@ -3994,7 +6538,7 @@ export const facts: Record<string, Country> = {
     "name": "South Sudan",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so South Sudan takes the English color. Arabic, Dinka, and Nuer are major languages and are not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook does not give one share for each named people, so they are not charted. The Factbook adds that the figures are estimates because of the civil war and the lack of a newer study. The Factbook says: Dinka (Jieng) approximately 35-40%, Nuer (Naath) approximately 15%, Shilluk (Chollo), Azande, Bari, Kakwa, Kuku, Murle, Mandari, Didinga, Ndogo, Bviri, Lndi, Anuak, Bongo, Lango, Dungotona, Acholi, Baka, Fertit (2011 est.)",
     "languages": [
       {
         "id": "sds-english",
@@ -4041,7 +6585,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "sds-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "sds-before",
@@ -4094,7 +6647,7 @@ export const facts: Record<string, Country> = {
     "name": "Sudan",
     "disputed": false,
     "comparison": "Arabic and English are both official, so Sudan stays the paper color.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. Sudanese Arab is given as approximately 70%. The other names have no share. The Factbook says: Sudanese Arab (approximately 70%), Fur, Beja, Nuba, Ingessana, Uduk, Fallata, Masalit, Dajo, Gimir, Tunjur, Berti; there are over 500 ethnic groups",
     "languages": [
       {
         "id": "sdn-arabic",
@@ -4130,7 +6683,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "sdn-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "sdn-before",
@@ -4173,7 +6735,7 @@ export const facts: Record<string, Country> = {
     "name": "Togo",
     "disputed": false,
     "comparison": "French is the only language the Factbook marks official, so Togo takes the French color. Ewe and Mina are languages of the south, and Kabye and Dagomba are languages of the north. None of those is marked official, so they are major languages, not co-official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2013-14 estimate. The chip uses 2014, the last year of that range. They are not a census table. The named shares add to 92.7%. The Factbook also lists other Togolese 1.7%, foreigners 5.2%, no response 0.4%. The Factbook adds that Togo has an estimated 37 ethnic groups.",
     "languages": [
       {
         "id": "tgo-french",
@@ -4209,7 +6771,68 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "tgo-people-adja-ewe-mina",
+        "name": "Adja-Ewe/Mina",
+        "share": 42.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tgo-people-kabye-tem",
+        "name": "Kabye/Tem",
+        "share": 25.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tgo-people-para-gourma-akan",
+        "name": "Para-Gourma/Akan",
+        "share": 17.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tgo-people-akposso-akebu",
+        "name": "Akposso/Akebu",
+        "share": 4.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "tgo-people-ana-ife",
+        "name": "Ana-Ife",
+        "share": 3.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "tgo-before",
@@ -4262,7 +6885,7 @@ export const facts: Record<string, Country> = {
     "name": "Tunisia",
     "disputed": false,
     "comparison": "Arabic is the only official language, so Tunisia takes the Arabic color. French has no official status in the Factbook note and is still widely spoken. Tamazight is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook says: Arab 98%, European 1%, Jewish and other 1%",
     "languages": [
       {
         "id": "tun-arabic",
@@ -4298,7 +6921,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "tun-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "tun-beylik",
@@ -4339,7 +6971,7 @@ export const facts: Record<string, Country> = {
     "name": "Uganda",
     "disputed": false,
     "comparison": "English and Swahili are both official, so Uganda stays the paper color. Luganda is the language used most often in the capital and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2014 estimate. They are not a census table. The named shares add to 67.9%. The Factbook’s other category is other 32.1%.",
     "languages": [
       {
         "id": "uga-english",
@@ -4375,7 +7007,116 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "uga-people-baganda",
+        "name": "Baganda",
+        "share": 16.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-banyankole",
+        "name": "Banyankole",
+        "share": 9.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-basoga",
+        "name": "Basoga",
+        "share": 8.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-bakiga",
+        "name": "Bakiga",
+        "share": 7.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-iteso",
+        "name": "Iteso",
+        "share": 7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-langi",
+        "name": "Langi",
+        "share": 6.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-bagisu",
+        "name": "Bagisu",
+        "share": 4.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-acholi",
+        "name": "Acholi",
+        "share": 4.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "uga-people-lugbara",
+        "name": "Lugbara",
+        "share": 3.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2014,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "uga-before",
@@ -4418,7 +7159,7 @@ export const facts: Record<string, Country> = {
     "name": "Western Sahara",
     "disputed": true,
     "comparison": "The Factbook languages page does not list Western Sahara. No official language is recorded here, so the polygon stays the paper color. Spanish was the colonial language and is not given a current share.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook ethnic-groups field has no separate entry, so no count is charted.",
     "languages": [
       {
         "id": "sah-arabic",
@@ -4443,7 +7184,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "sah-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "sah-before",
@@ -4484,7 +7234,7 @@ export const facts: Record<string, Country> = {
     "name": "Zambia",
     "disputed": false,
     "comparison": "English is the only language the Factbook marks official, so Zambia takes the English color. Bemba is the largest home language. The 2010 shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The 2025 Factbook marks these shares as a 2010 estimate. They are not a census table. The named shares add to 85.9%. The Factbook also lists other 13.8%, unspecified 0.4%. The 0.1 point gap is rounding.",
     "languages": [
       {
         "id": "zmb-english",
@@ -4531,7 +7281,228 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "zmb-people-bemba",
+        "name": "Bemba",
+        "share": 21,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "zmb-bemba"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-tonga",
+        "name": "Tonga",
+        "share": 13.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [
+          "zmb-tonga"
+        ],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-chewa",
+        "name": "Chewa",
+        "share": 7.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-lozi",
+        "name": "Lozi",
+        "share": 5.7,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-nsenga",
+        "name": "Nsenga",
+        "share": 5.3,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-tumbuka",
+        "name": "Tumbuka",
+        "share": 4.4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-ngoni",
+        "name": "Ngoni",
+        "share": 4,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-lala",
+        "name": "Lala",
+        "share": 3.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-kaonde",
+        "name": "Kaonde",
+        "share": 2.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-namwanga",
+        "name": "Namwanga",
+        "share": 2.8,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-lunda",
+        "name": "Lunda",
+        "share": 2.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-mambwe",
+        "name": "Mambwe",
+        "share": 2.5,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-luvale",
+        "name": "Luvale",
+        "share": 2.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-lamba",
+        "name": "Lamba",
+        "share": 2.1,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-ushi",
+        "name": "Ushi",
+        "share": 1.9,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-lenje",
+        "name": "Lenje",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-bisa",
+        "name": "Bisa",
+        "share": 1.6,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      },
+      {
+        "id": "zmb-people-mbunda",
+        "name": "Mbunda",
+        "share": 1.2,
+        "provenance": {
+          "basis": "estimate",
+          "year": 2010,
+          "source": "CIA FACTBOOK"
+        },
+        "languageIds": [],
+        "unpublished": false
+      }
+    ],
     "periods": [
       {
         "id": "zmb-before",
@@ -4575,7 +7546,7 @@ export const facts: Record<string, Country> = {
     "name": "Zimbabwe",
     "disputed": false,
     "comparison": "Shona, Ndebele, English, and 13 named minority languages are all official, so Zimbabwe stays the paper color. Shona is the largest mother tongue in the 2022 list. The shares are not charted.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook does not give one share for each named people, so they are not charted. Shona and Ndebele are named inside the African total and do not have their own shares. The Factbook says: African 99.6% (predominantly Shona; Ndebele is the second largest ethnic group), other (includes Caucasian, Asiatic, mixed race) 0.4% (2022 est.)",
     "languages": [
       {
         "id": "zwe-shona",
@@ -4655,7 +7626,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "zwe-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "zwe-before",
@@ -4710,7 +7690,7 @@ export const facts: Record<string, Country> = {
     "name": "Algeria",
     "disputed": false,
     "comparison": "Arabic and Tamazight are both official, so the official-language map leaves Algeria the paper color. French is a lingua franca and is not marked official.",
-    "peoplesNote": "",
+    "peoplesNote": "The Factbook gives figures and does not give a year, so they are not charted. The Factbook adds that almost all Algerians are Amazigh in origin, and that about 15% identify primarily as Amazigh. That figure has no year either. The Factbook says: Arab-Amazigh 99%, European less than 1%",
     "languages": [
       {
         "id": "dza-arabic",
@@ -4746,7 +7726,16 @@ export const facts: Record<string, Country> = {
         "glottocode": null
       }
     ],
-    "peoples": [],
+    "peoples": [
+      {
+        "id": "dza-unpublished",
+        "name": "Ethnic count",
+        "share": null,
+        "provenance": null,
+        "languageIds": [],
+        "unpublished": true
+      }
+    ],
     "periods": [
       {
         "id": "dza-france",

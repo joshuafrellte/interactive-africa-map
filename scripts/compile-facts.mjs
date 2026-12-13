@@ -15,6 +15,7 @@ const glottolog = JSON.parse(readFileSync('data/raw/glottolog-5.4.json', 'utf8')
 const overrides = JSON.parse(readFileSync('data/overrides/countries.json', 'utf8'))
 const colonial = JSON.parse(readFileSync('data/overrides/colonial.json', 'utf8'))
 const languageOverrides = JSON.parse(readFileSync('data/overrides/languages.json', 'utf8'))
+const peoplesOverrides = JSON.parse(readFileSync('data/overrides/peoples.json', 'utf8'))
 const palette = JSON.parse(readFileSync('src/data/powers.json', 'utf8'))
 const officialLanguageNames = new Set(
   JSON.parse(readFileSync('src/data/official-languages.json', 'utf8')).map((language) => language.name),
@@ -49,9 +50,65 @@ for (const country of overrides.countries) {
   const languages = buildLanguages(country.id, country.languages, periodIds, raw.languages)
   const languageIds = new Set(languages.map((language) => language.id))
 
+  const peoples = buildPeoples(country.id, country.peoples, raw, languageIds)
+
+  facts[country.id] = {
+    id: country.id,
+    name: country.name,
+    disputed: country.disputed,
+    comparison: country.comparison,
+    peoplesNote: country.peoplesNote,
+    languages,
+    peoples,
+    periods: country.periods,
+  }
+}
+
+const studyFacts = []
+for (const fact of studyFacts) {
+  if (!facts[fact.countryId]) fail(`study fact ${fact.id} points at an unknown country`)
+}
+
+function checkShare(id, share, provenance, raw) {
+  if (typeof share !== 'number' || share <= 0 || share > 100) fail(`${id} has a bad share`)
+  if (!provenance) fail(`${id} share has no provenance`)
+  if (!BASES.has(provenance.basis)) fail(`${id} has a bad basis`)
+  if (typeof provenance.year !== 'number') fail(`${id} share has no year`)
+  if (!provenance.source) fail(`${id} share has no source`)
+  if (provenance.basis === 'estimate') {
+    if (raw.estimateYear !== provenance.year) fail(`${id} year does not match the pin`)
+    const marker = raw.estimateMarker ?? `(${provenance.year} est.)`
+    if (!raw.ethnicGroups.includes(marker)) {
+      fail(`${id} pin does not mark the year as an estimate`)
+    }
+  }
+  if (provenance.basis === 'census' && raw.censusYear !== provenance.year) {
+    fail(`${id} census year does not match the pin`)
+  }
+  if (provenance.basis === 'language-proxy' && raw.proxy !== true) {
+    fail(`${id} is a language proxy but the pin does not say so`)
+  }
+}
+
+function pinFromPeoples(entry) {
+  return {
+    ethnicGroups: entry.text,
+    publishPeoples: entry.publishPeoples === true,
+    estimateYear: entry.estimateYear ?? null,
+    estimateMarker: entry.estimateMarker ?? null,
+    censusYear: entry.censusYear ?? null,
+    proxy: entry.proxy === true,
+  }
+}
+
+function buildPeoples(countryId, peopleRows, raw, languageIds) {
   const peoples = []
   let shareSum = 0
-  for (const person of country.peoples) {
+  if (!Array.isArray(peopleRows) || peopleRows.length === 0) {
+    fail(`${countryId} needs a peoples entry`)
+    return peoples
+  }
+  for (const person of peopleRows) {
     if (person.unpublished) {
       if (person.share !== null || person.provenance !== null) {
         fail(`${person.id} is unpublished and still has a share`)
@@ -80,51 +137,14 @@ for (const country of overrides.countries) {
       unpublished: person.unpublished,
     })
   }
-
-  if (peoples.length === 0) fail(`${country.id} needs a peoples entry`)
   const unpublished = peoples.every((person) => person.unpublished)
-  if (unpublished && raw.publishPeoples) fail(`${country.id} pin publishes peoples`)
+  if (unpublished && raw.publishPeoples) fail(`${countryId} pin publishes peoples`)
   if (!unpublished && peoples.some((person) => person.unpublished)) {
-    fail(`${country.id} mixes unpublished and published peoples`)
+    fail(`${countryId} mixes unpublished and published peoples`)
   }
   shareSum = Math.round(shareSum * 10) / 10
-  if (shareSum > 100) fail(`${country.id} peoples shares add to ${shareSum}`)
-
-  facts[country.id] = {
-    id: country.id,
-    name: country.name,
-    disputed: country.disputed,
-    comparison: country.comparison,
-    peoplesNote: country.peoplesNote,
-    languages,
-    peoples,
-    periods: country.periods,
-  }
-}
-
-const studyFacts = []
-for (const fact of studyFacts) {
-  if (!facts[fact.countryId]) fail(`study fact ${fact.id} points at an unknown country`)
-}
-
-function checkShare(id, share, provenance, raw) {
-  if (typeof share !== 'number' || share <= 0 || share > 100) fail(`${id} has a bad share`)
-  if (!provenance) fail(`${id} share has no provenance`)
-  if (!BASES.has(provenance.basis)) fail(`${id} has a bad basis`)
-  if (typeof provenance.year !== 'number') fail(`${id} share has no year`)
-  if (!provenance.source) fail(`${id} share has no source`)
-  if (provenance.basis === 'estimate') {
-    if (raw.estimateYear !== provenance.year) fail(`${id} year does not match the pin`)
-    if (!raw.ethnicGroups.includes(`(${provenance.year} est.)`)) {
-      fail(`${id} pin does not mark the year as an estimate`)
-    }
-  }
-  if (provenance.basis === 'census' && raw.censusYear !== provenance.year) {
-    fail(`${id} census year does not match the pin`)
-  }
-  if (provenance.basis === 'language-proxy' && raw.proxy !== true) {
-    fail(`${id} is a language proxy but the pin does not say so`)
-  }
+  if (shareSum > 100) fail(`${countryId} peoples shares add to ${shareSum}`)
+  return peoples
 }
 
 const geoById = new Map(geo.features.map((feature) => [feature.properties.id, feature.properties]))
@@ -142,15 +162,23 @@ for (const entry of colonial.countries) {
   const languages = extra
     ? buildLanguages(entry.id, extra.languages, periodIds, extra.text)
     : []
+  const peopleExtra = peoplesOverrides.countries.find((country) => country.id === entry.id)
+  if (!peopleExtra) fail(`${entry.id} has no peoples record`)
+  if (!peopleExtra.peoplesNote) fail(`${entry.id} needs a peoples note`)
+  if (!peopleExtra.text && entry.id !== 'SAH' && entry.id !== 'SOL') {
+    fail(`${entry.id} has an empty ethnic pin`)
+  }
+  const languageIds = new Set(languages.map((language) => language.id))
+  const peoples = buildPeoples(entry.id, peopleExtra.peoples, pinFromPeoples(peopleExtra), languageIds)
   const props = geoById.get(entry.id)
   facts[entry.id] = {
     id: entry.id,
     name: props.name,
     disputed: props.disputed === true,
     comparison: extra ? extra.comparison : '',
-    peoplesNote: '',
+    peoplesNote: peopleExtra.peoplesNote,
     languages,
-    peoples: [],
+    peoples,
     periods: entry.periods,
   }
 }
@@ -197,6 +225,22 @@ expectOfficial('CMR', ['English', 'French'])
 expectOfficial('SAH', [])
 expectOfficial('GHA', ['English'])
 expectOfficial('MLI', ['Bambara'])
+
+for (const id of ['TZA', 'ZAF', 'SAH', 'SOL', 'MOZ', 'RWA']) expectUnpublished(id)
+expectShare('NGA', 'Hausa', 30, 2018)
+expectShare('GHA', 'Ewe', 12.8, 2021)
+expectShare('ETH', 'Oromo', 35.8, 2022)
+expectShare('GMB', 'Wolof', 12.9, 2020)
+if (!facts.GHA.peoples.find((person) => person.name === 'Ewe')?.languageIds.includes('gha-ewe')) {
+  fail('GHA Ewe does not link the Ewe language')
+}
+const kept = new Set(['NGA', 'TZA', 'SEN'])
+for (const country of peoplesOverrides.countries) {
+  if (kept.has(country.id)) fail(`${country.id} peoples belong on the 2024 pin`)
+}
+if (peoplesOverrides.countries.length !== geoIds.size - kept.size) {
+  fail(`peoples pin has ${peoplesOverrides.countries.length} countries`)
+}
 
 for (const fact of Object.values(facts)) {
   if (fact.languages.length === 0) fail(`${fact.id} has no languages`)
@@ -248,6 +292,20 @@ function buildLanguages(countryId, items, periodIds, text) {
     })
   }
   return languages
+}
+
+function expectUnpublished(id) {
+  const peoples = facts[id]?.peoples ?? []
+  if (peoples.length === 0 || peoples.some((person) => !person.unpublished)) {
+    fail(`${id} should have no published people count`)
+  }
+}
+
+function expectShare(id, name, share, year) {
+  const person = facts[id]?.peoples?.find((item) => item.name === name && item.share === share)
+  if (!person || person.provenance?.year !== year || person.provenance?.basis !== 'estimate') {
+    fail(`${id} ${name} should be an estimate of ${share}% in ${year}`)
+  }
 }
 
 function expectOfficial(id, names) {
