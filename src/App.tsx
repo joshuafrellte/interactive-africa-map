@@ -3,6 +3,7 @@ import { Button } from '@pixelore/react'
 import { AfricaMap, type AfricaMapHandle } from './map/AfricaMap.tsx'
 import { CountryPanel } from './panel/CountryPanel.tsx'
 import { YEAR_START } from './data/administration.ts'
+import { StudyPanel } from './study/StudyPanel.tsx'
 import { YearBar, type MapMode } from './year/YearBar.tsx'
 import type { SelectedCountry } from './countries.ts'
 
@@ -30,6 +31,8 @@ export function App() {
   const [panelMax, setPanelMax] = useState(PANEL_START)
   const [wide, setWide] = useState(() => window.matchMedia(WIDE_QUERY).matches)
   const [dragging, setDragging] = useState(false)
+  const [studying, setStudying] = useState(false)
+  const pointRef = useRef<(id: string) => void>(() => {})
 
   useEffect(() => {
     const query = window.matchMedia(WIDE_QUERY)
@@ -69,11 +72,21 @@ export function App() {
     <div className={dragging ? 'app resizing' : 'app'}>
       <header className="hud">
         <h1>Interactive Africa Map</h1>
-        <Button asChild className="press-button" size="sm" variant="accent">
-          <button type="button" onClick={() => mapRef.current?.resetView()}>
-            Reset view
+        <div className="hud-actions">
+          <button
+            type="button"
+            className="press-button mode-button"
+            aria-pressed={studying}
+            onClick={() => setStudying((open) => !open)}
+          >
+            Study
           </button>
-        </Button>
+          <Button asChild className="press-button" size="sm" variant="accent">
+            <button type="button" onClick={() => mapRef.current?.resetView()}>
+              Reset view
+            </button>
+          </Button>
+        </div>
       </header>
       <YearBar year={year} mode={mode} onYear={setYear} onMode={setMode} />
       <div
@@ -81,7 +94,15 @@ export function App() {
         ref={workspaceRef}
         style={wide ? { gridTemplateColumns: `minmax(0, 1fr) ${SPLITTER}px ${panelWidth}px` } : undefined}
       >
-        <AfricaMap ref={mapRef} year={year} mode={mode} onSelect={setCountry} />
+        <AfricaMap
+          ref={mapRef}
+          year={year}
+          mode={mode}
+          onSelect={(next) => {
+            setCountry(next)
+            if (next && studying) pointRef.current(next.id)
+          }}
+        />
         {wide ? (
           <div
             className="splitter"
@@ -118,7 +139,7 @@ export function App() {
             }}
           />
         ) : null}
-        <CountryPanel country={country} year={year} />
+        {studying ? <StudyPanel pointRef={pointRef} /> : <CountryPanel country={country} year={year} />}
       </div>
     </div>
   )

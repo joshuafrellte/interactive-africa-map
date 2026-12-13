@@ -127,3 +127,11 @@ A country is painted only when it has one official language. The colors are Engl
 Every map feature now has a peoples section. Nigeria, Tanzania, and Senegal stay on the 2024 pin. The other countries use the 2025 Factbook ethnic-groups field. A named group is charted when that string gives the group a percentage and one year. A range such as 2014–15 is one estimate, and the chip uses the last year. That is how Chad, the Republic of the Congo, The Gambia, and Togo are charted.
 
 A line with no year, no per-group share, or a continental or racial total is `NOT PUBLISHED` and has no bars. The unpublished countries are Angola, Botswana, Cabo Verde, Djibouti, Algeria, Libya, Lesotho, Morocco, Mauritania, Namibia, Sudan, Tunisia, the Democratic Republic of the Congo, Burundi, Comoros, Madagascar, Rwanda, Somalia, São Tomé and Príncipe, Eswatini, South Sudan, Zimbabwe, Mozambique, South Africa, Western Sahara, and Somaliland. South Africa’s line is population groups. Mozambique’s and Zimbabwe’s named peoples sit inside an African total and have no shares of their own. No string in this pin says the count is by language, so there is no `language-proxy` row. A people links a language only when the names match. The map still has no peoples fill. Those colors stay with stage 6.
+
+### Stage 6 — patterns
+
+Dropped. Named patterns are not built. A title such as “colonial official language beside a different majority language” states a conclusion and lights the countries that fit it. The map does not open with that reading.
+
+There is no peoples choropleth. Fills such as “largest group under half” or “official language is not the largest group's language” are not added. “No count published” stays a panel state: `NOT PUBLISHED`, and no bar. The map still does not color a country by people.
+
+The intersection stays on the country card. A click still shows languages, peoples, and the colonial period for the selected year together. Comparison lines stay. They describe one country the viewer opened. Study (stage 7) and fit (stage 8) remain the next work. Fit no longer includes a pattern highlight.

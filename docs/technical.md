@@ -1,6 +1,6 @@
 # Technical tutorial
 
-Stages 1 through 5 are built. Stages 6–8 are planned. The app is a static Vite + React site. The map is MapLibre drawing a local GeoJSON file. There is no tile server and no fact API.
+Stages 1 through 5 are built. Stage 6 is dropped. Stage 7 is built. Stage 8 is planned. The app is a static Vite + React site. The map is MapLibre drawing a local GeoJSON file. There is no tile server and no fact API.
 
 ## Stage 1 map flow
 
@@ -34,7 +34,7 @@ Pixelore (`@pixelore/react`) supplies the reset button and the country card. Its
 | Moment | Tool | Rule |
 | --- | --- | --- |
 | Press, hover color, tab | CSS | `transition` only on `transform`, or none. No blurred shadow. |
-| Answer hop, card invert, pattern sequence | Motion `steps(2)` or `steps(4)` | Under 200ms. Not built until stage 7. |
+| Answer hop, card invert | Motion `steps(2)` or `steps(4)` | Under 200ms. Built in stage 7. |
 | Camera | MapLibre `easeTo`, `essential: false` | About 400ms. Reduced motion jumps. |
 | Country paint | `feature-state` | One paint. No color tween. |
 
@@ -42,7 +42,7 @@ Do not animate percentage bars, count numbers up, blend colonial colors across a
 
 ## Sound
 
-Specified, not built. One player, no audio files. The Web Audio API makes short square-wave blips, each under about 80ms. The first click both unlocks audio and plays, because browsers block sound until a gesture.
+One player, no audio files. The Web Audio API makes short square-wave blips, each under about 80ms. The first click both unlocks audio and plays, because browsers block sound until a gesture. Study answers use the player. The shell rows in the table are still stage 8.
 
 | Action | Sound |
 | --- | --- |
@@ -51,7 +51,7 @@ Specified, not built. One player, no audio files. The Web Audio API makes short 
 | Camera ease | Silent. The confirm blip already marked the click |
 | Hover | Silent |
 
-Western Sahara uses the same confirm blip as any other country. The disputed line is text. A correct study answer reuses the confirm blip. A wrong answer is a lower two-note shake. Those two study sounds wait until stage 7 and call the same player.
+Western Sahara uses the same confirm blip as any other country. The disputed line is text. A correct study answer reuses the confirm blip. A wrong answer is a lower two-note shake. Those two study sounds are built and call the same player. The button tick, the country-select confirm, and the mute control remain stage 8.
 
 A mute control sits in the header beside Reset view and uses the same 4px press. The choice is stored in `localStorage`. `prefers-reduced-motion: reduce` keeps the blips off. The mute control still works when motion is allowed.
 
@@ -77,11 +77,11 @@ Pinned inputs:
 - A public-domain Factbook snapshot for official and major languages and speaker shares.
 - A peoples table that already stores basis (census, estimate, or language proxy).
 
-Hand-written overrides cover colonial periods, colonial names, capitals, short histories, origin badges, pattern claims, and countries that must not show an ethnicity bar. Wikidata SPARQL may be used while drafting. It is not a published source.
+Hand-written overrides cover colonial periods, colonial names, capitals, short histories, origin badges, and countries that must not show an ethnicity bar. Wikidata SPARQL may be used while drafting. It is not a published source.
 
 Stage 2 pins the Factbook field text for Nigeria, Tanzania, and Senegal in [`data/raw/factbook-2024.json`](../data/raw/factbook-2024.json), and the Glottolog 5.4 codes those records cite in [`data/raw/glottolog-5.4.json`](../data/raw/glottolog-5.4.json). Handwritten language, people, and period records for those three countries live in [`data/overrides/countries.json`](../data/overrides/countries.json). Colonial periods for every other map feature live in [`data/overrides/colonial.json`](../data/overrides/colonial.json). The full Factbook and Glottolog dumps are not in the repo yet. They arrive when language and people facts are filled in.
 
-[`scripts/compile-facts.mjs`](../scripts/compile-facts.mjs) checks that every map feature has periods, every share has a year and a basis, every people share appears in the pinned Factbook text, every origin badge points at a period on that country, every power name is in [`src/data/powers.json`](../src/data/powers.json), and every study fact points at a record. There are no study facts yet. `npm run facts` writes [`src/data/facts.ts`](../src/data/facts.ts). `npm run build` runs the script first.
+[`scripts/compile-facts.mjs`](../scripts/compile-facts.mjs) checks that every map feature has periods, every share has a year and a basis, every people share appears in the pinned Factbook text, every origin badge points at a period on that country, and every power name is in [`src/data/powers.json`](../src/data/powers.json). It then builds the study facts from those country records. Every study fact points at a country, and at a language or period when the question is about one row. A question asks for a role, a name, a power, or a period. The compiler rejects a study fact that asks for a percentage or that does not match the row it points at. `npm run facts` writes the countries and the study facts to [`src/data/facts.ts`](../src/data/facts.ts). `npm run build` runs the script first.
 
 A learner-facing claim is specified to carry a citation. The compiler is specified to reject a claim with no citation, and to reject a URL whose host is outside `www.cia.gov`, `www.britannica.com`, `www.loc.gov`, and `glottolog.org`. That check is not running yet. Wikipedia, Wikidata, and the worldfactbook.co mirror are not published sources. The Factbook pin may still record the mirror as where the text was retrieved. The label a learner sees names the 2024 edition, because the live Factbook page is updated in place.
 
@@ -167,12 +167,21 @@ type Country = {
   periods: ColonialPeriod[]
 }
 
-type Pattern = {
+type StudyAsk = "role" | "name" | "power" | "period"
+
+type StudySource = "language" | "official" | "people" | "period"
+
+type StudyFact = {
   id: string
-  title: string
-  comparison: string
-  countryIds: string[]
-  exampleIds: string[]
+  ask: StudyAsk
+  source: StudySource
+  countryId: string
+  prompt: string
+  mapPrompt: string | null
+  answers: string[]
+  languageId: string | null
+  periodId: string | null
+  year: number | null
 }
 ```
 
@@ -190,13 +199,15 @@ A people row with `unpublished: true` has no share and no bar. A `language-proxy
 
 **4. Languages — built.** Every country lists languages. A national official language stays `official`. A language that is official only in part of the country is `co-official`. Ethiopia’s regional working languages are that case. Other named languages are `major`. Each origin badge points at a period. The panel comparison says how the official language sits next to the major spoken language. The Languages control paints a country only when it has one official language, using the color in [`src/data/official-languages.json`](../src/data/official-languages.json). More than one official language stays the paper color. Nigeria, Tanzania, and Senegal keep the 2024 Factbook pin. The other language strings are the 2025 Factbook languages field in [`data/overrides/languages.json`](../data/overrides/languages.json). Speaker shares are not charted.
 
-**5. Peoples — built.** Every country has a peoples section. Nigeria, Tanzania, and Senegal keep the 2024 pin in [`data/raw/factbook-2024.json`](../data/raw/factbook-2024.json). The other countries use the 2025 ethnic-groups field in [`data/overrides/peoples.json`](../data/overrides/peoples.json). A row is charted only when that string names the group with a percentage and one year marker. `(YYYY est.)` is an estimate and `(YYYY census)` is a census. A marker such as `(2014-15 est.)` is one estimate, and the chip year is the last year in the range. A percentage with no year, two different year markers, or a line that does not give one share per named people is `NOT PUBLISHED` and has no bars. `other` is not a row. The panel’s remainder bar covers the gap. A continental or racial total, such as South Africa’s population groups or Mozambique’s “African 99%,” is not charted. No 2025 string says the figures are by language, so this pin has no `language-proxy` row. A people links a language only when the names match, including the Igbo/Ibo and Swahili/Kiswahili aliases. Western Sahara and Somaliland have no separate entry. The map still does not color a country by people. Those fills are stage 6.
+**5. Peoples — built.** Every country has a peoples section. Nigeria, Tanzania, and Senegal keep the 2024 pin in [`data/raw/factbook-2024.json`](../data/raw/factbook-2024.json). The other countries use the 2025 ethnic-groups field in [`data/overrides/peoples.json`](../data/overrides/peoples.json). A row is charted only when that string names the group with a percentage and one year marker. `(YYYY est.)` is an estimate and `(YYYY census)` is a census. A marker such as `(2014-15 est.)` is one estimate, and the chip year is the last year in the range. A percentage with no year, two different year markers, or a line that does not give one share per named people is `NOT PUBLISHED` and has no bars. `other` is not a row. The panel’s remainder bar covers the gap. A continental or racial total, such as South Africa’s population groups or Mozambique’s “African 99%,” is not charted. No 2025 string says the figures are by language, so this pin has no `language-proxy` row. A people links a language only when the names match, including the Igbo/Ibo and Swahili/Kiswahili aliases. Western Sahara and Somaliland have no separate entry. The map does not color a country by people.
 
-**6. Patterns — planned.** Done when about ten named patterns light their countries in one paint, and each title states the comparison. A pattern that cannot point at country records is not included. The peoples-map fills are chosen here. The locked examples are: the largest reported group is under half the country, no count is published, and the official language is not the largest reported group's language.
+**6. Patterns — dropped.** Named patterns are not built. A pattern title would state a conclusion and light the countries that fit it. The map does not open with that reading. There is no peoples choropleth. “No count published” stays a panel state. Fit (stage 8) is the next work.
 
-**7. Study — planned.** Done when flashcards, quiz, point-on-map, and fill-in-the-blank read one fact bank. Questions ask for a role, name, power, or period. A correct answer hops, plays the confirm blip, and shows the chip. A wrong answer shakes and plays the lower blip. A session may show a plain correct count. There is no rarity score.
+**7. Study — built.** The Study button opens flashcards, a quiz, point-on-map, and fill-in-the-blank. All four read `studyFacts`. A session is eight questions. Cards, quiz, and fill-in draw two of each ask. Point draws clues that name one country and do not use that country's name. The count is how many answers in the session were correct. There is no rarity score.
 
-**8. Fit — planned.** Done when small states are reachable from a list or search, the mobile sheet steps up, study controls work from the keyboard, a sources view lists each cited work once, the header mute control and the shell blips from the Sound section are in place, and the browser pass covers select, year change, pattern highlight, and each study mode.
+A correct answer hops 8px with `steps(4)`, plays the confirm blip, and shows the provenance chip when the language or person it points at has one. A wrong answer shakes and plays the lower blip, then shows the record's answer. Showing a flashcard answer squashes the card with `scaleY` and `steps(2)`, under 200ms, then opens it again. Reduced motion keeps the green or red color and drops the hop, the shake, the squash, and the blips. Power and period rows have no share chip. The mute control and the shell blips remain stage 8.
+
+**8. Fit — planned.** Done when small states are reachable from a list or search, the mobile sheet steps up, study controls work from the keyboard, a sources view lists each cited work once, the header mute control and the shell blips from the Sound section are in place, and the browser pass covers select, year change, and each study mode.
 
 ## Commands
 

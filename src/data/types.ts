@@ -57,3 +57,20 @@ export type Country = {
   peoples: People[]
   periods: ColonialPeriod[]
 }
+
+export type StudyAsk = 'role' | 'name' | 'power' | 'period'
+
+export type StudySource = 'language' | 'official' | 'people' | 'period'
+
+export type StudyFact = {
+  id: string
+  ask: StudyAsk
+  source: StudySource
+  countryId: string
+  prompt: string
+  mapPrompt: string | null
+  answers: string[]
+  languageId: string | null
+  periodId: string | null
+  year: number | null
+}

@@ -20,6 +20,12 @@ If the country you click is small or outside the current view, the map moves to 
 
 Buttons press in. They shift down and to the right instead of fading.
 
+Study uses the same records. Open it from the header.
+
+1. Choose Cards, Quiz, Point, or Blank. A session is eight questions. Cards, Quiz, and Blank ask two questions each for a role, a name, a power, and a period. Point asks you to click the one country a clue identifies.
+2. A correct answer turns the card green. When that row has a share, the same chip as the panel appears. A wrong answer turns the card red, then shows the answer from the record.
+3. The count is how many answers in the session were correct. It does not weight a rarer answer. A correct answer plays a short two-note blip. A wrong answer plays a lower one. If your system asks for less motion, the card stays still and the blips stay off.
+
 ## How to read a fact
 
 Every country has facts. Read every number with the chip beside it. The chip is part of the fact, not a footnote.
@@ -42,16 +48,10 @@ A language row names a role and an origin badge. The badge names the colonial pe
 
 ## What is coming later
 
-These parts of the site are specified and not built. Colonial periods, languages, and peoples are already on the panel. The map still has no peoples fill.
+These parts of the site are specified and not built. The map stays the colonial year view and the official-language view. Peoples stay in the panel. The map does not color a country by people, and it does not light countries to illustrate a named overlap.
 
 **Language shares.** Home-language percentages from the Factbook are named in the comparison when that list publishes them. They are not charted yet. A language that is official only in part of the country is already marked co-official. Ethiopia’s regional working languages are the case on the map.
 
-**Peoples map.** The map does not paint a country in one group's color. It will paint a fact about the country, such as the largest reported group being under half, no count being published, or the official language not being the largest group's language. A country with no published count stays uncolored. The full set of those colors is chosen with the patterns.
-
-**Patterns.** Named overlaps, such as a colonial official language beside a different majority language, or a lingua franca that crosses old borders. Choosing a pattern lights the matching countries together.
-
 **Sources.** The source name on a chip becomes a link. The basis and the year stay text, and there is no second line under the bar. A comparison, a peoples note, a language history, or a colonial period gets one short link under that block. Sentences that rest on the same page share that link. The link opens in a new tab, and it is part of the fact, the same way the chip already is. A language with a Glottolog code also gets a `Glottolog 5.4` link. That link names the language. It is not the source of the history sentence. The year slider does not cite a work of its own, because each period carries its own link. These links are not on the panel yet.
 
-**Study.** Flashcards, a quiz, pointing at the map, and fill-in-the-blank. Questions ask for a name, a role, a power, or a period. They do not ask you to recall a precise percentage. A correct answer shows the same provenance chip as the panel.
-
-**Sound.** Short 8-bit blips. A button press clicks once. Choosing a country plays a slightly higher two-note blip. Moving the pointer and moving the map stay quiet. A mute button in the header remembers your choice. If your system asks for less motion, the blips stay off. Study answers use the same sounds when those modes exist.
+**Sound.** A button press and choosing a country are still silent. A mute button is not in the header yet.
